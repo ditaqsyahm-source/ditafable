@@ -1,0 +1,193 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_030.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 96,
+  "duration_seconds": 46.79,
+  "duration_frames": 1123,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 9.947,
+      "duration": 9.897,
+      "text": "Saat senja menyentuh permukaan telaga yang bening, Kimo si Kambing menyaksikan Serigala Sakit membutuhkan uluran tangan saat menempuh hari yang berat."
+    },
+    {
+      "start": 9.947,
+      "end": 17.782,
+      "duration": 7.835,
+      "text": "Tanpa banyak bicara, Kimo si Kambing membagikan bekal terbaik miliknya dengan sepenuh ketulusan hati."
+    },
+    {
+      "start": 17.782,
+      "end": 25.269,
+      "duration": 7.487,
+      "text": "Di bawah naungan ranting rimba yang teduh, kebersamaan hangat langsung mencairkan rasa lelah mereka."
+    },
+    {
+      "start": 25.269,
+      "end": 34.483,
+      "duration": 9.214,
+      "text": "Kisah kambing gunung yang membagikan rumput segar pada musuhnya malam itu membuktikan bahwa berbagi tidak pernah membuat kita kekurangan."
+    },
+    {
+      "start": 34.483,
+      "end": 41.571,
+      "duration": 7.088,
+      "text": "Ingatlah pesan indah ini: Kebaikan tak terduga mampu melunakkan hati yang paling keras."
+    },
+    {
+      "start": 41.571,
+      "end": 45.527,
+      "duration": 3.956,
+      "text": "Rimba pun terlelap dalam pelukan angin malam."
+    },
+    {
+      "start": 45.527,
+      "end": 51.016,
+      "duration": 5.49,
+      "text": "Tarik napas halus, pejamkan mata, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 2.098,
+      "text": "Saat senja menyentuh permukaan"
+    },
+    {
+      "start": 2.098,
+      "end": 3.736,
+      "text": "telaga yang bening, Kimo"
+    },
+    {
+      "start": 3.736,
+      "end": 5.852,
+      "text": "si Kambing menyaksikan Serigala"
+    },
+    {
+      "start": 5.852,
+      "end": 7.968,
+      "text": "Sakit membutuhkan uluran tangan"
+    },
+    {
+      "start": 7.968,
+      "end": 9.537,
+      "text": "saat menempuh hari yang"
+    },
+    {
+      "start": 9.537,
+      "end": 9.947,
+      "text": "berat."
+    },
+    {
+      "start": 9.947,
+      "end": 11.946,
+      "text": "Tanpa banyak bicara, Kimo"
+    },
+    {
+      "start": 11.946,
+      "end": 14.104,
+      "text": "si Kambing membagikan bekal"
+    },
+    {
+      "start": 14.104,
+      "end": 16.583,
+      "text": "terbaik miliknya dengan sepenuh"
+    },
+    {
+      "start": 16.583,
+      "end": 17.782,
+      "text": "ketulusan hati."
+    },
+    {
+      "start": 17.782,
+      "end": 19.634,
+      "text": "Di bawah naungan ranting"
+    },
+    {
+      "start": 19.634,
+      "end": 21.873,
+      "text": "rimba yang teduh, kebersamaan"
+    },
+    {
+      "start": 21.873,
+      "end": 24.266,
+      "text": "hangat langsung mencairkan rasa"
+    },
+    {
+      "start": 24.266,
+      "end": 25.269,
+      "text": "lelah mereka."
+    },
+    {
+      "start": 25.269,
+      "end": 27.001,
+      "text": "Kisah kambing gunung yang"
+    },
+    {
+      "start": 27.001,
+      "end": 28.941,
+      "text": "membagikan rumput segar pada"
+    },
+    {
+      "start": 28.941,
+      "end": 31.019,
+      "text": "musuhnya malam itu membuktikan"
+    },
+    {
+      "start": 31.019,
+      "end": 32.82,
+      "text": "bahwa berbagi tidak pernah"
+    },
+    {
+      "start": 32.82,
+      "end": 34.483,
+      "text": "membuat kita kekurangan."
+    },
+    {
+      "start": 34.483,
+      "end": 36.593,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 36.593,
+      "end": 38.786,
+      "text": "Kebaikan tak terduga mampu"
+    },
+    {
+      "start": 38.786,
+      "end": 41.065,
+      "text": "melunakkan hati yang paling"
+    },
+    {
+      "start": 41.065,
+      "end": 41.571,
+      "text": "keras."
+    },
+    {
+      "start": 41.571,
+      "end": 43.729,
+      "text": "Rimba pun terlelap dalam"
+    },
+    {
+      "start": 43.729,
+      "end": 45.527,
+      "text": "pelukan angin malam."
+    },
+    {
+      "start": 45.527,
+      "end": 48.552,
+      "text": "Tarik napas halus, pejamkan"
+    },
+    {
+      "start": 48.552,
+      "end": 51.016,
+      "text": "mata, dan mimpi indah."
+    }
+  ]
+}

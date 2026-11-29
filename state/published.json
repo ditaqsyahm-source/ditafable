@@ -3037,5 +3037,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 30,
+    "title": "Kambing Gunung yang Membagikan Rumput Segar pada Musuhnya",
+    "video_file": "output/dita_fable_day_030_compressed.mp4",
+    "video_hash": "fd5c75b5457b79a2f5ff57bdde551eb145ebbc129971da5b08684b4a82254be3",
+    "timestamp": "2026-11-29T05:15:21.788580",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "_Z9t879pygk",
+        "url": "https://youtube.com/shorts/_Z9t879pygk"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b0bb4e7e4cde3f0f3c8236b",
+        "data": {
+          "_id": "6b0bb4e7e4cde3f0f3c8236b",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Kambing Gunung yang Membagikan Rumput Segar pada Musuhnya",
+          "content": "Kambing Gunung yang Membagikan Rumput Segar pada Musuhnya\n\nKisah Kimo si Kambing & Serigala Sakit malam ini mengajarkan: Kebaikan tak terduga mampu melunakkan hati yang paling keras.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #kebaikanyangmenyem #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b0bb4e8e4cde3f0f3c82370",
+              "url": "https://media.zernio.com/media/1795929317614_d461a0061a943a4e_dita_fable_day_030_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-11-29T05:15:19.353Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-11-29T05:15:20.099Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-11-29T05:15:20.047Z",
+          "updatedAt": "2026-11-29T05:15:21.637Z",
+          "platforms": [
+            {
+              "_id": "6b0bb4e8e4cde3f0f3c8236c",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=177e5f4f&x-expires=1796022000&x-signature=bfuvLLU30TRJ64HHvxWM8Oa2gYU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-11-29T05:15:19.353Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1795929318567_1ccc90e5928e0255_frame_01_day_030.jpg",
+                "tiktokUploadTimeoutAt": "2026-11-29T05:15:21.551Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7713457215331682325"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "3f0cb2914d7818c39929622fadadcfa7"
+            },
+            {
+              "_id": "6b0bb4e8e4cde3f0f3c8236d",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-11-29T05:15:19.353Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1795929318567_1ccc90e5928e0255_frame_01_day_030.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "f8d7d39f8be327c2d039cea00b82f80a"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
