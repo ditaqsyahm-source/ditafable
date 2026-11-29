@@ -1,0 +1,167 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_029.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 83,
+  "duration_seconds": 48.6,
+  "duration_frames": 1166,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 8.336,
+      "duration": 8.286,
+      "text": "Di hamparan padang rumput hijau berembun segar, Leo si Singa melangkah riang menikmati hangatnya cahaya mentari."
+    },
+    {
+      "start": 8.336,
+      "end": 15.282,
+      "duration": 6.946,
+      "text": "Namun saat menjaga titipan berharga di sarang, sebuah keraguan sempat singgah di hatinya."
+    },
+    {
+      "start": 15.282,
+      "end": 23.774,
+      "duration": 8.492,
+      "text": "Alih-alih menyembunyikan rahasia, Leo si Singa segera menemui Ayah Singa dan berkata jujur apa adanya."
+    },
+    {
+      "start": 23.774,
+      "end": 33.787,
+      "duration": 10.013,
+      "text": "Ayah Singa tersenyum teduh dan merangkulnya penuh rasa bangga: 'Kejujuran hatimu jauh lebih berkilau daripada mutiara rimba.'"
+    },
+    {
+      "start": 33.787,
+      "end": 40.102,
+      "duration": 6.314,
+      "text": "Mengakui rasa takut bukan tanda kelemahan, tapi langkah awal keberanian."
+    },
+    {
+      "start": 40.102,
+      "end": 48.581,
+      "duration": 8.479,
+      "text": "Sekarang, tarik selimut hangatmu, pejamkan matamu ya... selamat tidur, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.95,
+      "text": "Di hamparan padang rumput"
+    },
+    {
+      "start": 1.95,
+      "end": 3.851,
+      "text": "hijau berembun segar, Leo"
+    },
+    {
+      "start": 3.851,
+      "end": 5.675,
+      "text": "si Singa melangkah riang"
+    },
+    {
+      "start": 5.675,
+      "end": 8.336,
+      "text": "menikmati hangatnya cahaya mentari."
+    },
+    {
+      "start": 8.336,
+      "end": 10.436,
+      "text": "Namun saat menjaga titipan"
+    },
+    {
+      "start": 10.436,
+      "end": 12.536,
+      "text": "berharga di sarang, sebuah"
+    },
+    {
+      "start": 12.536,
+      "end": 14.636,
+      "text": "keraguan sempat singgah di"
+    },
+    {
+      "start": 14.636,
+      "end": 15.282,
+      "text": "hatinya."
+    },
+    {
+      "start": 15.282,
+      "end": 18.456,
+      "text": "Alih-alih menyembunyikan rahasia, Leo"
+    },
+    {
+      "start": 18.456,
+      "end": 20.429,
+      "text": "si Singa segera menemui"
+    },
+    {
+      "start": 20.429,
+      "end": 22.316,
+      "text": "Ayah Singa dan berkata"
+    },
+    {
+      "start": 22.316,
+      "end": 23.774,
+      "text": "jujur apa adanya."
+    },
+    {
+      "start": 23.774,
+      "end": 25.926,
+      "text": "Ayah Singa tersenyum teduh"
+    },
+    {
+      "start": 25.926,
+      "end": 28.16,
+      "text": "dan merangkulnya penuh rasa"
+    },
+    {
+      "start": 28.16,
+      "end": 30.642,
+      "text": "bangga: 'Kejujuran hatimu jauh"
+    },
+    {
+      "start": 30.642,
+      "end": 33.208,
+      "text": "lebih berkilau daripada mutiara"
+    },
+    {
+      "start": 33.208,
+      "end": 33.787,
+      "text": "rimba.'"
+    },
+    {
+      "start": 33.787,
+      "end": 36.042,
+      "text": "Mengakui rasa takut bukan"
+    },
+    {
+      "start": 36.042,
+      "end": 38.659,
+      "text": "tanda kelemahan, tapi langkah"
+    },
+    {
+      "start": 38.659,
+      "end": 40.102,
+      "text": "awal keberanian."
+    },
+    {
+      "start": 40.102,
+      "end": 43.394,
+      "text": "Sekarang, tarik selimut hangatmu,"
+    },
+    {
+      "start": 43.394,
+      "end": 46.287,
+      "text": "pejamkan matamu ya... selamat"
+    },
+    {
+      "start": 46.287,
+      "end": 48.581,
+      "text": "tidur, dan mimpi indah."
+    }
+  ]
+}
