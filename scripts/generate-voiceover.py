@@ -29,7 +29,8 @@ async def synthesize_with_timestamps(text, voice, output_audio_path, rate=DEFAUL
             communicate = edge_tts.Communicate(text, voice, rate=rate)
             sentence_boundaries = []
             
-            with open(output_audio_path, "wb") as audio_file:
+            raw_audio = output_audio_path + ".raw.mp3"
+            with open(raw_audio, "wb") as audio_file:
                 async for message in communicate.stream():
                     if message["type"] == "audio":
                         audio_file.write(message["data"])
@@ -43,7 +44,13 @@ async def synthesize_with_timestamps(text, voice, output_audio_path, rate=DEFAUL
                             "text": message["text"].strip()
                         })
 
-            if os.path.exists(output_audio_path) and os.path.getsize(output_audio_path) > 5000:
+            if os.path.exists(raw_audio) and os.path.getsize(raw_audio) > 5000:
+                subprocess.run([
+                    "ffmpeg", "-y", "-i", raw_audio,
+                    "-af", "silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-45dB",
+                    "-c:a", "libmp3lame", "-q:a", "2", output_audio_path
+                ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                os.remove(raw_audio)
                 return sentence_boundaries
         except Exception as e:
             last_err = e

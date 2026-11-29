@@ -13,65 +13,100 @@
     "narrative_format_id": "F3",
     "narrative_format_name": "Kisah Moral Pengantar Tidur Ramah Anak",
     "emotional_trigger": "Kehangatan, Empati & Kedamaian Batin",
-    "visual_pacing": "3D Pixar Storybook, Transisi Hangat Sinematik",
-    "target_duration_range": "55-65 detik",
+    "visual_pacing": "3D Pixar Storybook 9-Plate Sinematik",
+    "target_duration_range": "48-56 detik",
     "target_audience": "Balita & anak usia dini (3-8 tahun) bersama orang tua (Ayah & Bunda)",
-    "created_by": "Content Research & Narrative Architect (@content-researcher)",
-    "reviewed_by": "Herman (Command Point / @hermes)",
-    "intended_executor": "Director (@fullmontage) & Fleet Operator (@social-operator)",
-    "intended_duration_seconds": 60
+    "created_by": "Dita Fable Editorial Architect",
+    "intended_duration_seconds": 54
   },
   "verbatim_script_master": {
-    "full_spoken_text_id": "Di sudut hutan rimba yang dipenuhi aroma bunga mekar, Haru si Harimau sedang mengamati indahnya alam dengan tatapan penuh rasa ingin tahu. Ketika kesalahpahaman kecil sempat membuat dada terasa sesak, Haru si Harimau memilih menarik napas panjang dan membasuh rasa kesalnya dengan ketenangan. Dengan lapang dada, ia mendengarkan Ibu Harimau dan saling memaafkan dengan tulus. Suasana rimba pun kembali tenteram, ditemani alunan desau angin yang menyejukkan kalbu. Menghitung bintang di langit menenangkan amarah yang membara di dada. Sekarang, tarik selimut hangatmu, pejamkan matamu ya... selamat tidur, dan mimpi indah.",
-    "word_count": 89,
-    "target_duration_seconds": 60,
+    "full_spoken_text_id": "Tinggi di atas tebing batu yang diterpa angin malam yang sejuk, suara gemuruh emosi sempat mengusik ketenangan hati Haru si Harimau bersama Ibu Harimau. Terinspirasi dari harimau cilik yang belajar menghitung bintang saat kesal, Haru si Harimau berhenti sejenak, menghitung tarikan napasnya dengan perlahan, lalu membiarkan rasa kesal larut bersama angin senja. Hatinya kembali jernih bagai cermin telaga di bawah sinar bulan yang tenang. Ketenteraman batin membuat segala masalah terasa jauh lebih ringan. Ingatlah pesan indah ini: Menghitung bintang di langit menenangkan amarah yang membara di dada. Langit malam sudah bertabur bintang kecil untuk menjagamu. Pejamkan mata dengan tenang, selamat tidur.",
+    "word_count": 101,
+    "target_duration_seconds": 54,
     "moral_quote": "Menghitung bintang di langit menenangkan amarah yang membara di dada.",
     "moral_speaker": "Pesan Hikmah Dongeng",
     "voice_id": "id-ID-GadisNeural",
     "speed_multiplier": 1.0,
-    "tone_notes": "Warm bedtime storytelling, soothing, expressive character voices, calming bedtime cadence."
+    "tone_notes": "Warm bedtime storytelling, soothing, expressive, calming bedtime cadence."
   },
-  "script_text": "Di sudut hutan rimba yang dipenuhi aroma bunga mekar, Haru si Harimau sedang mengamati indahnya alam dengan tatapan penuh rasa ingin tahu. Ketika kesalahpahaman kecil sempat membuat dada terasa sesak, Haru si Harimau memilih menarik napas panjang dan membasuh rasa kesalnya dengan ketenangan. Dengan lapang dada, ia mendengarkan Ibu Harimau dan saling memaafkan dengan tulus. Suasana rimba pun kembali tenteram, ditemani alunan desau angin yang menyejukkan kalbu. Menghitung bintang di langit menenangkan amarah yang membara di dada. Sekarang, tarik selimut hangatmu, pejamkan matamu ya... selamat tidur, dan mimpi indah.",
+  "script_text": "Tinggi di atas tebing batu yang diterpa angin malam yang sejuk, suara gemuruh emosi sempat mengusik ketenangan hati Haru si Harimau bersama Ibu Harimau. Terinspirasi dari harimau cilik yang belajar menghitung bintang saat kesal, Haru si Harimau berhenti sejenak, menghitung tarikan napasnya dengan perlahan, lalu membiarkan rasa kesal larut bersama angin senja. Hatinya kembali jernih bagai cermin telaga di bawah sinar bulan yang tenang. Ketenteraman batin membuat segala masalah terasa jauh lebih ringan. Ingatlah pesan indah ini: Menghitung bintang di langit menenangkan amarah yang membara di dada. Langit malam sudah bertabur bintang kecil untuk menjagamu. Pejamkan mata dengan tenang, selamat tidur.",
   "social_fleet_distribution_metadata": {
     "title": "Harimau Cilik yang Belajar Menghitung Bintang Saat Kesal",
-    "caption": "Harimau Cilik yang Belajar Menghitung Bintang Saat Kesal\n\nDongeng fabel pengantar tidur penuh kehangatan dan pesan moral ramah anak. Mari temani si kecil tidur nyenyak malam ini. ✨🛌\n\nPesan moral: Menghitung bintang di langit menenangkan amarah yang membara di dada.\n\n#DitaDongeng #FabelAnak #CeritaAnak #DongengSebelumTidur #KidsStories #BedtimeStory #KakDita",
+    "caption": "Harimau Cilik yang Belajar Menghitung Bintang Saat Kesal\n\nKisah Haru si Harimau & Ibu Harimau malam ini mengajarkan: Menghitung bintang di langit menenangkan amarah yang membara di dada.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #menghelanafaspanja #DongengSebelumTidur #CeritaAnak #ParentingIslami",
     "tags": [
       "dongeng anak",
       "fabel anak",
       "cerita anak",
       "bedtime story",
-      "moral value",
-      "kak dita",
+      "menghela nafas panjang",
       "ditafable",
-      "dongeng tidur"
+      "dongeng sebelum tidur"
     ]
   },
   "production_prompts_for_fullmontage": {
     "midjourney_flux_visual_cues": [
       {
         "scene_id": "SCENE_01",
-        "timecode": "00:00 - 00:08",
-        "prompt": "A 3D animated CGI render of an adorable tiger cub on four paws, with bright orange coat, crisp black stripes, and white muzzle, pouting with a furrowed brow on a leafy woodland trail, vertical 9:16 aspect ratio."
+        "timecode": "00:00 - 00:06",
+        "timeStart": 0.0,
+        "timeEnd": 6.0,
+        "prompt": "Establishing wide shot in 3D Pixar storybook style, high mossy cliff ledges and ancient canopy branches under starry twilight sky, warm golden-hour rim light, shallow depth of field, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_02",
-        "timecode": "00:08 - 00:22",
-        "prompt": "A 3D animated CGI render of the gentle mother tigress with sleek striped fur sitting gracefully on green moss, softly nudging the cub with her nose and looking up toward the twilight sky, vertical 9:16 aspect ratio."
+        "timecode": "00:06 - 00:12",
+        "timeStart": 6.0,
+        "timeEnd": 12.0,
+        "prompt": "Introduction of small playful tiger cub with soft amber stripes resting in high mossy cliff ledges and ancient canopy branches under starry twilight sky, authentic four-legged animal posture naturally grounded, never humanoid standing, soft bokeh sparkles, storybook theme of Harimau Cilik yang Belajar Menghitung Bintang, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_03",
-        "timecode": "00:22 - 00:38",
-        "prompt": "A 3D animated CGI render of the little tiger cub sitting on its haunches beside the mother tigress, tilting its head back to look at the first twinkling evening stars, breathing in the cool lavender breeze, vertical 9:16 aspect ratio."
+        "timecode": "00:12 - 00:18",
+        "timeStart": 12.0,
+        "timeEnd": 18.0,
+        "prompt": "Medium shot of small playful tiger cub with soft amber stripes noticing subtle challenge ahead, expressive gentle eyes, authentic four-legged animal posture naturally grounded, never humanoid standing, moody twilight shadows, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_04",
-        "timecode": "00:38 - 00:52",
-        "prompt": "A 3D animated CGI render of the tiger cub smiling peacefully with relaxed paws, rubbing its furry striped cheek against the mother tigress neck in warm affectionate relief, golden twilight glow, vertical 9:16 aspect ratio."
+        "timecode": "00:18 - 00:24",
+        "timeStart": 18.0,
+        "timeEnd": 24.0,
+        "prompt": "3D Pixar scene of small playful tiger cub with soft amber stripes beside tiny glowing fireflies hovering nearby in high mossy cliff ledges and ancient canopy branches under starry twilight sky, honest emotional dialogue atmosphere, soft amber bounce light, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_05",
-        "timecode": "00:52 - 01:04",
-        "prompt": "A 3D animated CGI render of a tranquil bamboo grove at night, the mother tigress lying curled protectively around the deeply sleeping tiger cub under a luminous silver moon and sparkling stars, vertical 9:16 aspect ratio."
+        "timecode": "00:24 - 00:31",
+        "timeStart": 24.0,
+        "timeEnd": 31.0,
+        "prompt": "Close-up warm empathetic expression of small playful tiger cub with soft amber stripes making a kind thoughtful choice, authentic four-legged animal posture naturally grounded, never humanoid standing, volumetric forest glow, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_06",
+        "timecode": "00:31 - 00:38",
+        "timeStart": 31.0,
+        "timeEnd": 38.0,
+        "prompt": "Heartwarming cooperation between small playful tiger cub with soft amber stripes and tiny glowing fireflies hovering nearby, gentle glowing dust particles rising in the peaceful forest air, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_07",
+        "timecode": "00:38 - 00:44",
+        "timeStart": 38.0,
+        "timeEnd": 44.0,
+        "prompt": "Radiant peaceful resolution under twilight canopy, small playful tiger cub with soft amber stripes and tiny glowing fireflies hovering nearby calm together in harmony, golden lantern warmth, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_08",
+        "timecode": "00:44 - 00:50",
+        "timeStart": 44.0,
+        "timeEnd": 50.0,
+        "prompt": "Tranquil twilight transition as crescent moon rises over high mossy cliff ledges and ancient canopy branches under starry twilight sky, soft blue-gold dreamy color palette, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_09",
+        "timecode": "00:50 - 00:56",
+        "timeStart": 50.0,
+        "timeEnd": 56.0,
+        "prompt": "Cozy bedtime finale: small playful tiger cub with soft amber stripes curled up peacefully fast asleep under starry sky and fireflies, lullaby storybook atmosphere, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       }
     ]
   }

@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { execSync } from "child_process";
+import { execFileSync, execSync } from "child_process";
 import { bundle } from "@remotion/bundler";
 import { renderMedia, selectComposition } from "@remotion/renderer";
 
@@ -208,9 +208,19 @@ async function main() {
   const elapsedSec = ((Date.now() - startTime) / 1000).toFixed(1);
   console.log(`\n[Remotion Engine] Render finished in ${elapsedSec}s -> ${outputPath}`);
 
+  const normPath = `${outputPath}.norm.mp4`;
+  execFileSync("ffmpeg", [
+    "-y", "-i", path.resolve(outputPath),
+    "-c:v", "copy",
+    "-af", "silenceremove=stop_periods=-1:stop_duration=0.6:stop_threshold=-45dB,loudnorm=I=-14:TP=-1.5:LRA=9",
+    "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "192k",
+    path.resolve(normPath),
+  ], { stdio: "pipe" });
+  fs.renameSync(path.resolve(normPath), path.resolve(outputPath));
+
   const stat = fs.statSync(outputPath);
   console.log(
-    `[Remotion Engine] Final Output Size: ${(stat.size / (1024 * 1024)).toFixed(2)} MB`
+    `[Remotion Engine + Audio -14 LUFS] Final Output Size: ${(stat.size / (1024 * 1024)).toFixed(2)} MB`
   );
 
   // Extract Preview Thumbnail Frames

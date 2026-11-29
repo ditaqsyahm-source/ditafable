@@ -13,65 +13,100 @@
     "narrative_format_id": "F2",
     "narrative_format_name": "Kisah Moral Pengantar Tidur Ramah Anak",
     "emotional_trigger": "Kehangatan, Empati & Kedamaian Batin",
-    "visual_pacing": "3D Pixar Storybook, Transisi Hangat Sinematik",
-    "target_duration_range": "55-65 detik",
+    "visual_pacing": "3D Pixar Storybook 9-Plate Sinematik",
+    "target_duration_range": "48-56 detik",
     "target_audience": "Balita & anak usia dini (3-8 tahun) bersama orang tua (Ayah & Bunda)",
-    "created_by": "Content Research & Narrative Architect (@content-researcher)",
-    "reviewed_by": "Herman (Command Point / @hermes)",
-    "intended_executor": "Director (@fullmontage) & Fleet Operator (@social-operator)",
-    "intended_duration_seconds": 60
+    "created_by": "Dita Fable Editorial Architect",
+    "intended_duration_seconds": 54
   },
   "verbatim_script_master": {
-    "full_spoken_text_id": "Di tepian telaga jernih berhias teratai mekar, Kimo si Kambing berenang tenang menyusuri riak air yang sejuk. Ketika melihat Serigala Sakit sedang kelelahan dan membutuhkan pertolongan, Kimo si Kambing tidak ragu sedetik pun untuk berbagi apa yang dimilikinya. Keduanya pun saling bertukar senyum hangat di bawah naungan dedaunan rimba yang damai. Serigala Sakit berbisik penuh rasa haru: 'Tangan yang memberi selalu merasakan kehangatan yang tak pernah padam.' Kebaikan tak terduga mampu melunakkan hati yang paling keras. Sekarang, tarik selimut hangatmu, pejamkan matamu ya... selamat tidur, dan mimpi indah.",
-    "word_count": 88,
-    "target_duration_seconds": 60,
+    "full_spoken_text_id": "Saat senja menyentuh permukaan telaga yang bening, Kimo si Kambing menyaksikan Serigala Sakit membutuhkan uluran tangan saat menempuh hari yang berat. Tanpa banyak bicara, Kimo si Kambing membagikan bekal terbaik miliknya dengan sepenuh ketulusan hati. Di bawah naungan ranting rimba yang teduh, kebersamaan hangat langsung mencairkan rasa lelah mereka. Kisah kambing gunung yang membagikan rumput segar pada musuhnya malam itu membuktikan bahwa berbagi tidak pernah membuat kita kekurangan. Ingatlah pesan indah ini: Kebaikan tak terduga mampu melunakkan hati yang paling keras. Rimba pun terlelap dalam pelukan angin malam. Tarik napas halus, pejamkan mata, dan mimpi indah.",
+    "word_count": 96,
+    "target_duration_seconds": 54,
     "moral_quote": "Kebaikan tak terduga mampu melunakkan hati yang paling keras.",
     "moral_speaker": "Pesan Hikmah Dongeng",
     "voice_id": "id-ID-GadisNeural",
     "speed_multiplier": 1.0,
-    "tone_notes": "Warm bedtime storytelling, soothing, expressive character voices, calming bedtime cadence."
+    "tone_notes": "Warm bedtime storytelling, soothing, expressive, calming bedtime cadence."
   },
-  "script_text": "Di tepian telaga jernih berhias teratai mekar, Kimo si Kambing berenang tenang menyusuri riak air yang sejuk. Ketika melihat Serigala Sakit sedang kelelahan dan membutuhkan pertolongan, Kimo si Kambing tidak ragu sedetik pun untuk berbagi apa yang dimilikinya. Keduanya pun saling bertukar senyum hangat di bawah naungan dedaunan rimba yang damai. Serigala Sakit berbisik penuh rasa haru: 'Tangan yang memberi selalu merasakan kehangatan yang tak pernah padam.' Kebaikan tak terduga mampu melunakkan hati yang paling keras. Sekarang, tarik selimut hangatmu, pejamkan matamu ya... selamat tidur, dan mimpi indah.",
+  "script_text": "Saat senja menyentuh permukaan telaga yang bening, Kimo si Kambing menyaksikan Serigala Sakit membutuhkan uluran tangan saat menempuh hari yang berat. Tanpa banyak bicara, Kimo si Kambing membagikan bekal terbaik miliknya dengan sepenuh ketulusan hati. Di bawah naungan ranting rimba yang teduh, kebersamaan hangat langsung mencairkan rasa lelah mereka. Kisah kambing gunung yang membagikan rumput segar pada musuhnya malam itu membuktikan bahwa berbagi tidak pernah membuat kita kekurangan. Ingatlah pesan indah ini: Kebaikan tak terduga mampu melunakkan hati yang paling keras. Rimba pun terlelap dalam pelukan angin malam. Tarik napas halus, pejamkan mata, dan mimpi indah.",
   "social_fleet_distribution_metadata": {
     "title": "Kambing Gunung yang Membagikan Rumput Segar pada Musuhnya",
-    "caption": "Kambing Gunung yang Membagikan Rumput Segar pada Musuhnya\n\nDongeng fabel pengantar tidur penuh kehangatan dan pesan moral ramah anak. Mari temani si kecil tidur nyenyak malam ini. ✨🛌\n\nPesan moral: Kebaikan tak terduga mampu melunakkan hati yang paling keras.\n\n#DitaDongeng #FabelAnak #CeritaAnak #DongengSebelumTidur #KidsStories #BedtimeStory #KakDita",
+    "caption": "Kambing Gunung yang Membagikan Rumput Segar pada Musuhnya\n\nKisah Kimo si Kambing & Serigala Sakit malam ini mengajarkan: Kebaikan tak terduga mampu melunakkan hati yang paling keras.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #kebaikanyangmenyem #DongengSebelumTidur #CeritaAnak #ParentingIslami",
     "tags": [
       "dongeng anak",
       "fabel anak",
       "cerita anak",
       "bedtime story",
-      "moral value",
-      "kak dita",
+      "kebaikan yang menyembuhkan",
       "ditafable",
-      "dongeng tidur"
+      "dongeng sebelum tidur"
     ]
   },
   "production_prompts_for_fullmontage": {
     "midjourney_flux_visual_cues": [
       {
         "scene_id": "SCENE_01",
-        "timecode": "00:00 - 00:08",
-        "prompt": "A 3D animated CGI render of a nimble mountain goat kid standing on four sturdy hooves, with fluffy white fleece, two small curved horns, and cheerful bright eyes, grazing on high alpine slopes, bright morning sun, vertical 9:16 aspect ratio."
+        "timecode": "00:00 - 00:06",
+        "timeStart": 0.0,
+        "timeEnd": 6.0,
+        "prompt": "Establishing wide shot in 3D Pixar storybook style, crystal forest riverbanks and blooming water lilies under golden twilight, warm golden-hour rim light, shallow depth of field, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_02",
-        "timecode": "00:08 - 00:22",
-        "prompt": "A 3D animated CGI render of a weak silver-grey wolf lying quietly under a mountain pine tree, looking frail and thirsty beside a dried alpine spring, vertical 9:16 aspect ratio."
+        "timecode": "00:06 - 00:12",
+        "timeStart": 6.0,
+        "timeEnd": 12.0,
+        "prompt": "Introduction of fluffy mountain goat kid with tiny curved horns resting in crystal forest riverbanks and blooming water lilies under golden twilight, authentic four-legged animal posture naturally grounded, never humanoid standing, soft bokeh sparkles, storybook theme of Kambing Gunung yang Membagikan Rumput Segar p, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_03",
-        "timecode": "00:22 - 00:38",
-        "prompt": "A 3D animated CGI render of the brave white mountain goat kid stepping carefully across rocky ledges on all four hooves, carrying a bundle of fresh dewy sweet clover and wild berries in its mouth toward the wolf, vertical 9:16 aspect ratio."
+        "timecode": "00:12 - 00:18",
+        "timeStart": 12.0,
+        "timeEnd": 18.0,
+        "prompt": "Medium shot of fluffy mountain goat kid with tiny curved horns noticing subtle challenge ahead, expressive gentle eyes, authentic four-legged animal posture naturally grounded, never humanoid standing, moody twilight shadows, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_04",
-        "timecode": "00:38 - 00:52",
-        "prompt": "A 3D animated CGI render of the recovering wolf gently resting its muzzle near the mountain goat kids hooves in sincere gratitude, golden mountain sunset illuminating the peaceful scene, vertical 9:16 aspect ratio."
+        "timecode": "00:18 - 00:24",
+        "timeStart": 18.0,
+        "timeEnd": 24.0,
+        "prompt": "3D Pixar scene of fluffy mountain goat kid with tiny curved horns beside gentle silver wolf with tired kind amber eyes in crystal forest riverbanks and blooming water lilies under golden twilight, honest emotional dialogue atmosphere, soft amber bounce light, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_05",
-        "timecode": "00:52 - 01:04",
-        "prompt": "A 3D animated CGI render of an alpine mountain ridge under a radiant crescent moon and glittering constellations, the mountain goat resting calmly inside a sheltered rocky hollow, ultimate bedtime aesthetic, vertical 9:16 aspect ratio."
+        "timecode": "00:24 - 00:31",
+        "timeStart": 24.0,
+        "timeEnd": 31.0,
+        "prompt": "Close-up warm empathetic expression of fluffy mountain goat kid with tiny curved horns making a kind thoughtful choice, authentic four-legged animal posture naturally grounded, never humanoid standing, volumetric forest glow, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_06",
+        "timecode": "00:31 - 00:38",
+        "timeStart": 31.0,
+        "timeEnd": 38.0,
+        "prompt": "Heartwarming cooperation between fluffy mountain goat kid with tiny curved horns and gentle silver wolf with tired kind amber eyes, gentle glowing dust particles rising in the peaceful forest air, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_07",
+        "timecode": "00:38 - 00:44",
+        "timeStart": 38.0,
+        "timeEnd": 44.0,
+        "prompt": "Radiant peaceful resolution under twilight canopy, fluffy mountain goat kid with tiny curved horns and gentle silver wolf with tired kind amber eyes calm together in harmony, golden lantern warmth, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_08",
+        "timecode": "00:44 - 00:50",
+        "timeStart": 44.0,
+        "timeEnd": 50.0,
+        "prompt": "Tranquil twilight transition as crescent moon rises over crystal forest riverbanks and blooming water lilies under golden twilight, soft blue-gold dreamy color palette, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_09",
+        "timecode": "00:50 - 00:56",
+        "timeStart": 50.0,
+        "timeEnd": 56.0,
+        "prompt": "Cozy bedtime finale: fluffy mountain goat kid with tiny curved horns curled up peacefully fast asleep under starry sky and fireflies, lullaby storybook atmosphere, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       }
     ]
   }

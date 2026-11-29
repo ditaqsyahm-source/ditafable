@@ -13,65 +13,100 @@
     "narrative_format_id": "F4",
     "narrative_format_name": "Kisah Moral Pengantar Tidur Ramah Anak",
     "emotional_trigger": "Kehangatan, Empati & Kedamaian Batin",
-    "visual_pacing": "3D Pixar Storybook, Transisi Hangat Sinematik",
-    "target_duration_range": "55-65 detik",
+    "visual_pacing": "3D Pixar Storybook 9-Plate Sinematik",
+    "target_duration_range": "48-56 detik",
     "target_audience": "Balita & anak usia dini (3-8 tahun) bersama orang tua (Ayah & Bunda)",
-    "created_by": "Content Research & Narrative Architect (@content-researcher)",
-    "reviewed_by": "Herman (Command Point / @hermes)",
-    "intended_executor": "Director (@fullmontage) & Fleet Operator (@social-operator)",
-    "intended_duration_seconds": 60
+    "created_by": "Dita Fable Editorial Architect",
+    "intended_duration_seconds": 54
   },
   "verbatim_script_master": {
-    "full_spoken_text_id": "Di sudut hutan rimba yang dipenuhi aroma bunga mekar, Mimi si Marmut sedang mengamati indahnya alam dengan tatapan penuh rasa ingin tahu. Jalan yang terbentang di hadapannya memang berbatu dan panjang, namun ia tidak menyerah barang selangkah pun. Melihat kegigihan itu, Musang datang menyemangati dengan kata-kata penuh kasih. Saat senja keemasan menyapu langit, keberhasilan manis pun diraih bersama penuh rasa syukur. Kemenangan pertama setiap hari diraih saat melangkah bangun pagi. Sekarang, tarik selimut hangatmu, pejamkan matamu ya... selamat tidur, dan mimpi indah.",
-    "word_count": 82,
-    "target_duration_seconds": 60,
+    "full_spoken_text_id": "Ketika pepohonan raksasa meneduhkan sudut rimba yang damai, Mimi si Marmut memulai langkah kecilnya melalui kisah marmut yang bangun pagi mengumpulkan biji bunga matahari. Meski tantangan dari Musang sempat menguji kesabarannya berkali-kali, Mimi si Marmut tetap tekun menata setiap bagian dengan teliti. Satu per satu usaha sabarnya berbuah indah saat cahaya keemasan menyentuh ujung hutan. Ketekunan yang lembut selalu mengantar langkah kecil menuju karya besar. Ingatlah pesan indah ini: Kemenangan pertama setiap hari diraih saat melangkah bangun pagi. Rimba pun terlelap dalam pelukan angin malam. Tarik napas halus, pejamkan mata, dan mimpi indah.",
+    "word_count": 93,
+    "target_duration_seconds": 54,
     "moral_quote": "Kemenangan pertama setiap hari diraih saat melangkah bangun pagi.",
     "moral_speaker": "Pesan Hikmah Dongeng",
     "voice_id": "id-ID-GadisNeural",
     "speed_multiplier": 1.0,
-    "tone_notes": "Warm bedtime storytelling, soothing, expressive character voices, calming bedtime cadence."
+    "tone_notes": "Warm bedtime storytelling, soothing, expressive, calming bedtime cadence."
   },
-  "script_text": "Di sudut hutan rimba yang dipenuhi aroma bunga mekar, Mimi si Marmut sedang mengamati indahnya alam dengan tatapan penuh rasa ingin tahu. Jalan yang terbentang di hadapannya memang berbatu dan panjang, namun ia tidak menyerah barang selangkah pun. Melihat kegigihan itu, Musang datang menyemangati dengan kata-kata penuh kasih. Saat senja keemasan menyapu langit, keberhasilan manis pun diraih bersama penuh rasa syukur. Kemenangan pertama setiap hari diraih saat melangkah bangun pagi. Sekarang, tarik selimut hangatmu, pejamkan matamu ya... selamat tidur, dan mimpi indah.",
+  "script_text": "Ketika pepohonan raksasa meneduhkan sudut rimba yang damai, Mimi si Marmut memulai langkah kecilnya melalui kisah marmut yang bangun pagi mengumpulkan biji bunga matahari. Meski tantangan dari Musang sempat menguji kesabarannya berkali-kali, Mimi si Marmut tetap tekun menata setiap bagian dengan teliti. Satu per satu usaha sabarnya berbuah indah saat cahaya keemasan menyentuh ujung hutan. Ketekunan yang lembut selalu mengantar langkah kecil menuju karya besar. Ingatlah pesan indah ini: Kemenangan pertama setiap hari diraih saat melangkah bangun pagi. Rimba pun terlelap dalam pelukan angin malam. Tarik napas halus, pejamkan mata, dan mimpi indah.",
   "social_fleet_distribution_metadata": {
     "title": "Marmut yang Bangun Pagi Mengumpulkan Biji Bunga Matahari",
-    "caption": "Marmut yang Bangun Pagi Mengumpulkan Biji Bunga Matahari\n\nDongeng fabel pengantar tidur penuh kehangatan dan pesan moral ramah anak. Mari temani si kecil tidur nyenyak malam ini. ✨🛌\n\nPesan moral: Kemenangan pertama setiap hari diraih saat melangkah bangun pagi.\n\n#DitaDongeng #FabelAnak #CeritaAnak #DongengSebelumTidur #KidsStories #BedtimeStory #KakDita",
+    "caption": "Marmut yang Bangun Pagi Mengumpulkan Biji Bunga Matahari\n\nKisah Mimi si Marmut & Musang malam ini mengajarkan: Kemenangan pertama setiap hari diraih saat melangkah bangun pagi.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #melawanrasamalas #DongengSebelumTidur #CeritaAnak #ParentingIslami",
     "tags": [
       "dongeng anak",
       "fabel anak",
       "cerita anak",
       "bedtime story",
-      "moral value",
-      "kak dita",
+      "melawan rasa malas",
       "ditafable",
-      "dongeng tidur"
+      "dongeng sebelum tidur"
     ]
   },
   "production_prompts_for_fullmontage": {
     "midjourney_flux_visual_cues": [
       {
         "scene_id": "SCENE_01",
-        "timecode": "00:00 - 00:08",
-        "prompt": "A 3D animated CGI render of a cheerful chubby marmot with golden-brown fur and round cheeks, scurrying busily on four paws through a field of giant yellow sunflowers, morning dew drops, vertical 9:16 aspect ratio."
+        "timecode": "00:00 - 00:06",
+        "timeStart": 0.0,
+        "timeEnd": 6.0,
+        "prompt": "Establishing wide shot in 3D Pixar storybook style, enchanted mossy fairytale woodland glowing with warm lanterns and soft twilight rays, warm golden-hour rim light, shallow depth of field, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_02",
-        "timecode": "00:08 - 00:22",
-        "prompt": "A 3D animated CGI render of a sleepy slender ferret yawning lazily on a warm rock, watching the industrious marmot gather plump black sunflower seeds into a small woven pouch, vertical 9:16 aspect ratio."
+        "timecode": "00:06 - 00:12",
+        "timeStart": 6.0,
+        "timeEnd": 12.0,
+        "prompt": "Introduction of curious little palm civet with bushy striped tail resting in enchanted mossy fairytale woodland glowing with warm lanterns and soft twilight rays, authentic four-legged animal posture naturally grounded, never humanoid standing, soft bokeh sparkles, storybook theme of Marmut yang Bangun Pagi Mengumpulkan Biji Bun, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_03",
-        "timecode": "00:22 - 00:38",
-        "prompt": "A 3D animated CGI render of the little marmot using its paws to gently arrange dry sunflower seeds in neat rows inside a clean underground burrow, bright sunbeams streaming through the entrance, vertical 9:16 aspect ratio."
+        "timecode": "00:12 - 00:18",
+        "timeStart": 12.0,
+        "timeEnd": 18.0,
+        "prompt": "Medium shot of curious little palm civet with bushy striped tail noticing subtle challenge ahead, expressive gentle eyes, authentic four-legged animal posture naturally grounded, never humanoid standing, moody twilight shadows, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_04",
-        "timecode": "00:38 - 00:52",
-        "prompt": "A 3D animated CGI render of the marmot gladly sharing a portion of sweet sunflower seeds with the hungry ferret during a sudden chilly rain shower, smiling in warm companionship, vertical 9:16 aspect ratio."
+        "timecode": "00:18 - 00:24",
+        "timeStart": 18.0,
+        "timeEnd": 24.0,
+        "prompt": "3D Pixar scene of curious little palm civet with bushy striped tail beside tiny glowing fireflies hovering nearby in enchanted mossy fairytale woodland glowing with warm lanterns and soft twilight rays, honest emotional dialogue atmosphere, soft amber bounce light, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_05",
-        "timecode": "00:52 - 01:04",
-        "prompt": "A 3D animated CGI render of a quiet meadow at twilight, giant sunflowers bowing their heads gracefully under a glowing crescent moon, the marmot sleeping soundly in a cozy leaf-lined nest, vertical 9:16 aspect ratio."
+        "timecode": "00:24 - 00:31",
+        "timeStart": 24.0,
+        "timeEnd": 31.0,
+        "prompt": "Close-up warm empathetic expression of curious little palm civet with bushy striped tail making a kind thoughtful choice, authentic four-legged animal posture naturally grounded, never humanoid standing, volumetric forest glow, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_06",
+        "timecode": "00:31 - 00:38",
+        "timeStart": 31.0,
+        "timeEnd": 38.0,
+        "prompt": "Heartwarming cooperation between curious little palm civet with bushy striped tail and tiny glowing fireflies hovering nearby, gentle glowing dust particles rising in the peaceful forest air, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_07",
+        "timecode": "00:38 - 00:44",
+        "timeStart": 38.0,
+        "timeEnd": 44.0,
+        "prompt": "Radiant peaceful resolution under twilight canopy, curious little palm civet with bushy striped tail and tiny glowing fireflies hovering nearby calm together in harmony, golden lantern warmth, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_08",
+        "timecode": "00:44 - 00:50",
+        "timeStart": 44.0,
+        "timeEnd": 50.0,
+        "prompt": "Tranquil twilight transition as crescent moon rises over enchanted mossy fairytale woodland glowing with warm lanterns and soft twilight rays, soft blue-gold dreamy color palette, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_09",
+        "timecode": "00:50 - 00:56",
+        "timeStart": 50.0,
+        "timeEnd": 56.0,
+        "prompt": "Cozy bedtime finale: curious little palm civet with bushy striped tail curled up peacefully fast asleep under starry sky and fireflies, lullaby storybook atmosphere, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       }
     ]
   }

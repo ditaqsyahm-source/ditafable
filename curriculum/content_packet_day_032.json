@@ -13,65 +13,100 @@
     "narrative_format_id": "F1",
     "narrative_format_name": "Kisah Moral Pengantar Tidur Ramah Anak",
     "emotional_trigger": "Kehangatan, Empati & Kedamaian Batin",
-    "visual_pacing": "3D Pixar Storybook, Transisi Hangat Sinematik",
-    "target_duration_range": "55-65 detik",
+    "visual_pacing": "3D Pixar Storybook 9-Plate Sinematik",
+    "target_duration_range": "48-56 detik",
     "target_audience": "Balita & anak usia dini (3-8 tahun) bersama orang tua (Ayah & Bunda)",
-    "created_by": "Content Research & Narrative Architect (@content-researcher)",
-    "reviewed_by": "Herman (Command Point / @hermes)",
-    "intended_executor": "Director (@fullmontage) & Fleet Operator (@social-operator)",
-    "intended_duration_seconds": 60
+    "created_by": "Dita Fable Editorial Architect",
+    "intended_duration_seconds": 54
   },
   "verbatim_script_master": {
-    "full_spoken_text_id": "Di hamparan padang rumput hijau berembun segar, Kancil melangkah riang menikmati hangatnya cahaya mentari. Meski dianugerahi kelebihan istimewa, Kancil belajar bahwa kebanggaan berlebih hanya akan menjauhkan kawan sejati. Dengan rendah hati, ia mengulurkan salam persahabatan kepada Tetua Hutan yang menyambutnya dengan gembira. Tetua Hutan tersenyum bijak: 'Budi pekerti yang santun membuat siapa pun merasa aman di dekatmu.' Kata yang terlanjur diucapkan tak bisa ditarik, rawatlah lidah dengan santun. Sekarang, tarik selimut hangatmu, pejamkan matamu ya... selamat tidur, dan mimpi indah.",
-    "word_count": 80,
-    "target_duration_seconds": 60,
+    "full_spoken_text_id": "Di hamparan bunga liar tempat kumbang-kumbang bersiap pulang, Kancil tersadar dari kekeliruan saat menghadapi Tetua Hutan. Dalam peristiwa kancil yang menyesal mengejek kura-kura lambat itu, Kancil belajar mendengarkan dengan rendah hati tanpa merasa paling cepat atau paling hebat. Tetua Hutan menyambut permintaan maaf tersebut dengan anggukan penuh kebijaksanaan yang menenangkan suasana hutan. Kerendahan hati menjadikan persahabatan rimba kokoh bagai akar kayu tua. Ingatlah pesan indah ini: Kata yang terlanjur diucapkan tak bisa ditarik, rawatlah lidah dengan santun. Sekarang, tarik selimut hangatmu, pejamkan mata pelan-pelan... selamat tidur, dan mimpi indah.",
+    "word_count": 89,
+    "target_duration_seconds": 54,
     "moral_quote": "Kata yang terlanjur diucapkan tak bisa ditarik, rawatlah lidah dengan santun.",
     "moral_speaker": "Pesan Hikmah Dongeng",
     "voice_id": "id-ID-GadisNeural",
     "speed_multiplier": 1.0,
-    "tone_notes": "Warm bedtime storytelling, soothing, expressive character voices, calming bedtime cadence."
+    "tone_notes": "Warm bedtime storytelling, soothing, expressive, calming bedtime cadence."
   },
-  "script_text": "Di hamparan padang rumput hijau berembun segar, Kancil melangkah riang menikmati hangatnya cahaya mentari. Meski dianugerahi kelebihan istimewa, Kancil belajar bahwa kebanggaan berlebih hanya akan menjauhkan kawan sejati. Dengan rendah hati, ia mengulurkan salam persahabatan kepada Tetua Hutan yang menyambutnya dengan gembira. Tetua Hutan tersenyum bijak: 'Budi pekerti yang santun membuat siapa pun merasa aman di dekatmu.' Kata yang terlanjur diucapkan tak bisa ditarik, rawatlah lidah dengan santun. Sekarang, tarik selimut hangatmu, pejamkan matamu ya... selamat tidur, dan mimpi indah.",
+  "script_text": "Di hamparan bunga liar tempat kumbang-kumbang bersiap pulang, Kancil tersadar dari kekeliruan saat menghadapi Tetua Hutan. Dalam peristiwa kancil yang menyesal mengejek kura-kura lambat itu, Kancil belajar mendengarkan dengan rendah hati tanpa merasa paling cepat atau paling hebat. Tetua Hutan menyambut permintaan maaf tersebut dengan anggukan penuh kebijaksanaan yang menenangkan suasana hutan. Kerendahan hati menjadikan persahabatan rimba kokoh bagai akar kayu tua. Ingatlah pesan indah ini: Kata yang terlanjur diucapkan tak bisa ditarik, rawatlah lidah dengan santun. Sekarang, tarik selimut hangatmu, pejamkan mata pelan-pelan... selamat tidur, dan mimpi indah.",
   "social_fleet_distribution_metadata": {
     "title": "Kancil yang Menyesal Mengejek Kura-kura Lambat",
-    "caption": "Kancil yang Menyesal Mengejek Kura-kura Lambat\n\nDongeng fabel pengantar tidur penuh kehangatan dan pesan moral ramah anak. Mari temani si kecil tidur nyenyak malam ini. ✨🛌\n\nPesan moral: Kata yang terlanjur diucapkan tak bisa ditarik, rawatlah lidah dengan santun.\n\n#DitaDongeng #FabelAnak #CeritaAnak #DongengSebelumTidur #KidsStories #BedtimeStory #KakDita",
+    "caption": "Kancil yang Menyesal Mengejek Kura-kura Lambat\n\nKisah Kancil & Tetua Hutan malam ini mengajarkan: Kata yang terlanjur diucapkan tak bisa ditarik, rawatlah lidah dengan santun.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #sikapsantunberbica #DongengSebelumTidur #CeritaAnak #ParentingIslami",
     "tags": [
       "dongeng anak",
       "fabel anak",
       "cerita anak",
       "bedtime story",
-      "moral value",
-      "kak dita",
+      "sikap santun berbicara",
       "ditafable",
-      "dongeng tidur"
+      "dongeng sebelum tidur"
     ]
   },
   "production_prompts_for_fullmontage": {
     "midjourney_flux_visual_cues": [
       {
         "scene_id": "SCENE_01",
-        "timecode": "00:00 - 00:08",
-        "prompt": "A 3D animated CGI render of a young mouse deer standing on four delicate hooves, with chestnut coat and small smooth nub horns, bounding playfully across a sunlit forest trail beside a mossy stream, vertical 9:16 aspect ratio."
+        "timecode": "00:00 - 00:06",
+        "timeStart": 0.0,
+        "timeEnd": 6.0,
+        "prompt": "Establishing wide shot in 3D Pixar storybook style, lush emerald highland meadow dotted with wildflowers and gentle fireflies, warm golden-hour rim light, shallow depth of field, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_02",
-        "timecode": "00:08 - 00:22",
-        "prompt": "A 3D animated CGI render of the mouse deer standing with head bowed low and drooping ears before a wise ancient tortoise elder with moss-covered patterned shell near a clear pond, vertical 9:16 aspect ratio."
+        "timecode": "00:06 - 00:12",
+        "timeStart": 6.0,
+        "timeEnd": 12.0,
+        "prompt": "Introduction of clever miniature mouse deer with glossy brown coat resting in lush emerald highland meadow dotted with wildflowers and gentle fireflies, authentic four-legged animal posture naturally grounded, never humanoid standing, soft bokeh sparkles, storybook theme of Kancil yang Menyesal Mengejek Kura-kura Lamba, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_03",
-        "timecode": "00:22 - 00:38",
-        "prompt": "A 3D animated CGI render of the mouse deer using its little snout to gently nudge a ripe golden wild melon toward the patient tortoise elder on the clover lawn as a sincere peace offering, warm afternoon light, vertical 9:16 aspect ratio."
+        "timecode": "00:12 - 00:18",
+        "timeStart": 12.0,
+        "timeEnd": 18.0,
+        "prompt": "Medium shot of clever miniature mouse deer with glossy brown coat noticing subtle challenge ahead, expressive gentle eyes, authentic four-legged animal posture naturally grounded, never humanoid standing, moody twilight shadows, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_04",
-        "timecode": "00:38 - 00:52",
-        "prompt": "A 3D animated CGI render of the ancient tortoise elder smiling warmly with kind wrinkled eyes, resting a polite clawed foot near the mouse deer as woodland birds flutter happily overhead, vertical 9:16 aspect ratio."
+        "timecode": "00:18 - 00:24",
+        "timeStart": 18.0,
+        "timeEnd": 24.0,
+        "prompt": "3D Pixar scene of clever miniature mouse deer with glossy brown coat beside tiny glowing fireflies hovering nearby in lush emerald highland meadow dotted with wildflowers and gentle fireflies, honest emotional dialogue atmosphere, soft amber bounce light, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       },
       {
         "scene_id": "SCENE_05",
-        "timecode": "00:52 - 01:04",
-        "prompt": "A 3D animated CGI render of a serene forest glade at night, soft fireflies floating above the still pond, the mouse deer curled comfortably asleep on dry moss under the silver crescent moon, vertical 9:16 aspect ratio."
+        "timecode": "00:24 - 00:31",
+        "timeStart": 24.0,
+        "timeEnd": 31.0,
+        "prompt": "Close-up warm empathetic expression of clever miniature mouse deer with glossy brown coat making a kind thoughtful choice, authentic four-legged animal posture naturally grounded, never humanoid standing, volumetric forest glow, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_06",
+        "timecode": "00:31 - 00:38",
+        "timeStart": 31.0,
+        "timeEnd": 38.0,
+        "prompt": "Heartwarming cooperation between clever miniature mouse deer with glossy brown coat and tiny glowing fireflies hovering nearby, gentle glowing dust particles rising in the peaceful forest air, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_07",
+        "timecode": "00:38 - 00:44",
+        "timeStart": 38.0,
+        "timeEnd": 44.0,
+        "prompt": "Radiant peaceful resolution under twilight canopy, clever miniature mouse deer with glossy brown coat and tiny glowing fireflies hovering nearby calm together in harmony, golden lantern warmth, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_08",
+        "timecode": "00:44 - 00:50",
+        "timeStart": 44.0,
+        "timeEnd": 50.0,
+        "prompt": "Tranquil twilight transition as crescent moon rises over lush emerald highland meadow dotted with wildflowers and gentle fireflies, soft blue-gold dreamy color palette, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
+      },
+      {
+        "scene_id": "SCENE_09",
+        "timecode": "00:50 - 00:56",
+        "timeStart": 50.0,
+        "timeEnd": 56.0,
+        "prompt": "Cozy bedtime finale: clever miniature mouse deer with glossy brown coat curled up peacefully fast asleep under starry sky and fireflies, lullaby storybook atmosphere, Disney Pixar 3D animated film aesthetic, rich fur feather texture, family-friendly bedtime lighting --ar 9:16"
       }
     ]
   }

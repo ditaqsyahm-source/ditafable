@@ -12,18 +12,8 @@ import subprocess
 import argparse
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-def get_hermes_python():
-    """Dynamically resolve Hermes Python interpreter with fallback to sys.executable."""
-    # 1. Direct environment or explicit known path
-    tools_dir = os.path.expandvars(r"%LOCALAPPDATA%\hermes\tools")
-    if os.path.exists(tools_dir):
-        for entry in os.listdir(tools_dir):
-            if entry.startswith("python-") and os.path.exists(os.path.join(tools_dir, entry, "python.exe")):
-                return os.path.join(tools_dir, entry, "python.exe")
-    return sys.executable
-
-HERMES_PYTHON = get_hermes_python()
-FLUX_SCRIPT = r"C:\Users\K4G3\AppData\Local\hermes\scripts\flux_generate.py"
+HERMES_PYTHON = sys.executable
+FLUX_SCRIPT = r"c:\Users\K4G3\social-fleet-assets\.agents\scripts\flux_generate.py"
 
 def parse_timecode(tc):
     parts = tc.split("-")
@@ -125,7 +115,10 @@ def build_plates_for_day(day_num, force=False):
 
     for idx, sc in enumerate(cues, 1):
         sid = sc.get("scene_id") or f"SCENE_{idx:02d}"
-        t_start, t_end = parse_timecode(sc["timecode"])
+        if "timeStart" in sc and "timeEnd" in sc:
+            t_start, t_end = float(sc["timeStart"]), float(sc["timeEnd"])
+        else:
+            t_start, t_end = parse_timecode(sc["timecode"])
         prompt = sc["prompt"].replace("--ar 9:16", "").strip()
         img_name = f"scene_{idx:02d}.jpg"
         img_path = os.path.join(out_dir, img_name)
