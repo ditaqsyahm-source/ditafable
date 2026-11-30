@@ -3141,5 +3141,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 31,
+    "title": "Burung Walet yang Menenun Sarang Helai Demi Helai di Tebing Karang",
+    "video_file": "output/dita_fable_day_031_compressed.mp4",
+    "video_hash": "71bd085c4f915a45d270a2d4e516a952a2c7c1c039c208b166c77231c1b8f79e",
+    "timestamp": "2026-11-30T03:33:29.121194",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "zlKS6UFpvjw",
+        "url": "https://youtube.com/shorts/zlKS6UFpvjw"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b0cee86950de3426c6948ef",
+        "data": {
+          "_id": "6b0cee86950de3426c6948ef",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Burung Walet yang Menenun Sarang Helai Demi Helai di Tebing Karang",
+          "content": "Burung Walet yang Menenun Sarang Helai Demi Helai di Tebing Karang\n\nKisah Wali si Walet & Angin Laut malam ini mengajarkan: Ketekunan merajut masa depan helai demi helai menghasilkan tempat bernaung abadi.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #fokuspadatujuan #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b0cee87950de3426c6948f9",
+              "url": "https://media.zernio.com/media/1796009603745_5ba121ec6b147063_dita_fable_day_031_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-11-30T03:33:26.432Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-11-30T03:33:27.244Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-11-30T03:33:27.176Z",
+          "updatedAt": "2026-11-30T03:33:29.000Z",
+          "platforms": [
+            {
+              "_id": "6b0cee87950de3426c6948f5",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=2e425525&x-expires=1796112000&x-signature=jcaDCvYtq0Cs%2FL7OIJG%2BOHsCMfE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-11-30T03:33:26.432Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1796009605045_36a5e16df5b61b98_frame_01_day_031.jpg",
+                "tiktokUploadTimeoutAt": "2026-11-30T03:33:28.997Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7713801962013378566"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "ee9bca1eee247ce2c8a08bd253179ec7"
+            },
+            {
+              "_id": "6b0cee87950de3426c6948f6",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-11-30T03:33:26.432Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1796009605045_36a5e16df5b61b98_frame_01_day_031.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "ea8729821a6cd539eeeaabc5818112b5"
+            }
+          ]
+        }
+      }
+    }
   }
 ]

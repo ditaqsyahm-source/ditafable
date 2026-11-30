@@ -1,0 +1,193 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_031.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 98,
+  "duration_seconds": 47.34,
+  "duration_frames": 1136,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 11.635,
+      "duration": 11.585,
+      "text": "Di tepi aliran sungai hutan yang berkilau keemasan, Wali si Walet memulai langkah kecilnya melalui kisah burung walet yang menenun sarang helai demi helai di tebing karang."
+    },
+    {
+      "start": 11.635,
+      "end": 21.21,
+      "duration": 9.575,
+      "text": "Meski tantangan dari Angin Laut sempat menguji kesabarannya berkali-kali, Wali si Walet tetap tekun menata setiap bagian dengan teliti."
+    },
+    {
+      "start": 21.21,
+      "end": 28.259,
+      "duration": 7.049,
+      "text": "Satu per satu usaha sabarnya berbuah indah saat cahaya keemasan menyentuh ujung hutan."
+    },
+    {
+      "start": 28.259,
+      "end": 33.748,
+      "duration": 5.49,
+      "text": "Ketekunan yang lembut selalu mengantar langkah kecil menuju karya besar."
+    },
+    {
+      "start": 33.748,
+      "end": 42.292,
+      "duration": 8.544,
+      "text": "Ingatlah pesan indah ini: Ketekunan merajut masa depan helai demi helai menghasilkan tempat bernaung abadi."
+    },
+    {
+      "start": 42.292,
+      "end": 47.266,
+      "duration": 4.974,
+      "text": "Bintang-bintang kini berkedip lembut mengucapkan selamat malam."
+    },
+    {
+      "start": 47.266,
+      "end": 51.545,
+      "duration": 4.278,
+      "text": "Tutup matamu perlahan, tidur yang nyenyak ya."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.516,
+      "text": "Di tepi aliran sungai"
+    },
+    {
+      "start": 1.516,
+      "end": 3.539,
+      "text": "hutan yang berkilau keemasan,"
+    },
+    {
+      "start": 3.539,
+      "end": 5.005,
+      "text": "Wali si Walet memulai"
+    },
+    {
+      "start": 5.005,
+      "end": 7.099,
+      "text": "langkah kecilnya melalui kisah"
+    },
+    {
+      "start": 7.099,
+      "end": 8.843,
+      "text": "burung walet yang menenun"
+    },
+    {
+      "start": 8.843,
+      "end": 10.449,
+      "text": "sarang helai demi helai"
+    },
+    {
+      "start": 10.449,
+      "end": 11.635,
+      "text": "di tebing karang."
+    },
+    {
+      "start": 11.635,
+      "end": 13.535,
+      "text": "Meski tantangan dari Angin"
+    },
+    {
+      "start": 13.535,
+      "end": 15.874,
+      "text": "Laut sempat menguji kesabarannya"
+    },
+    {
+      "start": 15.874,
+      "end": 17.848,
+      "text": "berkali-kali, Wali si Walet"
+    },
+    {
+      "start": 17.848,
+      "end": 19.675,
+      "text": "tetap tekun menata setiap"
+    },
+    {
+      "start": 19.675,
+      "end": 21.21,
+      "text": "bagian dengan teliti."
+    },
+    {
+      "start": 21.21,
+      "end": 22.824,
+      "text": "Satu per satu usaha"
+    },
+    {
+      "start": 22.824,
+      "end": 25.117,
+      "text": "sabarnya berbuah indah saat"
+    },
+    {
+      "start": 25.117,
+      "end": 27.749,
+      "text": "cahaya keemasan menyentuh ujung"
+    },
+    {
+      "start": 27.749,
+      "end": 28.259,
+      "text": "hutan."
+    },
+    {
+      "start": 28.259,
+      "end": 30.455,
+      "text": "Ketekunan yang lembut selalu"
+    },
+    {
+      "start": 30.455,
+      "end": 32.807,
+      "text": "mengantar langkah kecil menuju"
+    },
+    {
+      "start": 32.807,
+      "end": 33.748,
+      "text": "karya besar."
+    },
+    {
+      "start": 33.748,
+      "end": 35.802,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 35.802,
+      "end": 38.102,
+      "text": "Ketekunan merajut masa depan"
+    },
+    {
+      "start": 38.102,
+      "end": 40.485,
+      "text": "helai demi helai menghasilkan"
+    },
+    {
+      "start": 40.485,
+      "end": 42.292,
+      "text": "tempat bernaung abadi."
+    },
+    {
+      "start": 42.292,
+      "end": 45.18,
+      "text": "Bintang-bintang kini berkedip lembut"
+    },
+    {
+      "start": 45.18,
+      "end": 47.266,
+      "text": "mengucapkan selamat malam."
+    },
+    {
+      "start": 47.266,
+      "end": 49.989,
+      "text": "Tutup matamu perlahan, tidur"
+    },
+    {
+      "start": 49.989,
+      "end": 51.545,
+      "text": "yang nyenyak ya."
+    }
+  ]
+}
