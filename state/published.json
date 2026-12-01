@@ -3245,5 +3245,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 32,
+    "title": "Kancil yang Menyesal Mengejek Kura-kura Lambat",
+    "video_file": "output/dita_fable_day_032_compressed.mp4",
+    "video_hash": "779777e2635ffe07dd38afbf96ffd76130cba0075a37d022893e11dd4233a5a5",
+    "timestamp": "2026-12-01T11:03:20.025516",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "B058XbCEqqA",
+        "url": "https://youtube.com/shorts/B058XbCEqqA"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b0ea9741024f75432b0448a",
+        "data": {
+          "_id": "6b0ea9741024f75432b0448a",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Kancil yang Menyesal Mengejek Kura-kura Lambat",
+          "content": "Kancil yang Menyesal Mengejek Kura-kura Lambat\n\nKisah Kancil & Tetua Hutan malam ini mengajarkan: Kata yang terlanjur diucapkan tak bisa ditarik, rawatlah lidah dengan santun.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #sikapsantunberbica #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b0ea9751024f75432b04490",
+              "url": "https://media.zernio.com/media/1796122993737_e5898067af0dcf66_dita_fable_day_032_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-01T11:03:16.526Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-01T11:03:18.100Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-01T11:03:17.957Z",
+          "updatedAt": "2026-12-01T11:03:19.903Z",
+          "platforms": [
+            {
+              "_id": "6b0ea9751024f75432b0448c",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=399e15ff&x-expires=1796281200&x-signature=RWpXICNyqYgdohfb3jngKiKAsxI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-01T11:03:16.526Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1796122994943_0a87867c3772dc74_frame_01_day_032.jpg",
+                "tiktokUploadTimeoutAt": "2026-12-01T11:03:19.899Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7714289460922271796"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "cdbfd0210783b5058481815401bb8d88"
+            },
+            {
+              "_id": "6b0ea9751024f75432b0448d",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-01T11:03:16.526Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1796122994943_0a87867c3772dc74_frame_01_day_032.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "abc7326b579d59169664bea91381169d"
+            }
+          ]
+        }
+      }
+    }
   }
 ]

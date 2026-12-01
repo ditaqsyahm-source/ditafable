@@ -1,0 +1,172 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_032.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 89,
+  "duration_seconds": 46.65,
+  "duration_frames": 1120,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 8.813,
+      "duration": 8.763,
+      "text": "Di hamparan bunga liar tempat kumbang-kumbang bersiap pulang, Kancil tersadar dari kekeliruan saat menghadapi Tetua Hutan."
+    },
+    {
+      "start": 8.813,
+      "end": 19.47,
+      "duration": 10.657,
+      "text": "Dalam peristiwa kancil yang menyesal mengejek kura-kura lambat itu, Kancil belajar mendengarkan dengan rendah hati tanpa merasa paling cepat atau paling hebat."
+    },
+    {
+      "start": 19.47,
+      "end": 27.421,
+      "duration": 7.951,
+      "text": "Tetua Hutan menyambut permintaan maaf tersebut dengan anggukan penuh kebijaksanaan yang menenangkan suasana hutan."
+    },
+    {
+      "start": 27.421,
+      "end": 33.608,
+      "duration": 6.187,
+      "text": "Kerendahan hati menjadikan persahabatan rimba kokoh bagai akar kayu tua."
+    },
+    {
+      "start": 33.608,
+      "end": 42.176,
+      "duration": 8.568,
+      "text": "Ingatlah pesan indah ini: Kata yang terlanjur diucapkan tak bisa ditarik, rawatlah lidah dengan santun."
+    },
+    {
+      "start": 42.176,
+      "end": 50.578,
+      "duration": 8.402,
+      "text": "Sekarang, tarik selimut hangatmu, pejamkan mata pelan-pelan... selamat tidur, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.67,
+      "text": "Di hamparan bunga liar"
+    },
+    {
+      "start": 1.67,
+      "end": 4.468,
+      "text": "tempat kumbang-kumbang bersiap pulang,"
+    },
+    {
+      "start": 4.468,
+      "end": 6.751,
+      "text": "Kancil tersadar dari kekeliruan"
+    },
+    {
+      "start": 6.751,
+      "end": 8.813,
+      "text": "saat menghadapi Tetua Hutan."
+    },
+    {
+      "start": 8.813,
+      "end": 10.681,
+      "text": "Dalam peristiwa kancil yang"
+    },
+    {
+      "start": 10.681,
+      "end": 13.034,
+      "text": "menyesal mengejek kura-kura lambat"
+    },
+    {
+      "start": 13.034,
+      "end": 15.249,
+      "text": "itu, Kancil belajar mendengarkan"
+    },
+    {
+      "start": 15.249,
+      "end": 16.91,
+      "text": "dengan rendah hati tanpa"
+    },
+    {
+      "start": 16.91,
+      "end": 18.57,
+      "text": "merasa paling cepat atau"
+    },
+    {
+      "start": 18.57,
+      "end": 19.47,
+      "text": "paling hebat."
+    },
+    {
+      "start": 19.47,
+      "end": 21.762,
+      "text": "Tetua Hutan menyambut permintaan"
+    },
+    {
+      "start": 21.762,
+      "end": 23.839,
+      "text": "maaf tersebut dengan anggukan"
+    },
+    {
+      "start": 23.839,
+      "end": 26.418,
+      "text": "penuh kebijaksanaan yang menenangkan"
+    },
+    {
+      "start": 26.418,
+      "end": 27.421,
+      "text": "suasana hutan."
+    },
+    {
+      "start": 27.421,
+      "end": 30.868,
+      "text": "Kerendahan hati menjadikan persahabatan"
+    },
+    {
+      "start": 30.868,
+      "end": 32.813,
+      "text": "rimba kokoh bagai akar"
+    },
+    {
+      "start": 32.813,
+      "end": 33.608,
+      "text": "kayu tua."
+    },
+    {
+      "start": 33.608,
+      "end": 35.75,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 35.75,
+      "end": 38.235,
+      "text": "Kata yang terlanjur diucapkan"
+    },
+    {
+      "start": 38.235,
+      "end": 40.462,
+      "text": "tak bisa ditarik, rawatlah"
+    },
+    {
+      "start": 40.462,
+      "end": 42.176,
+      "text": "lidah dengan santun."
+    },
+    {
+      "start": 42.176,
+      "end": 45.19,
+      "text": "Sekarang, tarik selimut hangatmu,"
+    },
+    {
+      "start": 45.19,
+      "end": 48.478,
+      "text": "pejamkan mata pelan-pelan... selamat"
+    },
+    {
+      "start": 48.478,
+      "end": 50.578,
+      "text": "tidur, dan mimpi indah."
+    }
+  ]
+}
