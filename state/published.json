@@ -3349,5 +3349,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 33,
+    "title": "Harimau Cilik yang Belajar Menghitung Bintang Saat Kesal",
+    "video_file": "output/dita_fable_day_033_compressed.mp4",
+    "video_hash": "83bfeb29bdf5a5d468b23dee6e77ce87a229d81d3216c915cc1cfbf003ce0584",
+    "timestamp": "2026-12-02T17:39:09.785352",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "LEYh7hDTsGk",
+        "url": "https://youtube.com/shorts/LEYh7hDTsGk"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b1057bb454e78ad9d1cae0d",
+        "data": {
+          "_id": "6b1057bb454e78ad9d1cae0d",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Harimau Cilik yang Belajar Menghitung Bintang Saat Kesal",
+          "content": "Harimau Cilik yang Belajar Menghitung Bintang Saat Kesal\n\nKisah Haru si Harimau & Ibu Harimau malam ini mengajarkan: Menghitung bintang di langit menenangkan amarah yang membara di dada.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #menghelanafaspanja #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b1057bb454e78ad9d1cae15",
+              "url": "https://media.zernio.com/media/1796233143715_f64f8453a712728b_dita_fable_day_033_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-02T17:39:07.076Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-02T17:39:08.047Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-02T17:39:07.951Z",
+          "updatedAt": "2026-12-02T17:39:09.648Z",
+          "platforms": [
+            {
+              "_id": "6b1057bb454e78ad9d1cae11",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=0d368079&x-expires=1796371200&x-signature=clIkSZRBtDypjGbEce4THkep4Y0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-02T17:39:07.076Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1796233145941_010e3c9dfb49868a_frame_01_day_033.jpg",
+                "tiktokUploadTimeoutAt": "2026-12-02T17:39:09.642Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7714762218281453588"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "a57192c8678a5bf3bf0110edc7ddc494"
+            },
+            {
+              "_id": "6b1057bb454e78ad9d1cae12",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-02T17:39:07.076Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1796233145941_010e3c9dfb49868a_frame_01_day_033.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "6d163360d3c3c68a1d6db1b985e8366e"
+            }
+          ]
+        }
+      }
+    }
   }
 ]

@@ -1,0 +1,193 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_033.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 101,
+  "duration_seconds": 48.49,
+  "duration_frames": 1164,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 10.759,
+      "duration": 10.709,
+      "text": "Tinggi di atas tebing batu yang diterpa angin malam yang sejuk, suara gemuruh emosi sempat mengusik ketenangan hati Haru si Harimau bersama Ibu Harimau."
+    },
+    {
+      "start": 10.759,
+      "end": 25.024,
+      "duration": 14.265,
+      "text": "Terinspirasi dari harimau cilik yang belajar menghitung bintang saat kesal, Haru si Harimau berhenti sejenak, menghitung tarikan napasnya dengan perlahan, lalu membiarkan rasa kesal larut bersama angin senja."
+    },
+    {
+      "start": 25.024,
+      "end": 30.939,
+      "duration": 5.915,
+      "text": "Hatinya kembali jernih bagai cermin telaga di bawah sinar bulan yang tenang."
+    },
+    {
+      "start": 30.939,
+      "end": 36.313,
+      "duration": 5.374,
+      "text": "Ketenteraman batin membuat segala masalah terasa jauh lebih ringan."
+    },
+    {
+      "start": 36.313,
+      "end": 43.568,
+      "duration": 7.255,
+      "text": "Ingatlah pesan indah ini: Menghitung bintang di langit menenangkan amarah yang membara di dada."
+    },
+    {
+      "start": 43.568,
+      "end": 48.452,
+      "duration": 4.884,
+      "text": "Langit malam sudah bertabur bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 48.452,
+      "end": 52.744,
+      "duration": 4.292,
+      "text": "Pejamkan mata dengan tenang, selamat tidur."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.58,
+      "text": "Tinggi di atas tebing"
+    },
+    {
+      "start": 1.58,
+      "end": 3.255,
+      "text": "batu yang diterpa angin"
+    },
+    {
+      "start": 3.255,
+      "end": 4.931,
+      "text": "malam yang sejuk, suara"
+    },
+    {
+      "start": 4.931,
+      "end": 7.044,
+      "text": "gemuruh emosi sempat mengusik"
+    },
+    {
+      "start": 7.044,
+      "end": 8.719,
+      "text": "ketenangan hati Haru si"
+    },
+    {
+      "start": 8.719,
+      "end": 10.759,
+      "text": "Harimau bersama Ibu Harimau."
+    },
+    {
+      "start": 10.759,
+      "end": 12.948,
+      "text": "Terinspirasi dari harimau cilik"
+    },
+    {
+      "start": 12.948,
+      "end": 15.137,
+      "text": "yang belajar menghitung bintang"
+    },
+    {
+      "start": 15.137,
+      "end": 16.479,
+      "text": "saat kesal, Haru si"
+    },
+    {
+      "start": 16.479,
+      "end": 19.021,
+      "text": "Harimau berhenti sejenak, menghitung"
+    },
+    {
+      "start": 19.021,
+      "end": 21.352,
+      "text": "tarikan napasnya dengan perlahan,"
+    },
+    {
+      "start": 21.352,
+      "end": 23.188,
+      "text": "lalu membiarkan rasa kesal"
+    },
+    {
+      "start": 23.188,
+      "end": 25.024,
+      "text": "larut bersama angin senja."
+    },
+    {
+      "start": 25.024,
+      "end": 27.262,
+      "text": "Hatinya kembali jernih bagai"
+    },
+    {
+      "start": 27.262,
+      "end": 29.021,
+      "text": "cermin telaga di bawah"
+    },
+    {
+      "start": 29.021,
+      "end": 30.939,
+      "text": "sinar bulan yang tenang."
+    },
+    {
+      "start": 30.939,
+      "end": 33.667,
+      "text": "Ketenteraman batin membuat segala"
+    },
+    {
+      "start": 33.667,
+      "end": 35.734,
+      "text": "masalah terasa jauh lebih"
+    },
+    {
+      "start": 35.734,
+      "end": 36.313,
+      "text": "ringan."
+    },
+    {
+      "start": 36.313,
+      "end": 38.284,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 38.284,
+      "end": 40.493,
+      "text": "Menghitung bintang di langit"
+    },
+    {
+      "start": 40.493,
+      "end": 42.937,
+      "text": "menenangkan amarah yang membara"
+    },
+    {
+      "start": 42.937,
+      "end": 43.568,
+      "text": "di dada."
+    },
+    {
+      "start": 43.568,
+      "end": 45.881,
+      "text": "Langit malam sudah bertabur"
+    },
+    {
+      "start": 45.881,
+      "end": 48.452,
+      "text": "bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 48.452,
+      "end": 51.313,
+      "text": "Pejamkan mata dengan tenang,"
+    },
+    {
+      "start": 51.313,
+      "end": 52.744,
+      "text": "selamat tidur."
+    }
+  ]
+}
