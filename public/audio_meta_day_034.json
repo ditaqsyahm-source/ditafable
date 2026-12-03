@@ -1,0 +1,193 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_034.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 94,
+  "duration_seconds": 45.26,
+  "duration_frames": 1086,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 11.815,
+      "duration": 11.765,
+      "text": "Di puncak dahan pohon kenari yang menyapa cahaya bulan sabit, Miko si Musang dan Kawan-kawan bekerja berdampingan dalam kisah musang cerdik dan teka-teki gua kristal hutan."
+    },
+    {
+      "start": 11.815,
+      "end": 20.901,
+      "duration": 9.085,
+      "text": "Ketika rintangan tampak sulit diurai sendirian, mereka saling bertukar akal sehat dan menyatukan tenaga dengan riang gembira."
+    },
+    {
+      "start": 20.901,
+      "end": 27.434,
+      "duration": 6.534,
+      "text": "Pintu jalan keluar akhirnya terbuka indah sebelum malam tiba di seluruh penjuru rimba."
+    },
+    {
+      "start": 27.434,
+      "end": 33.299,
+      "duration": 5.865,
+      "text": "Persatuan dan kecerdikan yang santun selalu menghadirkan cahaya harapan."
+    },
+    {
+      "start": 33.299,
+      "end": 40.179,
+      "duration": 6.88,
+      "text": "Ingatlah pesan indah ini: Pikiran yang tenang menemukan jalan keluar di lorong paling gelap."
+    },
+    {
+      "start": 40.179,
+      "end": 44.135,
+      "duration": 3.956,
+      "text": "Rimba pun terlelap dalam pelukan angin malam."
+    },
+    {
+      "start": 44.135,
+      "end": 49.625,
+      "duration": 5.49,
+      "text": "Tarik napas halus, pejamkan mata, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.538,
+      "text": "Di puncak dahan pohon"
+    },
+    {
+      "start": 1.538,
+      "end": 3.381,
+      "text": "kenari yang menyapa cahaya"
+    },
+    {
+      "start": 3.381,
+      "end": 4.799,
+      "text": "bulan sabit, Miko si"
+    },
+    {
+      "start": 4.799,
+      "end": 6.925,
+      "text": "Musang dan Kawan-kawan bekerja"
+    },
+    {
+      "start": 6.925,
+      "end": 9.122,
+      "text": "berdampingan dalam kisah musang"
+    },
+    {
+      "start": 9.122,
+      "end": 10.823,
+      "text": "cerdik dan teka-teki gua"
+    },
+    {
+      "start": 10.823,
+      "end": 11.815,
+      "text": "kristal hutan."
+    },
+    {
+      "start": 11.815,
+      "end": 13.993,
+      "text": "Ketika rintangan tampak sulit"
+    },
+    {
+      "start": 13.993,
+      "end": 16.32,
+      "text": "diurai sendirian, mereka saling"
+    },
+    {
+      "start": 16.32,
+      "end": 18.048,
+      "text": "bertukar akal sehat dan"
+    },
+    {
+      "start": 18.048,
+      "end": 20.3,
+      "text": "menyatukan tenaga dengan riang"
+    },
+    {
+      "start": 20.3,
+      "end": 20.901,
+      "text": "gembira."
+    },
+    {
+      "start": 20.901,
+      "end": 23.026,
+      "text": "Pintu jalan keluar akhirnya"
+    },
+    {
+      "start": 23.026,
+      "end": 25.151,
+      "text": "terbuka indah sebelum malam"
+    },
+    {
+      "start": 25.151,
+      "end": 26.962,
+      "text": "tiba di seluruh penjuru"
+    },
+    {
+      "start": 26.962,
+      "end": 27.434,
+      "text": "rimba."
+    },
+    {
+      "start": 27.434,
+      "end": 29.864,
+      "text": "Persatuan dan kecerdikan yang"
+    },
+    {
+      "start": 29.864,
+      "end": 32.629,
+      "text": "santun selalu menghadirkan cahaya"
+    },
+    {
+      "start": 32.629,
+      "end": 33.299,
+      "text": "harapan."
+    },
+    {
+      "start": 33.299,
+      "end": 35.232,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 35.232,
+      "end": 37.473,
+      "text": "Pikiran yang tenang menemukan"
+    },
+    {
+      "start": 37.473,
+      "end": 39.174,
+      "text": "jalan keluar di lorong"
+    },
+    {
+      "start": 39.174,
+      "end": 40.179,
+      "text": "paling gelap."
+    },
+    {
+      "start": 40.179,
+      "end": 42.337,
+      "text": "Rimba pun terlelap dalam"
+    },
+    {
+      "start": 42.337,
+      "end": 44.135,
+      "text": "pelukan angin malam."
+    },
+    {
+      "start": 44.135,
+      "end": 47.16,
+      "text": "Tarik napas halus, pejamkan"
+    },
+    {
+      "start": 47.16,
+      "end": 49.625,
+      "text": "mata, dan mimpi indah."
+    }
+  ]
+}

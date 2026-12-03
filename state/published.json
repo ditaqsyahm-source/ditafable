@@ -3453,5 +3453,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 34,
+    "title": "Musang Cerdik dan Teka-Teki Gua Kristal Hutan",
+    "video_file": "output/dita_fable_day_034_compressed.mp4",
+    "video_hash": "91e7a050170f4089c641458310a1c1dc4e72b3609a50cdcf984ae553f4b9e13f",
+    "timestamp": "2026-12-03T21:52:42.473358",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "11UIXAKvtsI",
+        "url": "https://youtube.com/shorts/11UIXAKvtsI"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b11e4a79693bc086b62ad43",
+        "data": {
+          "_id": "6b11e4a79693bc086b62ad43",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Musang Cerdik dan Teka-Teki Gua Kristal Hutan",
+          "content": "Musang Cerdik dan Teka-Teki Gua Kristal Hutan\n\nKisah Miko si Musang & Kawan-kawan malam ini mengajarkan: Pikiran yang tenang menemukan jalan keluar di lorong paling gelap.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #siasatcerdasmengha #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b11e4a89693bc086b62ad48",
+              "url": "https://media.zernio.com/media/1796334756486_125aacb42419216c_dita_fable_day_034_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-03T21:52:39.730Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-03T21:52:40.683Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-03T21:52:40.626Z",
+          "updatedAt": "2026-12-03T21:52:42.357Z",
+          "platforms": [
+            {
+              "_id": "6b11e4a89693bc086b62ad44",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=61d6faac&x-expires=1796454000&x-signature=aM2R85q6dcr3NpG2GFrvt80%2BmvE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my2",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-03T21:52:39.730Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1796334758482_78d52c34be1f41c3_frame_01_day_034.jpg",
+                "tiktokUploadTimeoutAt": "2026-12-03T21:52:42.355Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7715198786775140404"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "aeaf4023e57902d58535b932a41dd6cc"
+            },
+            {
+              "_id": "6b11e4a89693bc086b62ad45",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-03T21:52:39.730Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1796334758482_78d52c34be1f41c3_frame_01_day_034.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "cdbdd0e30884e9ba5523f1c57dae7e48"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
