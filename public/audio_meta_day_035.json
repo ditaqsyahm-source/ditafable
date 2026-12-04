@@ -1,0 +1,178 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_035.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 87,
+  "duration_seconds": 46.41,
+  "duration_frames": 1114,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 11.48,
+      "duration": 11.43,
+      "text": "Ketika riak danau memantulkan cahaya lentera kunang-kunang, Keluarga Berang-berang menghadapi ujian kecil tentang gemericik air sungai yang menghanyutkan beban lelah hari ini."
+    },
+    {
+      "start": 11.48,
+      "end": 17.962,
+      "duration": 6.482,
+      "text": "Awalnya hati Keluarga Berang-berang sempat gentar membayangkan teguran dari Penghuni Rimba."
+    },
+    {
+      "start": 17.962,
+      "end": 24.38,
+      "duration": 6.418,
+      "text": "Namun ia memilih menarik napas tenang dan berbicara jujur sejelas embun pagi."
+    },
+    {
+      "start": 24.38,
+      "end": 33.632,
+      "duration": 9.253,
+      "text": "Penghuni Rimba pun tersenyum teduh sambil berkata, 'Keberanian mengakui kebenaran selalu menjaga hati tetap ringan.'"
+    },
+    {
+      "start": 33.632,
+      "end": 41.764,
+      "duration": 8.131,
+      "text": "Ingatlah pesan indah ini: Biarkan air sungai membilas lelahmu, pejamkan mata dalam damai."
+    },
+    {
+      "start": 41.764,
+      "end": 46.725,
+      "duration": 4.961,
+      "text": "Bintang-bintang kini berkedip lembut mengucapkan selamat malam."
+    },
+    {
+      "start": 46.725,
+      "end": 51.004,
+      "duration": 4.278,
+      "text": "Tutup matamu perlahan, tidur yang nyenyak ya."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 2.0,
+      "text": "Ketika riak danau memantulkan"
+    },
+    {
+      "start": 2.0,
+      "end": 4.555,
+      "text": "cahaya lentera kunang-kunang, Keluarga"
+    },
+    {
+      "start": 4.555,
+      "end": 6.975,
+      "text": "Berang-berang menghadapi ujian kecil"
+    },
+    {
+      "start": 6.975,
+      "end": 8.858,
+      "text": "tentang gemericik air sungai"
+    },
+    {
+      "start": 8.858,
+      "end": 10.875,
+      "text": "yang menghanyutkan beban lelah"
+    },
+    {
+      "start": 10.875,
+      "end": 11.48,
+      "text": "hari ini."
+    },
+    {
+      "start": 11.48,
+      "end": 14.029,
+      "text": "Awalnya hati Keluarga Berang-berang"
+    },
+    {
+      "start": 14.029,
+      "end": 16.505,
+      "text": "sempat gentar membayangkan teguran"
+    },
+    {
+      "start": 16.505,
+      "end": 17.962,
+      "text": "dari Penghuni Rimba."
+    },
+    {
+      "start": 17.962,
+      "end": 20.016,
+      "text": "Namun ia memilih menarik"
+    },
+    {
+      "start": 20.016,
+      "end": 22.241,
+      "text": "napas tenang dan berbicara"
+    },
+    {
+      "start": 22.241,
+      "end": 24.38,
+      "text": "jujur sejelas embun pagi."
+    },
+    {
+      "start": 24.38,
+      "end": 26.673,
+      "text": "Penghuni Rimba pun tersenyum"
+    },
+    {
+      "start": 26.673,
+      "end": 29.374,
+      "text": "teduh sambil berkata, 'Keberanian"
+    },
+    {
+      "start": 29.374,
+      "end": 32.076,
+      "text": "mengakui kebenaran selalu menjaga"
+    },
+    {
+      "start": 32.076,
+      "end": 33.632,
+      "text": "hati tetap ringan.'"
+    },
+    {
+      "start": 33.632,
+      "end": 35.996,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 35.996,
+      "end": 38.549,
+      "text": "Biarkan air sungai membilas"
+    },
+    {
+      "start": 38.549,
+      "end": 41.197,
+      "text": "lelahmu, pejamkan mata dalam"
+    },
+    {
+      "start": 41.197,
+      "end": 41.764,
+      "text": "damai."
+    },
+    {
+      "start": 41.764,
+      "end": 44.645,
+      "text": "Bintang-bintang kini berkedip lembut"
+    },
+    {
+      "start": 44.645,
+      "end": 46.725,
+      "text": "mengucapkan selamat malam."
+    },
+    {
+      "start": 46.725,
+      "end": 49.448,
+      "text": "Tutup matamu perlahan, tidur"
+    },
+    {
+      "start": 49.448,
+      "end": 51.004,
+      "text": "yang nyenyak ya."
+    }
+  ]
+}

@@ -3557,5 +3557,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 35,
+    "title": "Gemericik Air Sungai yang Menghanyutkan Beban Lelah Hari Ini",
+    "video_file": "output/dita_fable_day_035_compressed.mp4",
+    "video_hash": "d79897e2baebb0e87030c0a2bce5da10f9d6cb1176f420f3121f282932d8f59e",
+    "timestamp": "2026-12-04T11:10:27.651330",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "C1tmFWYkAoA",
+        "url": "https://youtube.com/shorts/C1tmFWYkAoA"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b129fa0bf180584f04a1b1d",
+        "data": {
+          "_id": "6b129fa0bf180584f04a1b1d",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Gemericik Air Sungai yang Menghanyutkan Beban Lelah Hari Ini",
+          "content": "Gemericik Air Sungai yang Menghanyutkan Beban Lelah Hari Ini\n\nKisah Keluarga Berang-berang malam ini mengajarkan: Biarkan air sungai membilas lelahmu, pejamkan mata dalam damai.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #refleksimalamhanga #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b129fa1bf180584f04a1b2d",
+              "url": "https://media.zernio.com/media/1796382622287_7d797411c12f23e3_dita_fable_day_035_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-04T11:10:24.479Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-04T11:10:25.885Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-04T11:10:25.802Z",
+          "updatedAt": "2026-12-04T11:10:27.481Z",
+          "platforms": [
+            {
+              "_id": "6b129fa1bf180584f04a1b29",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=63523eb3&x-expires=1796540400&x-signature=MZrTgC0FBsmahlbEnHJy6sRQYdA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-04T11:10:24.479Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1796382623382_a3d1f07acd6b2923_frame_01_day_035.jpg",
+                "tiktokUploadTimeoutAt": "2026-12-04T11:10:27.477Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7715404537728682004"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "f97657e0f91f66a8a72d09d7f5bbc080"
+            },
+            {
+              "_id": "6b129fa1bf180584f04a1b2a",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-04T11:10:24.479Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1796382623382_a3d1f07acd6b2923_frame_01_day_035.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "f61d391cd27a7ebb3c3f864309c18779"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
