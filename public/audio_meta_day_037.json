@@ -1,0 +1,198 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_037.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 100,
+  "duration_seconds": 48.37,
+  "duration_frames": 1161,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 10.334,
+      "duration": 10.284,
+      "text": "Di dekat gua kristal kecil yang memantulkan sinar rembulan, Koli si Koala menyaksikan Beruang Madu membutuhkan uluran tangan saat menempuh hari yang berat."
+    },
+    {
+      "start": 10.334,
+      "end": 18.194,
+      "duration": 7.861,
+      "text": "Tanpa banyak bicara, Koli si Koala membagikan bekal terbaik miliknya dengan sepenuh ketulusan hati."
+    },
+    {
+      "start": 18.194,
+      "end": 25.681,
+      "duration": 7.487,
+      "text": "Di bawah naungan ranting rimba yang teduh, kebersamaan hangat langsung mencairkan rasa lelah mereka."
+    },
+    {
+      "start": 25.681,
+      "end": 35.823,
+      "duration": 10.142,
+      "text": "Kisah koala pemalu yang membawa daun eukaliptus wangi untuk beruang sakit malam itu membuktikan bahwa berbagi tidak pernah membuat kita kekurangan."
+    },
+    {
+      "start": 35.823,
+      "end": 43.388,
+      "duration": 7.564,
+      "text": "Ingatlah pesan indah ini: Hadiah paling berharga adalah perhatian tulus di saat kawan terbaring."
+    },
+    {
+      "start": 43.388,
+      "end": 48.272,
+      "duration": 4.884,
+      "text": "Langit malam sudah bertabur bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 48.272,
+      "end": 52.564,
+      "duration": 4.292,
+      "text": "Pejamkan mata dengan tenang, selamat tidur."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.421,
+      "text": "Di dekat gua kristal"
+    },
+    {
+      "start": 1.421,
+      "end": 3.341,
+      "text": "kecil yang memantulkan sinar"
+    },
+    {
+      "start": 3.341,
+      "end": 4.918,
+      "text": "rembulan, Koli si Koala"
+    },
+    {
+      "start": 4.918,
+      "end": 7.386,
+      "text": "menyaksikan Beruang Madu membutuhkan"
+    },
+    {
+      "start": 7.386,
+      "end": 9.237,
+      "text": "uluran tangan saat menempuh"
+    },
+    {
+      "start": 9.237,
+      "end": 10.334,
+      "text": "hari yang berat."
+    },
+    {
+      "start": 10.334,
+      "end": 12.381,
+      "text": "Tanpa banyak bicara, Koli"
+    },
+    {
+      "start": 12.381,
+      "end": 14.428,
+      "text": "si Koala membagikan bekal"
+    },
+    {
+      "start": 14.428,
+      "end": 16.966,
+      "text": "terbaik miliknya dengan sepenuh"
+    },
+    {
+      "start": 16.966,
+      "end": 18.194,
+      "text": "ketulusan hati."
+    },
+    {
+      "start": 18.194,
+      "end": 20.046,
+      "text": "Di bawah naungan ranting"
+    },
+    {
+      "start": 20.046,
+      "end": 22.285,
+      "text": "rimba yang teduh, kebersamaan"
+    },
+    {
+      "start": 22.285,
+      "end": 24.678,
+      "text": "hangat langsung mencairkan rasa"
+    },
+    {
+      "start": 24.678,
+      "end": 25.681,
+      "text": "lelah mereka."
+    },
+    {
+      "start": 25.681,
+      "end": 27.324,
+      "text": "Kisah koala pemalu yang"
+    },
+    {
+      "start": 27.324,
+      "end": 29.395,
+      "text": "membawa daun eukaliptus wangi"
+    },
+    {
+      "start": 29.395,
+      "end": 31.181,
+      "text": "untuk beruang sakit malam"
+    },
+    {
+      "start": 31.181,
+      "end": 33.252,
+      "text": "itu membuktikan bahwa berbagi"
+    },
+    {
+      "start": 33.252,
+      "end": 35.037,
+      "text": "tidak pernah membuat kita"
+    },
+    {
+      "start": 35.037,
+      "end": 35.823,
+      "text": "kekurangan."
+    },
+    {
+      "start": 35.823,
+      "end": 37.857,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 37.857,
+      "end": 40.216,
+      "text": "Hadiah paling berharga adalah"
+    },
+    {
+      "start": 40.216,
+      "end": 42.086,
+      "text": "perhatian tulus di saat"
+    },
+    {
+      "start": 42.086,
+      "end": 43.388,
+      "text": "kawan terbaring."
+    },
+    {
+      "start": 43.388,
+      "end": 45.701,
+      "text": "Langit malam sudah bertabur"
+    },
+    {
+      "start": 45.701,
+      "end": 48.272,
+      "text": "bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 48.272,
+      "end": 51.133,
+      "text": "Pejamkan mata dengan tenang,"
+    },
+    {
+      "start": 51.133,
+      "end": 52.564,
+      "text": "selamat tidur."
+    }
+  ]
+}

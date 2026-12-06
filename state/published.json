@@ -3765,5 +3765,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 37,
+    "title": "Koala Pemalu yang Membawa Daun Eukaliptus Wangi untuk Beruang Sakit",
+    "video_file": "output/dita_fable_day_037_compressed.mp4",
+    "video_hash": "d3e45eed791c615f37971180a1331f62def9ba4dfca773d3f118b508232dfe9a",
+    "timestamp": "2026-12-06T03:21:48.238502",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "g5RqtIYc7Jo",
+        "url": "https://youtube.com/shorts/g5RqtIYc7Jo"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b14d4c9978b3d31c018434d",
+        "data": {
+          "_id": "6b14d4c9978b3d31c018434d",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Koala Pemalu yang Membawa Daun Eukaliptus Wangi untuk Beruang Sakit",
+          "content": "Koala Pemalu yang Membawa Daun Eukaliptus Wangi untuk Beruang Sakit\n\nKisah Koli si Koala & Beruang Madu malam ini mengajarkan: Hadiah paling berharga adalah perhatian tulus di saat kawan terbaring.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #menghibursahabatya #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b14d4c9978b3d31c0184354",
+              "url": "https://media.zernio.com/media/1796527302564_72c2a45aa5ad2b27_dita_fable_day_037_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-06T03:21:45.107Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-06T03:21:45.902Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-06T03:21:45.810Z",
+          "updatedAt": "2026-12-06T03:21:48.122Z",
+          "platforms": [
+            {
+              "_id": "6b14d4c9978b3d31c0184350",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=5ece21dd&x-expires=1796626800&x-signature=zGzDff%2Bbm72s%2FuXaoC59fOBi9XA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-06T03:21:45.107Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1796527304122_19a6cf072ec0d72d_frame_01_day_037.jpg",
+                "tiktokUploadTimeoutAt": "2026-12-06T03:21:48.120Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7716025588276578305"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "10b7fd08b0944172b2322d7843e9930a"
+            },
+            {
+              "_id": "6b14d4c9978b3d31c0184351",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-06T03:21:45.107Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1796527304122_19a6cf072ec0d72d_frame_01_day_037.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "7debd94b5a1f1146723f947aabd24916"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
