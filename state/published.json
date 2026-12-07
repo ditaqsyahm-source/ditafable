@@ -3869,5 +3869,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 38,
+    "title": "Marmut yang Bangun Pagi Mengumpulkan Biji Bunga Matahari",
+    "video_file": "output/dita_fable_day_038_compressed.mp4",
+    "video_hash": "e7c4f00044be9e69d09eac85bcaa48ef9a7a43e2eddb476f386ea75fe76ab8db",
+    "timestamp": "2026-12-07T03:37:21.517543",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "cmCgYY9NKME",
+        "url": "https://youtube.com/shorts/cmCgYY9NKME"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b1629eed010792c8121ddb0",
+        "data": {
+          "_id": "6b1629eed010792c8121ddb0",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Marmut yang Bangun Pagi Mengumpulkan Biji Bunga Matahari",
+          "content": "Marmut yang Bangun Pagi Mengumpulkan Biji Bunga Matahari\n\nKisah Mimi si Marmut & Musang malam ini mengajarkan: Kemenangan pertama setiap hari diraih saat melangkah bangun pagi.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #melawanrasamalas #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b1629efd010792c8121ddb7",
+              "url": "https://media.zernio.com/media/1796614635395_2dd73100b9ebc932_dita_fable_day_038_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-07T03:37:18.107Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-07T03:37:19.286Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-07T03:37:19.001Z",
+          "updatedAt": "2026-12-07T03:37:21.281Z",
+          "platforms": [
+            {
+              "_id": "6b1629eed010792c8121ddb3",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=06fa0c0c&x-expires=1796709600&x-signature=CSILIyn8Jhf11xz6szByEgOfX2o%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my2",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-07T03:37:18.107Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1796614636894_c288036265907048_frame_01_day_038.jpg",
+                "tiktokUploadTimeoutAt": "2026-12-07T03:37:20.874Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7716400822216640513"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "2ea21da78b9e5dee5426017dc3d01f80"
+            },
+            {
+              "_id": "6b1629eed010792c8121ddb4",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-07T03:37:18.107Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1796614636894_c288036265907048_frame_01_day_038.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "83002560054e69e8fe4e545dd376cfa6"
+            }
+          ]
+        }
+      }
+    }
   }
 ]

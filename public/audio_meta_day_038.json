@@ -1,0 +1,188 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_038.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 93,
+  "duration_seconds": 46.77,
+  "duration_frames": 1122,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 12.022,
+      "duration": 11.972,
+      "text": "Ketika pepohonan raksasa meneduhkan sudut rimba yang damai, Mimi si Marmut memulai langkah kecilnya melalui kisah marmut yang bangun pagi mengumpulkan biji bunga matahari."
+    },
+    {
+      "start": 12.022,
+      "end": 21.571,
+      "duration": 9.549,
+      "text": "Meski tantangan dari Musang sempat menguji kesabarannya berkali-kali, Mimi si Marmut tetap tekun menata setiap bagian dengan teliti."
+    },
+    {
+      "start": 21.571,
+      "end": 28.632,
+      "duration": 7.062,
+      "text": "Satu per satu usaha sabarnya berbuah indah saat cahaya keemasan menyentuh ujung hutan."
+    },
+    {
+      "start": 28.632,
+      "end": 34.135,
+      "duration": 5.503,
+      "text": "Ketekunan yang lembut selalu mengantar langkah kecil menuju karya besar."
+    },
+    {
+      "start": 34.135,
+      "end": 41.519,
+      "duration": 7.384,
+      "text": "Ingatlah pesan indah ini: Kemenangan pertama setiap hari diraih saat melangkah bangun pagi."
+    },
+    {
+      "start": 41.519,
+      "end": 45.475,
+      "duration": 3.956,
+      "text": "Rimba pun terlelap dalam pelukan angin malam."
+    },
+    {
+      "start": 45.475,
+      "end": 50.965,
+      "duration": 5.49,
+      "text": "Tarik napas halus, pejamkan mata, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 2.574,
+      "text": "Ketika pepohonan raksasa meneduhkan"
+    },
+    {
+      "start": 2.574,
+      "end": 4.233,
+      "text": "sudut rimba yang damai,"
+    },
+    {
+      "start": 4.233,
+      "end": 5.82,
+      "text": "Mimi si Marmut memulai"
+    },
+    {
+      "start": 5.82,
+      "end": 7.983,
+      "text": "langkah kecilnya melalui kisah"
+    },
+    {
+      "start": 7.983,
+      "end": 9.642,
+      "text": "marmut yang bangun pagi"
+    },
+    {
+      "start": 9.642,
+      "end": 12.022,
+      "text": "mengumpulkan biji bunga matahari."
+    },
+    {
+      "start": 12.022,
+      "end": 14.036,
+      "text": "Meski tantangan dari Musang"
+    },
+    {
+      "start": 14.036,
+      "end": 17.095,
+      "text": "sempat menguji kesabarannya berkali-kali,"
+    },
+    {
+      "start": 17.095,
+      "end": 18.587,
+      "text": "Mimi si Marmut tetap"
+    },
+    {
+      "start": 18.587,
+      "end": 20.527,
+      "text": "tekun menata setiap bagian"
+    },
+    {
+      "start": 20.527,
+      "end": 21.571,
+      "text": "dengan teliti."
+    },
+    {
+      "start": 21.571,
+      "end": 23.187,
+      "text": "Satu per satu usaha"
+    },
+    {
+      "start": 23.187,
+      "end": 25.484,
+      "text": "sabarnya berbuah indah saat"
+    },
+    {
+      "start": 25.484,
+      "end": 28.122,
+      "text": "cahaya keemasan menyentuh ujung"
+    },
+    {
+      "start": 28.122,
+      "end": 28.632,
+      "text": "hutan."
+    },
+    {
+      "start": 28.632,
+      "end": 30.833,
+      "text": "Ketekunan yang lembut selalu"
+    },
+    {
+      "start": 30.833,
+      "end": 33.192,
+      "text": "mengantar langkah kecil menuju"
+    },
+    {
+      "start": 33.192,
+      "end": 34.135,
+      "text": "karya besar."
+    },
+    {
+      "start": 34.135,
+      "end": 36.233,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 36.233,
+      "end": 38.75,
+      "text": "Kemenangan pertama setiap hari"
+    },
+    {
+      "start": 38.75,
+      "end": 41.099,
+      "text": "diraih saat melangkah bangun"
+    },
+    {
+      "start": 41.099,
+      "end": 41.519,
+      "text": "pagi."
+    },
+    {
+      "start": 41.519,
+      "end": 43.677,
+      "text": "Rimba pun terlelap dalam"
+    },
+    {
+      "start": 43.677,
+      "end": 45.475,
+      "text": "pelukan angin malam."
+    },
+    {
+      "start": 45.475,
+      "end": 48.5,
+      "text": "Tarik napas halus, pejamkan"
+    },
+    {
+      "start": 48.5,
+      "end": 50.965,
+      "text": "mata, dan mimpi indah."
+    }
+  ]
+}
