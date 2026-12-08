@@ -3973,5 +3973,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 39,
+    "title": "Katak Kolam yang Belajar Mengapresiasi Nyanyian Jangkrik Malam",
+    "video_file": "output/dita_fable_day_039_compressed.mp4",
+    "video_hash": "7b8e6dee7973319ab86a94ff76925565483a5961df12ad774138445f78b073b5",
+    "timestamp": "2026-12-08T07:49:54.758839",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "k6aERtMtE-Y",
+        "url": "https://youtube.com/shorts/k6aERtMtE-Y"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b17b69f9de6b60e7c02b292",
+        "data": {
+          "_id": "6b17b69f9de6b60e7c02b292",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Katak Kolam yang Belajar Mengapresiasi Nyanyian Jangkrik Malam",
+          "content": "Katak Kolam yang Belajar Mengapresiasi Nyanyian Jangkrik Malam\n\nKisah Koko si Katak & Jangkrik malam ini mengajarkan: Setiap suara di alam memiliki melodi indah dalam harmoni semesta.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #menghormatiperanor #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b17b6a09de6b60e7c02b29d",
+              "url": "https://media.zernio.com/media/1796716189050_26f8957406f85ee8_dita_fable_day_039_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-08T07:49:51.986Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-08T07:49:52.907Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-08T07:49:52.849Z",
+          "updatedAt": "2026-12-08T07:49:54.559Z",
+          "platforms": [
+            {
+              "_id": "6b17b6a09de6b60e7c02b299",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=abfc717d&x-expires=1796886000&x-signature=53IRTWISBISOmx9ds7YnFZhJgq4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my2",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-08T07:49:51.986Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1796716190654_0bdb6a8cdd0da59a_frame_01_day_039.jpg",
+                "tiktokUploadTimeoutAt": "2026-12-08T07:49:54.557Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7716836980994312213"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "991786604ee1f238294e2eb0b7349146"
+            },
+            {
+              "_id": "6b17b6a09de6b60e7c02b29a",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-08T07:49:51.986Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1796716190654_0bdb6a8cdd0da59a_frame_01_day_039.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "8000e993179bbf71843a9afe1cef527b"
+            }
+          ]
+        }
+      }
+    }
   }
 ]

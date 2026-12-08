@@ -1,0 +1,188 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_039.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 93,
+  "duration_seconds": 46.73,
+  "duration_frames": 1122,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 8.22,
+      "duration": 8.17,
+      "text": "Saat senja menyentuh permukaan telaga yang bening, Koko si Katak tersadar dari kekeliruan saat menghadapi Jangkrik."
+    },
+    {
+      "start": 8.22,
+      "end": 19.986,
+      "duration": 11.765,
+      "text": "Dalam peristiwa katak kolam yang belajar mengapresiasi nyanyian jangkrik malam itu, Koko si Katak belajar mendengarkan dengan rendah hati tanpa merasa paling cepat atau paling hebat."
+    },
+    {
+      "start": 19.986,
+      "end": 27.705,
+      "duration": 7.719,
+      "text": "Jangkrik menyambut permintaan maaf tersebut dengan anggukan penuh kebijaksanaan yang menenangkan suasana hutan."
+    },
+    {
+      "start": 27.705,
+      "end": 33.878,
+      "duration": 6.174,
+      "text": "Kerendahan hati menjadikan persahabatan rimba kokoh bagai akar kayu tua."
+    },
+    {
+      "start": 33.878,
+      "end": 41.584,
+      "duration": 7.705,
+      "text": "Ingatlah pesan indah ini: Setiap suara di alam memiliki melodi indah dalam harmoni semesta."
+    },
+    {
+      "start": 41.584,
+      "end": 46.558,
+      "duration": 4.974,
+      "text": "Bintang-bintang kini berkedip lembut mengucapkan selamat malam."
+    },
+    {
+      "start": 46.558,
+      "end": 50.836,
+      "duration": 4.278,
+      "text": "Tutup matamu perlahan, tidur yang nyenyak ya."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 2.238,
+      "text": "Saat senja menyentuh permukaan"
+    },
+    {
+      "start": 2.238,
+      "end": 3.989,
+      "text": "telaga yang bening, Koko"
+    },
+    {
+      "start": 3.989,
+      "end": 5.594,
+      "text": "si Katak tersadar dari"
+    },
+    {
+      "start": 5.594,
+      "end": 8.22,
+      "text": "kekeliruan saat menghadapi Jangkrik."
+    },
+    {
+      "start": 8.22,
+      "end": 10.025,
+      "text": "Dalam peristiwa katak kolam"
+    },
+    {
+      "start": 10.025,
+      "end": 12.365,
+      "text": "yang belajar mengapresiasi nyanyian"
+    },
+    {
+      "start": 12.365,
+      "end": 13.969,
+      "text": "jangkrik malam itu, Koko"
+    },
+    {
+      "start": 13.969,
+      "end": 15.908,
+      "text": "si Katak belajar mendengarkan"
+    },
+    {
+      "start": 15.908,
+      "end": 17.512,
+      "text": "dengan rendah hati tanpa"
+    },
+    {
+      "start": 17.512,
+      "end": 19.117,
+      "text": "merasa paling cepat atau"
+    },
+    {
+      "start": 19.117,
+      "end": 19.986,
+      "text": "paling hebat."
+    },
+    {
+      "start": 19.986,
+      "end": 22.416,
+      "text": "Jangkrik menyambut permintaan maaf"
+    },
+    {
+      "start": 22.416,
+      "end": 24.56,
+      "text": "tersebut dengan anggukan penuh"
+    },
+    {
+      "start": 24.56,
+      "end": 27.276,
+      "text": "kebijaksanaan yang menenangkan suasana"
+    },
+    {
+      "start": 27.276,
+      "end": 27.705,
+      "text": "hutan."
+    },
+    {
+      "start": 27.705,
+      "end": 31.144,
+      "text": "Kerendahan hati menjadikan persahabatan"
+    },
+    {
+      "start": 31.144,
+      "end": 33.084,
+      "text": "rimba kokoh bagai akar"
+    },
+    {
+      "start": 33.084,
+      "end": 33.878,
+      "text": "kayu tua."
+    },
+    {
+      "start": 33.878,
+      "end": 36.067,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 36.067,
+      "end": 37.819,
+      "text": "Setiap suara di alam"
+    },
+    {
+      "start": 37.819,
+      "end": 40.183,
+      "text": "memiliki melodi indah dalam"
+    },
+    {
+      "start": 40.183,
+      "end": 41.584,
+      "text": "harmoni semesta."
+    },
+    {
+      "start": 41.584,
+      "end": 44.472,
+      "text": "Bintang-bintang kini berkedip lembut"
+    },
+    {
+      "start": 44.472,
+      "end": 46.558,
+      "text": "mengucapkan selamat malam."
+    },
+    {
+      "start": 46.558,
+      "end": 49.28,
+      "text": "Tutup matamu perlahan, tidur"
+    },
+    {
+      "start": 49.28,
+      "end": 50.836,
+      "text": "yang nyenyak ya."
+    }
+  ]
+}
