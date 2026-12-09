@@ -1,0 +1,182 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_040.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 97,
+  "duration_seconds": 48.17,
+  "duration_frames": 1156,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 10.707,
+      "duration": 10.657,
+      "text": "Di puncak dahan pohon kenari yang menyapa cahaya bulan sabit, suara gemuruh emosi sempat mengusik ketenangan hati Kiki si Kijang bersama Pohon Kenari."
+    },
+    {
+      "start": 10.707,
+      "end": 25.269,
+      "duration": 14.562,
+      "text": "Terinspirasi dari kijang emas yang memilih memaafkan ranting yang menusuk kakinya, Kiki si Kijang berhenti sejenak, menghitung tarikan napasnya dengan perlahan, lalu membiarkan rasa kesal larut bersama angin senja."
+    },
+    {
+      "start": 25.269,
+      "end": 31.197,
+      "duration": 5.928,
+      "text": "Hatinya kembali jernih bagai cermin telaga di bawah sinar bulan yang tenang."
+    },
+    {
+      "start": 31.197,
+      "end": 36.571,
+      "duration": 5.374,
+      "text": "Ketenteraman batin membuat segala masalah terasa jauh lebih ringan."
+    },
+    {
+      "start": 36.571,
+      "end": 43.478,
+      "duration": 6.907,
+      "text": "Ingatlah pesan indah ini: Melepaskan dendam menjaga langkah kaki tetap lincah melompat."
+    },
+    {
+      "start": 43.478,
+      "end": 51.893,
+      "duration": 8.415,
+      "text": "Sekarang, tarik selimut hangatmu, pejamkan mata pelan-pelan... selamat tidur, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.593,
+      "text": "Di puncak dahan pohon"
+    },
+    {
+      "start": 1.593,
+      "end": 3.504,
+      "text": "kenari yang menyapa cahaya"
+    },
+    {
+      "start": 3.504,
+      "end": 5.415,
+      "text": "bulan sabit, suara gemuruh"
+    },
+    {
+      "start": 5.415,
+      "end": 7.767,
+      "text": "emosi sempat mengusik ketenangan"
+    },
+    {
+      "start": 7.767,
+      "end": 9.164,
+      "text": "hati Kiki si Kijang"
+    },
+    {
+      "start": 9.164,
+      "end": 10.707,
+      "text": "bersama Pohon Kenari."
+    },
+    {
+      "start": 10.707,
+      "end": 12.747,
+      "text": "Terinspirasi dari kijang emas"
+    },
+    {
+      "start": 12.747,
+      "end": 14.858,
+      "text": "yang memilih memaafkan ranting"
+    },
+    {
+      "start": 14.858,
+      "end": 16.687,
+      "text": "yang menusuk kakinya, Kiki"
+    },
+    {
+      "start": 16.687,
+      "end": 18.586,
+      "text": "si Kijang berhenti sejenak,"
+    },
+    {
+      "start": 18.586,
+      "end": 20.978,
+      "text": "menghitung tarikan napasnya dengan"
+    },
+    {
+      "start": 20.978,
+      "end": 23.088,
+      "text": "perlahan, lalu membiarkan rasa"
+    },
+    {
+      "start": 23.088,
+      "end": 24.847,
+      "text": "kesal larut bersama angin"
+    },
+    {
+      "start": 24.847,
+      "end": 25.269,
+      "text": "senja."
+    },
+    {
+      "start": 25.269,
+      "end": 27.512,
+      "text": "Hatinya kembali jernih bagai"
+    },
+    {
+      "start": 27.512,
+      "end": 29.274,
+      "text": "cermin telaga di bawah"
+    },
+    {
+      "start": 29.274,
+      "end": 31.197,
+      "text": "sinar bulan yang tenang."
+    },
+    {
+      "start": 31.197,
+      "end": 33.925,
+      "text": "Ketenteraman batin membuat segala"
+    },
+    {
+      "start": 33.925,
+      "end": 35.992,
+      "text": "masalah terasa jauh lebih"
+    },
+    {
+      "start": 35.992,
+      "end": 36.571,
+      "text": "ringan."
+    },
+    {
+      "start": 36.571,
+      "end": 38.602,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 38.602,
+      "end": 41.284,
+      "text": "Melepaskan dendam menjaga langkah"
+    },
+    {
+      "start": 41.284,
+      "end": 43.478,
+      "text": "kaki tetap lincah melompat."
+    },
+    {
+      "start": 43.478,
+      "end": 46.496,
+      "text": "Sekarang, tarik selimut hangatmu,"
+    },
+    {
+      "start": 46.496,
+      "end": 49.789,
+      "text": "pejamkan mata pelan-pelan... selamat"
+    },
+    {
+      "start": 49.789,
+      "end": 51.893,
+      "text": "tidur, dan mimpi indah."
+    }
+  ]
+}

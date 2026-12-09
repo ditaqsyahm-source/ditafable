@@ -4077,5 +4077,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 40,
+    "title": "Kijang Emas yang Memilih Memaafkan Ranting yang Menusuk Kakinya",
+    "video_file": "output/dita_fable_day_040_compressed.mp4",
+    "video_hash": "584d271b07faa8a57fe72ff33f008e239d89e11b41dee99c3acb361d55664305",
+    "timestamp": "2026-12-09T06:52:41.810660",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "NraNli5k5aA",
+        "url": "https://youtube.com/shorts/NraNli5k5aA"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b18fab612a67d7084eeef10",
+        "data": {
+          "_id": "6b18fab612a67d7084eeef10",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Kijang Emas yang Memilih Memaafkan Ranting yang Menusuk Kakinya",
+          "content": "Kijang Emas yang Memilih Memaafkan Ranting yang Menusuk Kakinya\n\nKisah Kiki si Kijang & Pohon Kenari malam ini mengajarkan: Melepaskan dendam menjaga langkah kaki tetap lincah melompat.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #menahandiridarimem #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b18fab712a67d7084eeef18",
+              "url": "https://media.zernio.com/media/1796799155143_c44a6bd284e827aa_dita_fable_day_040_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-09T06:52:38.110Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-09T06:52:39.739Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-09T06:52:39.484Z",
+          "updatedAt": "2026-12-09T06:52:41.660Z",
+          "platforms": [
+            {
+              "_id": "6b18fab712a67d7084eeef14",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=abfc717d&x-expires=1796886000&x-signature=53IRTWISBISOmx9ds7YnFZhJgq4%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my2",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-09T06:52:38.110Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1796799156862_c6bfd67dacdcb154_frame_01_day_040.jpg",
+                "tiktokUploadTimeoutAt": "2026-12-09T06:52:41.658Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7717193018596804615"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "c57c470058e6d24a872adaff1356788c"
+            },
+            {
+              "_id": "6b18fab712a67d7084eeef15",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-09T06:52:38.110Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1796799156862_c6bfd67dacdcb154_frame_01_day_040.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "d257a0788f686b64842438eeef2a06e2"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
