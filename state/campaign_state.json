@@ -1,9 +1,9 @@
 {
   "channel": "@ditafable",
-  "active_day": 40,
-  "next_day": 41,
-  "total_published": 40,
-  "last_updated": "2026-12-09T06:52:41.824Z",
+  "active_day": 41,
+  "next_day": 42,
+  "total_published": 41,
+  "last_updated": "2026-12-10T10:32:54.685Z",
   "pipeline_status": {
     "day_001": "PUBLISHED",
     "day_002": "PUBLISHED",
@@ -44,7 +44,8 @@
     "day_037": "PUBLISHED",
     "day_038": "PUBLISHED",
     "day_039": "PUBLISHED",
-    "day_040": "PUBLISHED"
+    "day_040": "PUBLISHED",
+    "day_041": "PUBLISHED"
   },
   "distribution": {
     "tiktok": {
@@ -64,5 +65,5 @@
       "status": "CONNECTED"
     }
   },
-  "last_published_video": "output/dita_fable_day_040_compressed.mp4"
+  "last_published_video": "output/dita_fable_day_041_compressed.mp4"
 }

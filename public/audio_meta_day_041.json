@@ -1,0 +1,183 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_041.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 89,
+  "duration_seconds": 47.28,
+  "duration_frames": 1135,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 12.975,
+      "duration": 12.925,
+      "text": "Ketika riak danau memantulkan cahaya lentera kunang-kunang, Seluruh Hewan Rimba dan Penghuni Rimba bekerja berdampingan dalam kisah rombongan berang-berang dan rusa membersihkan sungai tercemar."
+    },
+    {
+      "start": 12.975,
+      "end": 22.06,
+      "duration": 9.085,
+      "text": "Ketika rintangan tampak sulit diurai sendirian, mereka saling bertukar akal sehat dan menyatukan tenaga dengan riang gembira."
+    },
+    {
+      "start": 22.06,
+      "end": 28.607,
+      "duration": 6.546,
+      "text": "Pintu jalan keluar akhirnya terbuka indah sebelum malam tiba di seluruh penjuru rimba."
+    },
+    {
+      "start": 28.607,
+      "end": 34.471,
+      "duration": 5.865,
+      "text": "Persatuan dan kecerdikan yang santun selalu menghadirkan cahaya harapan."
+    },
+    {
+      "start": 34.471,
+      "end": 42.486,
+      "duration": 8.014,
+      "text": "Ingatlah pesan indah ini: Bersama-sama, sungai yang tersumbat kembali mengalirkan air jernih."
+    },
+    {
+      "start": 42.486,
+      "end": 47.395,
+      "duration": 4.91,
+      "text": "Langit malam sudah bertabur bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 47.395,
+      "end": 51.688,
+      "duration": 4.292,
+      "text": "Pejamkan mata dengan tenang, selamat tidur."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 2.033,
+      "text": "Ketika riak danau memantulkan"
+    },
+    {
+      "start": 2.033,
+      "end": 4.563,
+      "text": "cahaya lentera kunang-kunang, Seluruh"
+    },
+    {
+      "start": 4.563,
+      "end": 6.205,
+      "text": "Hewan Rimba dan Penghuni"
+    },
+    {
+      "start": 6.205,
+      "end": 8.393,
+      "text": "Rimba bekerja berdampingan dalam"
+    },
+    {
+      "start": 8.393,
+      "end": 10.65,
+      "text": "kisah rombongan berang-berang dan"
+    },
+    {
+      "start": 10.65,
+      "end": 12.975,
+      "text": "rusa membersihkan sungai tercemar."
+    },
+    {
+      "start": 12.975,
+      "end": 15.152,
+      "text": "Ketika rintangan tampak sulit"
+    },
+    {
+      "start": 15.152,
+      "end": 17.48,
+      "text": "diurai sendirian, mereka saling"
+    },
+    {
+      "start": 17.48,
+      "end": 19.207,
+      "text": "bertukar akal sehat dan"
+    },
+    {
+      "start": 19.207,
+      "end": 21.459,
+      "text": "menyatukan tenaga dengan riang"
+    },
+    {
+      "start": 21.459,
+      "end": 22.06,
+      "text": "gembira."
+    },
+    {
+      "start": 22.06,
+      "end": 24.19,
+      "text": "Pintu jalan keluar akhirnya"
+    },
+    {
+      "start": 24.19,
+      "end": 26.319,
+      "text": "terbuka indah sebelum malam"
+    },
+    {
+      "start": 26.319,
+      "end": 28.134,
+      "text": "tiba di seluruh penjuru"
+    },
+    {
+      "start": 28.134,
+      "end": 28.607,
+      "text": "rimba."
+    },
+    {
+      "start": 28.607,
+      "end": 31.036,
+      "text": "Persatuan dan kecerdikan yang"
+    },
+    {
+      "start": 31.036,
+      "end": 33.801,
+      "text": "santun selalu menghadirkan cahaya"
+    },
+    {
+      "start": 33.801,
+      "end": 34.471,
+      "text": "harapan."
+    },
+    {
+      "start": 34.471,
+      "end": 36.673,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 36.673,
+      "end": 39.756,
+      "text": "Bersama-sama, sungai yang tersumbat"
+    },
+    {
+      "start": 39.756,
+      "end": 42.486,
+      "text": "kembali mengalirkan air jernih."
+    },
+    {
+      "start": 42.486,
+      "end": 44.811,
+      "text": "Langit malam sudah bertabur"
+    },
+    {
+      "start": 44.811,
+      "end": 47.395,
+      "text": "bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 47.395,
+      "end": 50.257,
+      "text": "Pejamkan mata dengan tenang,"
+    },
+    {
+      "start": 50.257,
+      "end": 51.688,
+      "text": "selamat tidur."
+    }
+  ]
+}
