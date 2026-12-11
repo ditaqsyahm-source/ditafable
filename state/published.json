@@ -4285,5 +4285,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 42,
+    "title": "Pohon Beringin Kuno yang Memeluk Seluruh Penghuni Hutan dalam Tidur",
+    "video_file": "output/dita_fable_day_042_compressed.mp4",
+    "video_hash": "f4ab488803e7c24e1338c71122b62ee69a153738dba4424714ccc2287a0d5039",
+    "timestamp": "2026-12-11T11:41:29.473724",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "cUjz2UtTEvs",
+        "url": "https://youtube.com/shorts/cUjz2UtTEvs"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b1be1657caea1833439b006",
+        "data": {
+          "_id": "6b1be1657caea1833439b006",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Pohon Beringin Kuno yang Memeluk Seluruh Penghuni Hutan dalam Tidur",
+          "content": "Pohon Beringin Kuno yang Memeluk Seluruh Penghuni Hutan dalam Tidur\n\nKisah Pohon Beringin & Satwa Rimba malam ini mengajarkan: Kamu aman di sini, di bawah naungan pohon cinta yang rindang.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #dongengpengantarti #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b1be1677caea1833439b021",
+              "url": "https://media.zernio.com/media/1796989282635_5a5f12a75e96b144_dita_fable_day_042_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-11T11:41:25.897Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-11T11:41:27.311Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-11T11:41:27.235Z",
+          "updatedAt": "2026-12-11T11:41:29.241Z",
+          "platforms": [
+            {
+              "_id": "6b1be1677caea1833439b01d",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=61062f15&x-expires=1797145200&x-signature=66ZniWh5byX1T4sDvhyI8OB%2BKO0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-11T11:41:25.897Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1796989284525_2c3455e185685580_frame_01_day_042.jpg",
+                "tiktokUploadTimeoutAt": "2026-12-11T11:41:29.223Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7718009943941498887"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "1017fbc3c2308b821d41da3d027bc95a"
+            },
+            {
+              "_id": "6b1be1677caea1833439b01e",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-11T11:41:25.897Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1796989284525_2c3455e185685580_frame_01_day_042.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "cda1c5a506c736f50d388a9adec28fca"
+            }
+          ]
+        }
+      }
+    }
   }
 ]

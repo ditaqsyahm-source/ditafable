@@ -1,0 +1,183 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_042.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 95,
+  "duration_seconds": 45.19,
+  "duration_frames": 1085,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 11.21,
+      "duration": 11.16,
+      "text": "Tinggi di atas tebing batu yang diterpa angin malam yang sejuk, Pohon Beringin menghadapi ujian kecil tentang pohon beringin kuno yang memeluk seluruh penghuni hutan dalam tidur."
+    },
+    {
+      "start": 11.21,
+      "end": 17.421,
+      "duration": 6.211,
+      "text": "Awalnya hati Pohon Beringin sempat gentar membayangkan teguran dari Satwa Rimba."
+    },
+    {
+      "start": 17.421,
+      "end": 23.852,
+      "duration": 6.43,
+      "text": "Namun ia memilih menarik napas tenang dan berbicara jujur sejelas embun pagi."
+    },
+    {
+      "start": 23.852,
+      "end": 33.04,
+      "duration": 9.188,
+      "text": "Satwa Rimba pun tersenyum teduh sambil berkata, 'Keberanian mengakui kebenaran selalu menjaga hati tetap ringan.'"
+    },
+    {
+      "start": 33.04,
+      "end": 40.604,
+      "duration": 7.564,
+      "text": "Ingatlah pesan indah ini: Kamu aman di sini, di bawah naungan pohon cinta yang rindang."
+    },
+    {
+      "start": 40.604,
+      "end": 44.56,
+      "duration": 3.956,
+      "text": "Rimba pun terlelap dalam pelukan angin malam."
+    },
+    {
+      "start": 44.56,
+      "end": 50.05,
+      "duration": 5.49,
+      "text": "Tarik napas halus, pejamkan mata, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.413,
+      "text": "Tinggi di atas tebing"
+    },
+    {
+      "start": 1.413,
+      "end": 2.905,
+      "text": "batu yang diterpa angin"
+    },
+    {
+      "start": 2.905,
+      "end": 4.397,
+      "text": "malam yang sejuk, Pohon"
+    },
+    {
+      "start": 4.397,
+      "end": 6.409,
+      "text": "Beringin menghadapi ujian kecil"
+    },
+    {
+      "start": 6.409,
+      "end": 8.16,
+      "text": "tentang pohon beringin kuno"
+    },
+    {
+      "start": 8.16,
+      "end": 10.042,
+      "text": "yang memeluk seluruh penghuni"
+    },
+    {
+      "start": 10.042,
+      "end": 11.21,
+      "text": "hutan dalam tidur."
+    },
+    {
+      "start": 11.21,
+      "end": 13.36,
+      "text": "Awalnya hati Pohon Beringin"
+    },
+    {
+      "start": 13.36,
+      "end": 16.067,
+      "text": "sempat gentar membayangkan teguran"
+    },
+    {
+      "start": 16.067,
+      "end": 17.421,
+      "text": "dari Satwa Rimba."
+    },
+    {
+      "start": 17.421,
+      "end": 19.479,
+      "text": "Namun ia memilih menarik"
+    },
+    {
+      "start": 19.479,
+      "end": 21.708,
+      "text": "napas tenang dan berbicara"
+    },
+    {
+      "start": 21.708,
+      "end": 23.852,
+      "text": "jujur sejelas embun pagi."
+    },
+    {
+      "start": 23.852,
+      "end": 25.94,
+      "text": "Satwa Rimba pun tersenyum"
+    },
+    {
+      "start": 25.94,
+      "end": 28.697,
+      "text": "teduh sambil berkata, 'Keberanian"
+    },
+    {
+      "start": 28.697,
+      "end": 31.453,
+      "text": "mengakui kebenaran selalu menjaga"
+    },
+    {
+      "start": 31.453,
+      "end": 33.04,
+      "text": "hati tetap ringan.'"
+    },
+    {
+      "start": 33.04,
+      "end": 35.291,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 35.291,
+      "end": 36.912,
+      "text": "Kamu aman di sini,"
+    },
+    {
+      "start": 36.912,
+      "end": 38.893,
+      "text": "di bawah naungan pohon"
+    },
+    {
+      "start": 38.893,
+      "end": 40.604,
+      "text": "cinta yang rindang."
+    },
+    {
+      "start": 40.604,
+      "end": 42.762,
+      "text": "Rimba pun terlelap dalam"
+    },
+    {
+      "start": 42.762,
+      "end": 44.56,
+      "text": "pelukan angin malam."
+    },
+    {
+      "start": 44.56,
+      "end": 47.585,
+      "text": "Tarik napas halus, pejamkan"
+    },
+    {
+      "start": 47.585,
+      "end": 50.05,
+      "text": "mata, dan mimpi indah."
+    }
+  ]
+}
