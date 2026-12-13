@@ -1,0 +1,182 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_044.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 96,
+  "duration_seconds": 51.07,
+  "duration_frames": 1226,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 11.609,
+      "duration": 11.559,
+      "text": "Ketika riak danau memantulkan cahaya lentera kunang-kunang, Karakter Satwa Hutan Rimba menyaksikan Penghuni Rimba membutuhkan uluran tangan saat menempuh hari yang berat."
+    },
+    {
+      "start": 11.609,
+      "end": 20.192,
+      "duration": 8.582,
+      "text": "Tanpa banyak bicara, Karakter Satwa Hutan Rimba membagikan bekal terbaik miliknya dengan sepenuh ketulusan hati."
+    },
+    {
+      "start": 20.192,
+      "end": 27.679,
+      "duration": 7.487,
+      "text": "Di bawah naungan ranting rimba yang teduh, kebersamaan hangat langsung mencairkan rasa lelah mereka."
+    },
+    {
+      "start": 27.679,
+      "end": 38.671,
+      "duration": 10.992,
+      "text": "Kisah selasa w07: hikmah fabel rimba - integritas & janji malam itu membuktikan bahwa berbagi tidak pernah membuat kita kekurangan."
+    },
+    {
+      "start": 38.671,
+      "end": 46.584,
+      "duration": 7.912,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai integritas & janji dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 46.584,
+      "end": 54.973,
+      "duration": 8.389,
+      "text": "Sekarang, tarik selimut hangatmu, pejamkan mata pelan-pelan... selamat tidur, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 2.082,
+      "text": "Ketika riak danau memantulkan"
+    },
+    {
+      "start": 2.082,
+      "end": 4.744,
+      "text": "cahaya lentera kunang-kunang, Karakter"
+    },
+    {
+      "start": 4.744,
+      "end": 6.775,
+      "text": "Satwa Hutan Rimba menyaksikan"
+    },
+    {
+      "start": 6.775,
+      "end": 9.087,
+      "text": "Penghuni Rimba membutuhkan uluran"
+    },
+    {
+      "start": 9.087,
+      "end": 10.838,
+      "text": "tangan saat menempuh hari"
+    },
+    {
+      "start": 10.838,
+      "end": 11.609,
+      "text": "yang berat."
+    },
+    {
+      "start": 11.609,
+      "end": 13.893,
+      "text": "Tanpa banyak bicara, Karakter"
+    },
+    {
+      "start": 13.893,
+      "end": 16.097,
+      "text": "Satwa Hutan Rimba membagikan"
+    },
+    {
+      "start": 16.097,
+      "end": 18.381,
+      "text": "bekal terbaik miliknya dengan"
+    },
+    {
+      "start": 18.381,
+      "end": 20.192,
+      "text": "sepenuh ketulusan hati."
+    },
+    {
+      "start": 20.192,
+      "end": 22.044,
+      "text": "Di bawah naungan ranting"
+    },
+    {
+      "start": 22.044,
+      "end": 24.283,
+      "text": "rimba yang teduh, kebersamaan"
+    },
+    {
+      "start": 24.283,
+      "end": 26.676,
+      "text": "hangat langsung mencairkan rasa"
+    },
+    {
+      "start": 26.676,
+      "end": 27.679,
+      "text": "lelah mereka."
+    },
+    {
+      "start": 27.679,
+      "end": 29.756,
+      "text": "Kisah selasa w07: hikmah"
+    },
+    {
+      "start": 29.756,
+      "end": 31.833,
+      "text": "fabel rimba - integritas"
+    },
+    {
+      "start": 31.833,
+      "end": 33.305,
+      "text": "& janji malam itu"
+    },
+    {
+      "start": 33.305,
+      "end": 35.988,
+      "text": "membuktikan bahwa berbagi tidak"
+    },
+    {
+      "start": 35.988,
+      "end": 38.671,
+      "text": "pernah membuat kita kekurangan."
+    },
+    {
+      "start": 38.671,
+      "end": 40.798,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 40.798,
+      "end": 43.351,
+      "text": "Menumbuhkan nilai integritas &"
+    },
+    {
+      "start": 43.351,
+      "end": 46.159,
+      "text": "janji dalam kehidupan sehari-hari"
+    },
+    {
+      "start": 46.159,
+      "end": 46.584,
+      "text": "anak."
+    },
+    {
+      "start": 46.584,
+      "end": 49.593,
+      "text": "Sekarang, tarik selimut hangatmu,"
+    },
+    {
+      "start": 49.593,
+      "end": 52.876,
+      "text": "pejamkan mata pelan-pelan... selamat"
+    },
+    {
+      "start": 52.876,
+      "end": 54.973,
+      "text": "tidur, dan mimpi indah."
+    }
+  ]
+}
