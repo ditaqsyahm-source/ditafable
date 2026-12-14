@@ -1,0 +1,198 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_045.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 100,
+  "duration_seconds": 50.38,
+  "duration_frames": 1209,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 14.238,
+      "duration": 14.188,
+      "text": "Di jantung hutan rimba yang harum oleh aroma kayu manis dan pinus, Karakter Satwa Hutan Rimba memulai langkah kecilnya melalui kisah rabu w07: hikmah fabel rimba - integritas & janji."
+    },
+    {
+      "start": 14.238,
+      "end": 24.998,
+      "duration": 10.76,
+      "text": "Meski tantangan dari Penghuni Rimba sempat menguji kesabarannya berkali-kali, Karakter Satwa Hutan Rimba tetap tekun menata setiap bagian dengan teliti."
+    },
+    {
+      "start": 24.998,
+      "end": 32.047,
+      "duration": 7.049,
+      "text": "Satu per satu usaha sabarnya berbuah indah saat cahaya keemasan menyentuh ujung hutan."
+    },
+    {
+      "start": 32.047,
+      "end": 37.55,
+      "duration": 5.503,
+      "text": "Ketekunan yang lembut selalu mengantar langkah kecil menuju karya besar."
+    },
+    {
+      "start": 37.55,
+      "end": 45.437,
+      "duration": 7.887,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai integritas & janji dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 45.437,
+      "end": 50.321,
+      "duration": 4.884,
+      "text": "Langit malam sudah bertabur bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 50.321,
+      "end": 54.613,
+      "duration": 4.292,
+      "text": "Pejamkan mata dengan tenang, selamat tidur."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.823,
+      "text": "Di jantung hutan rimba"
+    },
+    {
+      "start": 1.823,
+      "end": 3.516,
+      "text": "yang harum oleh aroma"
+    },
+    {
+      "start": 3.516,
+      "end": 5.209,
+      "text": "kayu manis dan pinus,"
+    },
+    {
+      "start": 5.209,
+      "end": 7.305,
+      "text": "Karakter Satwa Hutan Rimba"
+    },
+    {
+      "start": 7.305,
+      "end": 9.885,
+      "text": "memulai langkah kecilnya melalui"
+    },
+    {
+      "start": 9.885,
+      "end": 11.658,
+      "text": "kisah rabu w07: hikmah"
+    },
+    {
+      "start": 11.658,
+      "end": 13.593,
+      "text": "fabel rimba - integritas"
+    },
+    {
+      "start": 13.593,
+      "end": 14.238,
+      "text": "& janji."
+    },
+    {
+      "start": 14.238,
+      "end": 16.346,
+      "text": "Meski tantangan dari Penghuni"
+    },
+    {
+      "start": 16.346,
+      "end": 18.746,
+      "text": "Rimba sempat menguji kesabarannya"
+    },
+    {
+      "start": 18.746,
+      "end": 21.217,
+      "text": "berkali-kali, Karakter Satwa Hutan"
+    },
+    {
+      "start": 21.217,
+      "end": 22.962,
+      "text": "Rimba tetap tekun menata"
+    },
+    {
+      "start": 22.962,
+      "end": 24.998,
+      "text": "setiap bagian dengan teliti."
+    },
+    {
+      "start": 24.998,
+      "end": 26.612,
+      "text": "Satu per satu usaha"
+    },
+    {
+      "start": 26.612,
+      "end": 28.905,
+      "text": "sabarnya berbuah indah saat"
+    },
+    {
+      "start": 28.905,
+      "end": 31.537,
+      "text": "cahaya keemasan menyentuh ujung"
+    },
+    {
+      "start": 31.537,
+      "end": 32.047,
+      "text": "hutan."
+    },
+    {
+      "start": 32.047,
+      "end": 34.248,
+      "text": "Ketekunan yang lembut selalu"
+    },
+    {
+      "start": 34.248,
+      "end": 36.607,
+      "text": "mengantar langkah kecil menuju"
+    },
+    {
+      "start": 36.607,
+      "end": 37.55,
+      "text": "karya besar."
+    },
+    {
+      "start": 37.55,
+      "end": 39.67,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 39.67,
+      "end": 42.214,
+      "text": "Menumbuhkan nilai integritas &"
+    },
+    {
+      "start": 42.214,
+      "end": 45.013,
+      "text": "janji dalam kehidupan sehari-hari"
+    },
+    {
+      "start": 45.013,
+      "end": 45.437,
+      "text": "anak."
+    },
+    {
+      "start": 45.437,
+      "end": 47.75,
+      "text": "Langit malam sudah bertabur"
+    },
+    {
+      "start": 47.75,
+      "end": 50.321,
+      "text": "bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 50.321,
+      "end": 53.182,
+      "text": "Pejamkan mata dengan tenang,"
+    },
+    {
+      "start": 53.182,
+      "end": 54.613,
+      "text": "selamat tidur."
+    }
+  ]
+}
