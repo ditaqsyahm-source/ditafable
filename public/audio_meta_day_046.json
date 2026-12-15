@@ -1,0 +1,193 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_046.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 100,
+  "duration_seconds": 51.72,
+  "duration_frames": 1241,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 10.14,
+      "duration": 10.09,
+      "text": "Di dekat gua kristal kecil yang memantulkan sinar rembulan, Karakter Satwa Hutan Rimba tersadar dari kekeliruan saat menghadapi Penghuni Rimba."
+    },
+    {
+      "start": 10.14,
+      "end": 24.431,
+      "duration": 14.291,
+      "text": "Dalam peristiwa kamis w07: hikmah fabel rimba - integritas & janji itu, Karakter Satwa Hutan Rimba belajar mendengarkan dengan rendah hati tanpa merasa paling cepat atau paling hebat."
+    },
+    {
+      "start": 24.431,
+      "end": 32.525,
+      "duration": 8.094,
+      "text": "Penghuni Rimba menyambut permintaan maaf tersebut dengan anggukan penuh kebijaksanaan yang menenangkan suasana hutan."
+    },
+    {
+      "start": 32.525,
+      "end": 38.737,
+      "duration": 6.211,
+      "text": "Kerendahan hati menjadikan persahabatan rimba kokoh bagai akar kayu tua."
+    },
+    {
+      "start": 38.737,
+      "end": 46.687,
+      "duration": 7.95,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai integritas & janji dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 46.687,
+      "end": 50.643,
+      "duration": 3.956,
+      "text": "Rimba pun terlelap dalam pelukan angin malam."
+    },
+    {
+      "start": 50.643,
+      "end": 56.132,
+      "duration": 5.49,
+      "text": "Tarik napas halus, pejamkan mata, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.502,
+      "text": "Di dekat gua kristal"
+    },
+    {
+      "start": 1.502,
+      "end": 3.534,
+      "text": "kecil yang memantulkan sinar"
+    },
+    {
+      "start": 3.534,
+      "end": 5.712,
+      "text": "rembulan, Karakter Satwa Hutan"
+    },
+    {
+      "start": 5.712,
+      "end": 7.89,
+      "text": "Rimba tersadar dari kekeliruan"
+    },
+    {
+      "start": 7.89,
+      "end": 10.14,
+      "text": "saat menghadapi Penghuni Rimba."
+    },
+    {
+      "start": 10.14,
+      "end": 12.239,
+      "text": "Dalam peristiwa kamis w07:"
+    },
+    {
+      "start": 12.239,
+      "end": 13.854,
+      "text": "hikmah fabel rimba -"
+    },
+    {
+      "start": 13.854,
+      "end": 15.711,
+      "text": "integritas & janji itu,"
+    },
+    {
+      "start": 15.711,
+      "end": 17.81,
+      "text": "Karakter Satwa Hutan Rimba"
+    },
+    {
+      "start": 17.81,
+      "end": 20.555,
+      "text": "belajar mendengarkan dengan rendah"
+    },
+    {
+      "start": 20.555,
+      "end": 22.493,
+      "text": "hati tanpa merasa paling"
+    },
+    {
+      "start": 22.493,
+      "end": 24.431,
+      "text": "cepat atau paling hebat."
+    },
+    {
+      "start": 24.431,
+      "end": 26.916,
+      "text": "Penghuni Rimba menyambut permintaan"
+    },
+    {
+      "start": 26.916,
+      "end": 28.975,
+      "text": "maaf tersebut dengan anggukan"
+    },
+    {
+      "start": 28.975,
+      "end": 31.531,
+      "text": "penuh kebijaksanaan yang menenangkan"
+    },
+    {
+      "start": 31.531,
+      "end": 32.525,
+      "text": "suasana hutan."
+    },
+    {
+      "start": 32.525,
+      "end": 35.986,
+      "text": "Kerendahan hati menjadikan persahabatan"
+    },
+    {
+      "start": 35.986,
+      "end": 37.938,
+      "text": "rimba kokoh bagai akar"
+    },
+    {
+      "start": 37.938,
+      "end": 38.737,
+      "text": "kayu tua."
+    },
+    {
+      "start": 38.737,
+      "end": 40.874,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 40.874,
+      "end": 43.439,
+      "text": "Menumbuhkan nilai integritas &"
+    },
+    {
+      "start": 43.439,
+      "end": 46.26,
+      "text": "janji dalam kehidupan sehari-hari"
+    },
+    {
+      "start": 46.26,
+      "end": 46.687,
+      "text": "anak."
+    },
+    {
+      "start": 46.687,
+      "end": 48.845,
+      "text": "Rimba pun terlelap dalam"
+    },
+    {
+      "start": 48.845,
+      "end": 50.643,
+      "text": "pelukan angin malam."
+    },
+    {
+      "start": 50.643,
+      "end": 53.668,
+      "text": "Tarik napas halus, pejamkan"
+    },
+    {
+      "start": 53.668,
+      "end": 56.132,
+      "text": "mata, dan mimpi indah."
+    }
+  ]
+}
