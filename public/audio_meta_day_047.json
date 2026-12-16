@@ -1,0 +1,198 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_047.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 100,
+  "duration_seconds": 52.94,
+  "duration_frames": 1270,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 11.79,
+      "duration": 11.74,
+      "text": "Ketika pepohonan raksasa meneduhkan sudut rimba yang damai, suara gemuruh emosi sempat mengusik ketenangan hati Karakter Satwa Hutan Rimba bersama Penghuni Rimba."
+    },
+    {
+      "start": 11.79,
+      "end": 28.607,
+      "duration": 16.817,
+      "text": "Terinspirasi dari jumat w07: hikmah fabel rimba - integritas & janji, Karakter Satwa Hutan Rimba berhenti sejenak, menghitung tarikan napasnya dengan perlahan, lalu membiarkan rasa kesal larut bersama angin senja."
+    },
+    {
+      "start": 28.607,
+      "end": 34.547,
+      "duration": 5.941,
+      "text": "Hatinya kembali jernih bagai cermin telaga di bawah sinar bulan yang tenang."
+    },
+    {
+      "start": 34.547,
+      "end": 39.921,
+      "duration": 5.374,
+      "text": "Ketenteraman batin membuat segala masalah terasa jauh lebih ringan."
+    },
+    {
+      "start": 39.921,
+      "end": 47.808,
+      "duration": 7.887,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai integritas & janji dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 47.808,
+      "end": 52.782,
+      "duration": 4.974,
+      "text": "Bintang-bintang kini berkedip lembut mengucapkan selamat malam."
+    },
+    {
+      "start": 52.782,
+      "end": 57.06,
+      "duration": 4.278,
+      "text": "Tutup matamu perlahan, tidur yang nyenyak ya."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 2.667,
+      "text": "Ketika pepohonan raksasa meneduhkan"
+    },
+    {
+      "start": 2.667,
+      "end": 4.387,
+      "text": "sudut rimba yang damai,"
+    },
+    {
+      "start": 4.387,
+      "end": 6.331,
+      "text": "suara gemuruh emosi sempat"
+    },
+    {
+      "start": 6.331,
+      "end": 8.799,
+      "text": "mengusik ketenangan hati Karakter"
+    },
+    {
+      "start": 8.799,
+      "end": 10.668,
+      "text": "Satwa Hutan Rimba bersama"
+    },
+    {
+      "start": 10.668,
+      "end": 11.79,
+      "text": "Penghuni Rimba."
+    },
+    {
+      "start": 11.79,
+      "end": 14.076,
+      "text": "Terinspirasi dari jumat w07:"
+    },
+    {
+      "start": 14.076,
+      "end": 15.709,
+      "text": "hikmah fabel rimba -"
+    },
+    {
+      "start": 15.709,
+      "end": 17.994,
+      "text": "integritas & janji, Karakter"
+    },
+    {
+      "start": 17.994,
+      "end": 20.117,
+      "text": "Satwa Hutan Rimba berhenti"
+    },
+    {
+      "start": 20.117,
+      "end": 23.056,
+      "text": "sejenak, menghitung tarikan napasnya"
+    },
+    {
+      "start": 23.056,
+      "end": 25.668,
+      "text": "dengan perlahan, lalu membiarkan"
+    },
+    {
+      "start": 25.668,
+      "end": 27.627,
+      "text": "rasa kesal larut bersama"
+    },
+    {
+      "start": 27.627,
+      "end": 28.607,
+      "text": "angin senja."
+    },
+    {
+      "start": 28.607,
+      "end": 30.855,
+      "text": "Hatinya kembali jernih bagai"
+    },
+    {
+      "start": 30.855,
+      "end": 32.621,
+      "text": "cermin telaga di bawah"
+    },
+    {
+      "start": 32.621,
+      "end": 34.547,
+      "text": "sinar bulan yang tenang."
+    },
+    {
+      "start": 34.547,
+      "end": 37.275,
+      "text": "Ketenteraman batin membuat segala"
+    },
+    {
+      "start": 37.275,
+      "end": 39.342,
+      "text": "masalah terasa jauh lebih"
+    },
+    {
+      "start": 39.342,
+      "end": 39.921,
+      "text": "ringan."
+    },
+    {
+      "start": 39.921,
+      "end": 42.041,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 42.041,
+      "end": 44.585,
+      "text": "Menumbuhkan nilai integritas &"
+    },
+    {
+      "start": 44.585,
+      "end": 47.384,
+      "text": "janji dalam kehidupan sehari-hari"
+    },
+    {
+      "start": 47.384,
+      "end": 47.808,
+      "text": "anak."
+    },
+    {
+      "start": 47.808,
+      "end": 50.696,
+      "text": "Bintang-bintang kini berkedip lembut"
+    },
+    {
+      "start": 50.696,
+      "end": 52.782,
+      "text": "mengucapkan selamat malam."
+    },
+    {
+      "start": 52.782,
+      "end": 55.504,
+      "text": "Tutup matamu perlahan, tidur"
+    },
+    {
+      "start": 55.504,
+      "end": 57.06,
+      "text": "yang nyenyak ya."
+    }
+  ]
+}
