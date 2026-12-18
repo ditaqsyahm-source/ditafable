@@ -1,0 +1,188 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_049.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 93,
+  "duration_seconds": 48.59,
+  "duration_frames": 1166,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 13.413,
+      "duration": 13.363,
+      "text": "Di dekat gua kristal kecil yang memantulkan sinar rembulan, Karakter Satwa Hutan Rimba menghadapi ujian kecil tentang minggu w07: hikmah fabel rimba - integritas & janji."
+    },
+    {
+      "start": 13.413,
+      "end": 20.578,
+      "duration": 7.165,
+      "text": "Awalnya hati Karakter Satwa Hutan Rimba sempat gentar membayangkan teguran dari Penghuni Rimba."
+    },
+    {
+      "start": 20.578,
+      "end": 27.009,
+      "duration": 6.43,
+      "text": "Namun ia memilih menarik napas tenang dan berbicara jujur sejelas embun pagi."
+    },
+    {
+      "start": 27.009,
+      "end": 36.248,
+      "duration": 9.24,
+      "text": "Penghuni Rimba pun tersenyum teduh sambil berkata, 'Keberanian mengakui kebenaran selalu menjaga hati tetap ringan.'"
+    },
+    {
+      "start": 36.248,
+      "end": 44.148,
+      "duration": 7.899,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai integritas & janji dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 44.148,
+      "end": 49.045,
+      "duration": 4.897,
+      "text": "Langit malam sudah bertabur bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 49.045,
+      "end": 53.337,
+      "duration": 4.292,
+      "text": "Pejamkan mata dengan tenang, selamat tidur."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.68,
+      "text": "Di dekat gua kristal"
+    },
+    {
+      "start": 1.68,
+      "end": 3.961,
+      "text": "kecil yang memantulkan sinar"
+    },
+    {
+      "start": 3.961,
+      "end": 6.406,
+      "text": "rembulan, Karakter Satwa Hutan"
+    },
+    {
+      "start": 6.406,
+      "end": 8.687,
+      "text": "Rimba menghadapi ujian kecil"
+    },
+    {
+      "start": 8.687,
+      "end": 10.806,
+      "text": "tentang minggu w07: hikmah"
+    },
+    {
+      "start": 10.806,
+      "end": 12.761,
+      "text": "fabel rimba - integritas"
+    },
+    {
+      "start": 12.761,
+      "end": 13.413,
+      "text": "& janji."
+    },
+    {
+      "start": 13.413,
+      "end": 15.516,
+      "text": "Awalnya hati Karakter Satwa"
+    },
+    {
+      "start": 15.516,
+      "end": 17.463,
+      "text": "Hutan Rimba sempat gentar"
+    },
+    {
+      "start": 17.463,
+      "end": 20.111,
+      "text": "membayangkan teguran dari Penghuni"
+    },
+    {
+      "start": 20.111,
+      "end": 20.578,
+      "text": "Rimba."
+    },
+    {
+      "start": 20.578,
+      "end": 22.636,
+      "text": "Namun ia memilih menarik"
+    },
+    {
+      "start": 22.636,
+      "end": 24.865,
+      "text": "napas tenang dan berbicara"
+    },
+    {
+      "start": 24.865,
+      "end": 27.009,
+      "text": "jujur sejelas embun pagi."
+    },
+    {
+      "start": 27.009,
+      "end": 29.298,
+      "text": "Penghuni Rimba pun tersenyum"
+    },
+    {
+      "start": 29.298,
+      "end": 31.996,
+      "text": "teduh sambil berkata, 'Keberanian"
+    },
+    {
+      "start": 31.996,
+      "end": 34.695,
+      "text": "mengakui kebenaran selalu menjaga"
+    },
+    {
+      "start": 34.695,
+      "end": 36.248,
+      "text": "hati tetap ringan.'"
+    },
+    {
+      "start": 36.248,
+      "end": 38.372,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 38.372,
+      "end": 40.92,
+      "text": "Menumbuhkan nilai integritas &"
+    },
+    {
+      "start": 40.92,
+      "end": 43.723,
+      "text": "janji dalam kehidupan sehari-hari"
+    },
+    {
+      "start": 43.723,
+      "end": 44.148,
+      "text": "anak."
+    },
+    {
+      "start": 44.148,
+      "end": 46.468,
+      "text": "Langit malam sudah bertabur"
+    },
+    {
+      "start": 46.468,
+      "end": 49.045,
+      "text": "bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 49.045,
+      "end": 51.906,
+      "text": "Pejamkan mata dengan tenang,"
+    },
+    {
+      "start": 51.906,
+      "end": 53.337,
+      "text": "selamat tidur."
+    }
+  ]
+}
