@@ -5118,5 +5118,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 50,
+    "title": "Senin W08: Hikmah Fabel Rimba - Apresiasi Diri & Qanaah (Kejujuran & Integritas)",
+    "video_file": "output/dita_fable_day_050_compressed.mp4",
+    "video_hash": "eea411c0c93d9df1d2cadf52c13a9611662ad9b017d00cb2a56402e3423ae382",
+    "timestamp": "2026-12-19T01:26:48.208101",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "Hd3I6nIOBe4",
+        "url": "https://youtube.com/shorts/Hd3I6nIOBe4"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b25dd55429b086d2dbbe6bc",
+        "data": {
+          "_id": "6b25dd55429b086d2dbbe6bc",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Senin W08: Hikmah Fabel Rimba - Apresiasi Diri & Qanaah (Kejujuran & Integritas)",
+          "content": "Senin W08: Hikmah Fabel Rimba - Apresiasi Diri & Qanaah (Kejujuran & Integritas)\n\nKisah Karakter Satwa Hutan Rimba malam ini mengajarkan: Menumbuhkan nilai apresiasi diri & qanaah dalam kehidupan sehari-hari anak.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #kejujuranintegrita #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b25dd56429b086d2dbbe6c2",
+              "url": "https://media.zernio.com/media/1797643603417_5231a9c907cda467_dita_fable_day_050_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-19T01:26:45.555Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-19T01:26:46.372Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-19T01:26:46.306Z",
+          "updatedAt": "2026-12-19T01:26:48.080Z",
+          "platforms": [
+            {
+              "_id": "6b25dd56429b086d2dbbe6be",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=ae90ab66&x-expires=1797750000&x-signature=kWKp7yzSr7Uk025R%2F4aQr3NejMU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my3",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-19T01:26:45.555Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1797643604523_fa38adaa1ffb253c_frame_01_day_050.jpg",
+                "tiktokUploadTimeoutAt": "2026-12-19T01:26:48.077Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7720820229878482965"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "d1219d1d826923db34a77cd8c0e004d5"
+            },
+            {
+              "_id": "6b25dd56429b086d2dbbe6bf",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-19T01:26:45.555Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1797643604523_fa38adaa1ffb253c_frame_01_day_050.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "cb339fc56fb4b02f313adbaf881487ad"
+            }
+          ]
+        }
+      }
+    }
   }
 ]
