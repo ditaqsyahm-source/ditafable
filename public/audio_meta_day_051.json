@@ -1,0 +1,198 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_051.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 100,
+  "duration_seconds": 51.28,
+  "duration_frames": 1231,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 10.862,
+      "duration": 10.812,
+      "text": "Saat senja menyentuh permukaan telaga yang bening, Karakter Satwa Hutan Rimba menyaksikan Penghuni Rimba membutuhkan uluran tangan saat menempuh hari yang berat."
+    },
+    {
+      "start": 10.862,
+      "end": 19.444,
+      "duration": 8.582,
+      "text": "Tanpa banyak bicara, Karakter Satwa Hutan Rimba membagikan bekal terbaik miliknya dengan sepenuh ketulusan hati."
+    },
+    {
+      "start": 19.444,
+      "end": 26.931,
+      "duration": 7.487,
+      "text": "Di bawah naungan ranting rimba yang teduh, kebersamaan hangat langsung mencairkan rasa lelah mereka."
+    },
+    {
+      "start": 26.931,
+      "end": 38.194,
+      "duration": 11.263,
+      "text": "Kisah selasa w08: hikmah fabel rimba - apresiasi diri & qanaah malam itu membuktikan bahwa berbagi tidak pernah membuat kita kekurangan."
+    },
+    {
+      "start": 38.194,
+      "end": 46.261,
+      "duration": 8.067,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai apresiasi diri & qanaah dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 46.261,
+      "end": 51.223,
+      "duration": 4.961,
+      "text": "Bintang-bintang kini berkedip lembut mengucapkan selamat malam."
+    },
+    {
+      "start": 51.223,
+      "end": 55.501,
+      "duration": 4.278,
+      "text": "Tutup matamu perlahan, tidur yang nyenyak ya."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 2.129,
+      "text": "Saat senja menyentuh permukaan"
+    },
+    {
+      "start": 2.129,
+      "end": 4.07,
+      "text": "telaga yang bening, Karakter"
+    },
+    {
+      "start": 4.07,
+      "end": 6.08,
+      "text": "Satwa Hutan Rimba menyaksikan"
+    },
+    {
+      "start": 6.08,
+      "end": 8.367,
+      "text": "Penghuni Rimba membutuhkan uluran"
+    },
+    {
+      "start": 8.367,
+      "end": 10.1,
+      "text": "tangan saat menempuh hari"
+    },
+    {
+      "start": 10.1,
+      "end": 10.862,
+      "text": "yang berat."
+    },
+    {
+      "start": 10.862,
+      "end": 13.145,
+      "text": "Tanpa banyak bicara, Karakter"
+    },
+    {
+      "start": 13.145,
+      "end": 15.35,
+      "text": "Satwa Hutan Rimba membagikan"
+    },
+    {
+      "start": 15.35,
+      "end": 17.633,
+      "text": "bekal terbaik miliknya dengan"
+    },
+    {
+      "start": 17.633,
+      "end": 19.444,
+      "text": "sepenuh ketulusan hati."
+    },
+    {
+      "start": 19.444,
+      "end": 21.296,
+      "text": "Di bawah naungan ranting"
+    },
+    {
+      "start": 21.296,
+      "end": 23.535,
+      "text": "rimba yang teduh, kebersamaan"
+    },
+    {
+      "start": 23.535,
+      "end": 25.928,
+      "text": "hangat langsung mencairkan rasa"
+    },
+    {
+      "start": 25.928,
+      "end": 26.931,
+      "text": "lelah mereka."
+    },
+    {
+      "start": 26.931,
+      "end": 28.994,
+      "text": "Kisah selasa w08: hikmah"
+    },
+    {
+      "start": 28.994,
+      "end": 30.972,
+      "text": "fabel rimba - apresiasi"
+    },
+    {
+      "start": 30.972,
+      "end": 32.605,
+      "text": "diri & qanaah malam"
+    },
+    {
+      "start": 32.605,
+      "end": 35.099,
+      "text": "itu membuktikan bahwa berbagi"
+    },
+    {
+      "start": 35.099,
+      "end": 37.248,
+      "text": "tidak pernah membuat kita"
+    },
+    {
+      "start": 37.248,
+      "end": 38.194,
+      "text": "kekurangan."
+    },
+    {
+      "start": 38.194,
+      "end": 40.252,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 40.252,
+      "end": 42.886,
+      "text": "Menumbuhkan nilai apresiasi diri"
+    },
+    {
+      "start": 42.886,
+      "end": 44.862,
+      "text": "& qanaah dalam kehidupan"
+    },
+    {
+      "start": 44.862,
+      "end": 46.261,
+      "text": "sehari-hari anak."
+    },
+    {
+      "start": 46.261,
+      "end": 49.142,
+      "text": "Bintang-bintang kini berkedip lembut"
+    },
+    {
+      "start": 49.142,
+      "end": 51.223,
+      "text": "mengucapkan selamat malam."
+    },
+    {
+      "start": 51.223,
+      "end": 53.945,
+      "text": "Tutup matamu perlahan, tidur"
+    },
+    {
+      "start": 53.945,
+      "end": 55.501,
+      "text": "yang nyenyak ya."
+    }
+  ]
+}
