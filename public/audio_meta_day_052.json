@@ -1,0 +1,182 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_052.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 97,
+  "duration_seconds": 50.23,
+  "duration_frames": 1206,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 14.225,
+      "duration": 14.175,
+      "text": "Di dekat gua kristal kecil yang memantulkan sinar rembulan, Karakter Satwa Hutan Rimba memulai langkah kecilnya melalui kisah rabu w08: hikmah fabel rimba - apresiasi diri & qanaah."
+    },
+    {
+      "start": 14.225,
+      "end": 24.986,
+      "duration": 10.76,
+      "text": "Meski tantangan dari Penghuni Rimba sempat menguji kesabarannya berkali-kali, Karakter Satwa Hutan Rimba tetap tekun menata setiap bagian dengan teliti."
+    },
+    {
+      "start": 24.986,
+      "end": 32.06,
+      "duration": 7.075,
+      "text": "Satu per satu usaha sabarnya berbuah indah saat cahaya keemasan menyentuh ujung hutan."
+    },
+    {
+      "start": 32.06,
+      "end": 37.576,
+      "duration": 5.515,
+      "text": "Ketekunan yang lembut selalu mengantar langkah kecil menuju karya besar."
+    },
+    {
+      "start": 37.576,
+      "end": 45.643,
+      "duration": 8.067,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai apresiasi diri & qanaah dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 45.643,
+      "end": 54.058,
+      "duration": 8.415,
+      "text": "Sekarang, tarik selimut hangatmu, pejamkan mata pelan-pelan... selamat tidur, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.67,
+      "text": "Di dekat gua kristal"
+    },
+    {
+      "start": 1.67,
+      "end": 3.938,
+      "text": "kecil yang memantulkan sinar"
+    },
+    {
+      "start": 3.938,
+      "end": 6.368,
+      "text": "rembulan, Karakter Satwa Hutan"
+    },
+    {
+      "start": 6.368,
+      "end": 8.798,
+      "text": "Rimba memulai langkah kecilnya"
+    },
+    {
+      "start": 8.798,
+      "end": 10.661,
+      "text": "melalui kisah rabu w08:"
+    },
+    {
+      "start": 10.661,
+      "end": 12.281,
+      "text": "hikmah fabel rimba -"
+    },
+    {
+      "start": 12.281,
+      "end": 14.225,
+      "text": "apresiasi diri & qanaah."
+    },
+    {
+      "start": 14.225,
+      "end": 16.334,
+      "text": "Meski tantangan dari Penghuni"
+    },
+    {
+      "start": 16.334,
+      "end": 18.733,
+      "text": "Rimba sempat menguji kesabarannya"
+    },
+    {
+      "start": 18.733,
+      "end": 21.205,
+      "text": "berkali-kali, Karakter Satwa Hutan"
+    },
+    {
+      "start": 21.205,
+      "end": 22.95,
+      "text": "Rimba tetap tekun menata"
+    },
+    {
+      "start": 22.95,
+      "end": 24.986,
+      "text": "setiap bagian dengan teliti."
+    },
+    {
+      "start": 24.986,
+      "end": 26.605,
+      "text": "Satu per satu usaha"
+    },
+    {
+      "start": 26.605,
+      "end": 28.907,
+      "text": "sabarnya berbuah indah saat"
+    },
+    {
+      "start": 28.907,
+      "end": 31.549,
+      "text": "cahaya keemasan menyentuh ujung"
+    },
+    {
+      "start": 31.549,
+      "end": 32.06,
+      "text": "hutan."
+    },
+    {
+      "start": 32.06,
+      "end": 34.266,
+      "text": "Ketekunan yang lembut selalu"
+    },
+    {
+      "start": 34.266,
+      "end": 36.63,
+      "text": "mengantar langkah kecil menuju"
+    },
+    {
+      "start": 36.63,
+      "end": 37.576,
+      "text": "karya besar."
+    },
+    {
+      "start": 37.576,
+      "end": 39.634,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 39.634,
+      "end": 42.268,
+      "text": "Menumbuhkan nilai apresiasi diri"
+    },
+    {
+      "start": 42.268,
+      "end": 44.244,
+      "text": "& qanaah dalam kehidupan"
+    },
+    {
+      "start": 44.244,
+      "end": 45.643,
+      "text": "sehari-hari anak."
+    },
+    {
+      "start": 45.643,
+      "end": 48.661,
+      "text": "Sekarang, tarik selimut hangatmu,"
+    },
+    {
+      "start": 48.661,
+      "end": 51.954,
+      "text": "pejamkan mata pelan-pelan... selamat"
+    },
+    {
+      "start": 51.954,
+      "end": 54.058,
+      "text": "tidur, dan mimpi indah."
+    }
+  ]
+}
