@@ -1,0 +1,198 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_053.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 100,
+  "duration_seconds": 52.3,
+  "duration_frames": 1255,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 10.411,
+      "duration": 10.361,
+      "text": "Ketika pepohonan raksasa meneduhkan sudut rimba yang damai, Karakter Satwa Hutan Rimba tersadar dari kekeliruan saat menghadapi Penghuni Rimba."
+    },
+    {
+      "start": 10.411,
+      "end": 25.114,
+      "duration": 14.704,
+      "text": "Dalam peristiwa kamis w08: hikmah fabel rimba - apresiasi diri & qanaah itu, Karakter Satwa Hutan Rimba belajar mendengarkan dengan rendah hati tanpa merasa paling cepat atau paling hebat."
+    },
+    {
+      "start": 25.114,
+      "end": 33.221,
+      "duration": 8.107,
+      "text": "Penghuni Rimba menyambut permintaan maaf tersebut dengan anggukan penuh kebijaksanaan yang menenangkan suasana hutan."
+    },
+    {
+      "start": 33.221,
+      "end": 39.445,
+      "duration": 6.224,
+      "text": "Kerendahan hati menjadikan persahabatan rimba kokoh bagai akar kayu tua."
+    },
+    {
+      "start": 39.445,
+      "end": 47.563,
+      "duration": 8.117,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai apresiasi diri & qanaah dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 47.563,
+      "end": 52.473,
+      "duration": 4.91,
+      "text": "Langit malam sudah bertabur bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 52.473,
+      "end": 56.765,
+      "duration": 4.292,
+      "text": "Pejamkan mata dengan tenang, selamat tidur."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 2.659,
+      "text": "Ketika pepohonan raksasa meneduhkan"
+    },
+    {
+      "start": 2.659,
+      "end": 4.373,
+      "text": "sudut rimba yang damai,"
+    },
+    {
+      "start": 4.373,
+      "end": 6.311,
+      "text": "Karakter Satwa Hutan Rimba"
+    },
+    {
+      "start": 6.311,
+      "end": 8.473,
+      "text": "tersadar dari kekeliruan saat"
+    },
+    {
+      "start": 8.473,
+      "end": 10.411,
+      "text": "menghadapi Penghuni Rimba."
+    },
+    {
+      "start": 10.411,
+      "end": 12.523,
+      "text": "Dalam peristiwa kamis w08:"
+    },
+    {
+      "start": 12.523,
+      "end": 14.148,
+      "text": "hikmah fabel rimba -"
+    },
+    {
+      "start": 14.148,
+      "end": 16.016,
+      "text": "apresiasi diri & qanaah"
+    },
+    {
+      "start": 16.016,
+      "end": 18.047,
+      "text": "itu, Karakter Satwa Hutan"
+    },
+    {
+      "start": 18.047,
+      "end": 20.727,
+      "text": "Rimba belajar mendengarkan dengan"
+    },
+    {
+      "start": 20.727,
+      "end": 22.677,
+      "text": "rendah hati tanpa merasa"
+    },
+    {
+      "start": 22.677,
+      "end": 24.627,
+      "text": "paling cepat atau paling"
+    },
+    {
+      "start": 24.627,
+      "end": 25.114,
+      "text": "hebat."
+    },
+    {
+      "start": 25.114,
+      "end": 27.603,
+      "text": "Penghuni Rimba menyambut permintaan"
+    },
+    {
+      "start": 27.603,
+      "end": 29.665,
+      "text": "maaf tersebut dengan anggukan"
+    },
+    {
+      "start": 29.665,
+      "end": 32.225,
+      "text": "penuh kebijaksanaan yang menenangkan"
+    },
+    {
+      "start": 32.225,
+      "end": 33.221,
+      "text": "suasana hutan."
+    },
+    {
+      "start": 33.221,
+      "end": 36.689,
+      "text": "Kerendahan hati menjadikan persahabatan"
+    },
+    {
+      "start": 36.689,
+      "end": 38.645,
+      "text": "rimba kokoh bagai akar"
+    },
+    {
+      "start": 38.645,
+      "end": 39.445,
+      "text": "kayu tua."
+    },
+    {
+      "start": 39.445,
+      "end": 41.516,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 41.516,
+      "end": 44.167,
+      "text": "Menumbuhkan nilai apresiasi diri"
+    },
+    {
+      "start": 44.167,
+      "end": 46.155,
+      "text": "& qanaah dalam kehidupan"
+    },
+    {
+      "start": 46.155,
+      "end": 47.563,
+      "text": "sehari-hari anak."
+    },
+    {
+      "start": 47.563,
+      "end": 49.889,
+      "text": "Langit malam sudah bertabur"
+    },
+    {
+      "start": 49.889,
+      "end": 52.473,
+      "text": "bintang kecil untuk menjagamu."
+    },
+    {
+      "start": 52.473,
+      "end": 55.334,
+      "text": "Pejamkan mata dengan tenang,"
+    },
+    {
+      "start": 55.334,
+      "end": 56.765,
+      "text": "selamat tidur."
+    }
+  ]
+}
