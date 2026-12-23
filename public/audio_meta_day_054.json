@@ -1,0 +1,203 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_054.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 107,
+  "duration_seconds": 54.01,
+  "duration_frames": 1296,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 12.06,
+      "duration": 12.01,
+      "text": "Di jantung hutan rimba yang harum oleh aroma kayu manis dan pinus, suara gemuruh emosi sempat mengusik ketenangan hati Karakter Satwa Hutan Rimba bersama Penghuni Rimba."
+    },
+    {
+      "start": 12.06,
+      "end": 29.367,
+      "duration": 17.307,
+      "text": "Terinspirasi dari jumat w08: hikmah fabel rimba - apresiasi diri & qanaah, Karakter Satwa Hutan Rimba berhenti sejenak, menghitung tarikan napasnya dengan perlahan, lalu membiarkan rasa kesal larut bersama angin senja."
+    },
+    {
+      "start": 29.367,
+      "end": 35.308,
+      "duration": 5.941,
+      "text": "Hatinya kembali jernih bagai cermin telaga di bawah sinar bulan yang tenang."
+    },
+    {
+      "start": 35.308,
+      "end": 40.681,
+      "duration": 5.374,
+      "text": "Ketenteraman batin membuat segala masalah terasa jauh lebih ringan."
+    },
+    {
+      "start": 40.681,
+      "end": 48.761,
+      "duration": 8.08,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai apresiasi diri & qanaah dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 48.761,
+      "end": 52.718,
+      "duration": 3.956,
+      "text": "Rimba pun terlelap dalam pelukan angin malam."
+    },
+    {
+      "start": 52.718,
+      "end": 58.207,
+      "duration": 5.49,
+      "text": "Tarik napas halus, pejamkan mata, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.671,
+      "text": "Di jantung hutan rimba"
+    },
+    {
+      "start": 1.671,
+      "end": 3.218,
+      "text": "yang harum oleh aroma"
+    },
+    {
+      "start": 3.218,
+      "end": 4.766,
+      "text": "kayu manis dan pinus,"
+    },
+    {
+      "start": 4.766,
+      "end": 6.681,
+      "text": "suara gemuruh emosi sempat"
+    },
+    {
+      "start": 6.681,
+      "end": 9.113,
+      "text": "mengusik ketenangan hati Karakter"
+    },
+    {
+      "start": 9.113,
+      "end": 10.955,
+      "text": "Satwa Hutan Rimba bersama"
+    },
+    {
+      "start": 10.955,
+      "end": 12.06,
+      "text": "Penghuni Rimba."
+    },
+    {
+      "start": 12.06,
+      "end": 14.357,
+      "text": "Terinspirasi dari jumat w08:"
+    },
+    {
+      "start": 14.357,
+      "end": 15.997,
+      "text": "hikmah fabel rimba -"
+    },
+    {
+      "start": 15.997,
+      "end": 17.966,
+      "text": "apresiasi diri & qanaah,"
+    },
+    {
+      "start": 17.966,
+      "end": 20.098,
+      "text": "Karakter Satwa Hutan Rimba"
+    },
+    {
+      "start": 20.098,
+      "end": 23.051,
+      "text": "berhenti sejenak, menghitung tarikan"
+    },
+    {
+      "start": 23.051,
+      "end": 25.512,
+      "text": "napasnya dengan perlahan, lalu"
+    },
+    {
+      "start": 25.512,
+      "end": 27.727,
+      "text": "membiarkan rasa kesal larut"
+    },
+    {
+      "start": 27.727,
+      "end": 29.367,
+      "text": "bersama angin senja."
+    },
+    {
+      "start": 29.367,
+      "end": 31.615,
+      "text": "Hatinya kembali jernih bagai"
+    },
+    {
+      "start": 31.615,
+      "end": 33.381,
+      "text": "cermin telaga di bawah"
+    },
+    {
+      "start": 33.381,
+      "end": 35.308,
+      "text": "sinar bulan yang tenang."
+    },
+    {
+      "start": 35.308,
+      "end": 38.036,
+      "text": "Ketenteraman batin membuat segala"
+    },
+    {
+      "start": 38.036,
+      "end": 40.102,
+      "text": "masalah terasa jauh lebih"
+    },
+    {
+      "start": 40.102,
+      "end": 40.681,
+      "text": "ringan."
+    },
+    {
+      "start": 40.681,
+      "end": 42.742,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 42.742,
+      "end": 45.381,
+      "text": "Menumbuhkan nilai apresiasi diri"
+    },
+    {
+      "start": 45.381,
+      "end": 47.359,
+      "text": "& qanaah dalam kehidupan"
+    },
+    {
+      "start": 47.359,
+      "end": 48.761,
+      "text": "sehari-hari anak."
+    },
+    {
+      "start": 48.761,
+      "end": 50.919,
+      "text": "Rimba pun terlelap dalam"
+    },
+    {
+      "start": 50.919,
+      "end": 52.718,
+      "text": "pelukan angin malam."
+    },
+    {
+      "start": 52.718,
+      "end": 55.743,
+      "text": "Tarik napas halus, pejamkan"
+    },
+    {
+      "start": 55.743,
+      "end": 58.207,
+      "text": "mata, dan mimpi indah."
+    }
+  ]
+}
