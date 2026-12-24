@@ -1,0 +1,198 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_055.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 96,
+  "duration_seconds": 49.42,
+  "duration_frames": 1186,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 14.779,
+      "duration": 14.729,
+      "text": "Di tepi aliran sungai hutan yang berkilau keemasan, Karakter Satwa Hutan Rimba dan Penghuni Rimba bekerja berdampingan dalam kisah sabtu w08: hikmah fabel rimba - apresiasi diri & qanaah."
+    },
+    {
+      "start": 14.779,
+      "end": 23.864,
+      "duration": 9.085,
+      "text": "Ketika rintangan tampak sulit diurai sendirian, mereka saling bertukar akal sehat dan menyatukan tenaga dengan riang gembira."
+    },
+    {
+      "start": 23.864,
+      "end": 30.398,
+      "duration": 6.534,
+      "text": "Pintu jalan keluar akhirnya terbuka indah sebelum malam tiba di seluruh penjuru rimba."
+    },
+    {
+      "start": 30.398,
+      "end": 36.262,
+      "duration": 5.865,
+      "text": "Persatuan dan kecerdikan yang santun selalu menghadirkan cahaya harapan."
+    },
+    {
+      "start": 36.262,
+      "end": 44.38,
+      "duration": 8.117,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai apresiasi diri & qanaah dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 44.38,
+      "end": 49.354,
+      "duration": 4.974,
+      "text": "Bintang-bintang kini berkedip lembut mengucapkan selamat malam."
+    },
+    {
+      "start": 49.354,
+      "end": 53.632,
+      "duration": 4.278,
+      "text": "Tutup matamu perlahan, tidur yang nyenyak ya."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.768,
+      "text": "Di tepi aliran sungai"
+    },
+    {
+      "start": 1.768,
+      "end": 4.141,
+      "text": "hutan yang berkilau keemasan,"
+    },
+    {
+      "start": 4.141,
+      "end": 6.269,
+      "text": "Karakter Satwa Hutan Rimba"
+    },
+    {
+      "start": 6.269,
+      "end": 8.396,
+      "text": "dan Penghuni Rimba bekerja"
+    },
+    {
+      "start": 8.396,
+      "end": 10.851,
+      "text": "berdampingan dalam kisah sabtu"
+    },
+    {
+      "start": 10.851,
+      "end": 12.733,
+      "text": "w08: hikmah fabel rimba"
+    },
+    {
+      "start": 12.733,
+      "end": 14.206,
+      "text": "- apresiasi diri &"
+    },
+    {
+      "start": 14.206,
+      "end": 14.779,
+      "text": "qanaah."
+    },
+    {
+      "start": 14.779,
+      "end": 16.956,
+      "text": "Ketika rintangan tampak sulit"
+    },
+    {
+      "start": 16.956,
+      "end": 19.284,
+      "text": "diurai sendirian, mereka saling"
+    },
+    {
+      "start": 19.284,
+      "end": 21.011,
+      "text": "bertukar akal sehat dan"
+    },
+    {
+      "start": 21.011,
+      "end": 23.263,
+      "text": "menyatukan tenaga dengan riang"
+    },
+    {
+      "start": 23.263,
+      "end": 23.864,
+      "text": "gembira."
+    },
+    {
+      "start": 23.864,
+      "end": 25.99,
+      "text": "Pintu jalan keluar akhirnya"
+    },
+    {
+      "start": 25.99,
+      "end": 28.115,
+      "text": "terbuka indah sebelum malam"
+    },
+    {
+      "start": 28.115,
+      "end": 29.926,
+      "text": "tiba di seluruh penjuru"
+    },
+    {
+      "start": 29.926,
+      "end": 30.398,
+      "text": "rimba."
+    },
+    {
+      "start": 30.398,
+      "end": 32.827,
+      "text": "Persatuan dan kecerdikan yang"
+    },
+    {
+      "start": 32.827,
+      "end": 35.592,
+      "text": "santun selalu menghadirkan cahaya"
+    },
+    {
+      "start": 35.592,
+      "end": 36.262,
+      "text": "harapan."
+    },
+    {
+      "start": 36.262,
+      "end": 38.333,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 38.333,
+      "end": 40.984,
+      "text": "Menumbuhkan nilai apresiasi diri"
+    },
+    {
+      "start": 40.984,
+      "end": 42.972,
+      "text": "& qanaah dalam kehidupan"
+    },
+    {
+      "start": 42.972,
+      "end": 44.38,
+      "text": "sehari-hari anak."
+    },
+    {
+      "start": 44.38,
+      "end": 47.268,
+      "text": "Bintang-bintang kini berkedip lembut"
+    },
+    {
+      "start": 47.268,
+      "end": 49.354,
+      "text": "mengucapkan selamat malam."
+    },
+    {
+      "start": 49.354,
+      "end": 52.076,
+      "text": "Tutup matamu perlahan, tidur"
+    },
+    {
+      "start": 52.076,
+      "end": 53.632,
+      "text": "yang nyenyak ya."
+    }
+  ]
+}
