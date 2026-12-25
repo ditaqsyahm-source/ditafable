@@ -1,0 +1,177 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_056.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 92,
+  "duration_seconds": 49.07,
+  "duration_frames": 1178,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 14.058,
+      "duration": 14.008,
+      "text": "Ketika pepohonan raksasa meneduhkan sudut rimba yang damai, Karakter Satwa Hutan Rimba menghadapi ujian kecil tentang minggu w08: hikmah fabel rimba - apresiasi diri & qanaah."
+    },
+    {
+      "start": 14.058,
+      "end": 21.21,
+      "duration": 7.152,
+      "text": "Awalnya hati Karakter Satwa Hutan Rimba sempat gentar membayangkan teguran dari Penghuni Rimba."
+    },
+    {
+      "start": 21.21,
+      "end": 27.64,
+      "duration": 6.43,
+      "text": "Namun ia memilih menarik napas tenang dan berbicara jujur sejelas embun pagi."
+    },
+    {
+      "start": 27.64,
+      "end": 36.893,
+      "duration": 9.253,
+      "text": "Penghuni Rimba pun tersenyum teduh sambil berkata, 'Keberanian mengakui kebenaran selalu menjaga hati tetap ringan.'"
+    },
+    {
+      "start": 36.893,
+      "end": 44.973,
+      "duration": 8.08,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai apresiasi diri & qanaah dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 44.973,
+      "end": 53.375,
+      "duration": 8.402,
+      "text": "Sekarang, tarik selimut hangatmu, pejamkan mata pelan-pelan... selamat tidur, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 2.951,
+      "text": "Ketika pepohonan raksasa meneduhkan"
+    },
+    {
+      "start": 2.951,
+      "end": 4.857,
+      "text": "sudut rimba yang damai,"
+    },
+    {
+      "start": 4.857,
+      "end": 7.013,
+      "text": "Karakter Satwa Hutan Rimba"
+    },
+    {
+      "start": 7.013,
+      "end": 9.499,
+      "text": "menghadapi ujian kecil tentang"
+    },
+    {
+      "start": 9.499,
+      "end": 11.488,
+      "text": "minggu w08: hikmah fabel"
+    },
+    {
+      "start": 11.488,
+      "end": 13.312,
+      "text": "rimba - apresiasi diri"
+    },
+    {
+      "start": 13.312,
+      "end": 14.058,
+      "text": "& qanaah."
+    },
+    {
+      "start": 14.058,
+      "end": 16.157,
+      "text": "Awalnya hati Karakter Satwa"
+    },
+    {
+      "start": 16.157,
+      "end": 18.1,
+      "text": "Hutan Rimba sempat gentar"
+    },
+    {
+      "start": 18.1,
+      "end": 20.744,
+      "text": "membayangkan teguran dari Penghuni"
+    },
+    {
+      "start": 20.744,
+      "end": 21.21,
+      "text": "Rimba."
+    },
+    {
+      "start": 21.21,
+      "end": 23.268,
+      "text": "Namun ia memilih menarik"
+    },
+    {
+      "start": 23.268,
+      "end": 25.497,
+      "text": "napas tenang dan berbicara"
+    },
+    {
+      "start": 25.497,
+      "end": 27.64,
+      "text": "jujur sejelas embun pagi."
+    },
+    {
+      "start": 27.64,
+      "end": 29.933,
+      "text": "Penghuni Rimba pun tersenyum"
+    },
+    {
+      "start": 29.933,
+      "end": 32.635,
+      "text": "teduh sambil berkata, 'Keberanian"
+    },
+    {
+      "start": 32.635,
+      "end": 35.337,
+      "text": "mengakui kebenaran selalu menjaga"
+    },
+    {
+      "start": 35.337,
+      "end": 36.893,
+      "text": "hati tetap ringan.'"
+    },
+    {
+      "start": 36.893,
+      "end": 38.954,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 38.954,
+      "end": 41.593,
+      "text": "Menumbuhkan nilai apresiasi diri"
+    },
+    {
+      "start": 41.593,
+      "end": 43.571,
+      "text": "& qanaah dalam kehidupan"
+    },
+    {
+      "start": 43.571,
+      "end": 44.973,
+      "text": "sehari-hari anak."
+    },
+    {
+      "start": 44.973,
+      "end": 47.987,
+      "text": "Sekarang, tarik selimut hangatmu,"
+    },
+    {
+      "start": 47.987,
+      "end": 51.275,
+      "text": "pejamkan mata pelan-pelan... selamat"
+    },
+    {
+      "start": 51.275,
+      "end": 53.375,
+      "text": "tidur, dan mimpi indah."
+    }
+  ]
+}
