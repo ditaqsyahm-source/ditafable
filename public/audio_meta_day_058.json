@@ -1,0 +1,188 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_058.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 98,
+  "duration_seconds": 50.82,
+  "duration_frames": 1220,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 11.248,
+      "duration": 11.198,
+      "text": "Di tepi aliran sungai hutan yang berkilau keemasan, Karakter Satwa Hutan Rimba menyaksikan Penghuni Rimba membutuhkan uluran tangan saat menempuh hari yang berat."
+    },
+    {
+      "start": 11.248,
+      "end": 19.805,
+      "duration": 8.557,
+      "text": "Tanpa banyak bicara, Karakter Satwa Hutan Rimba membagikan bekal terbaik miliknya dengan sepenuh ketulusan hati."
+    },
+    {
+      "start": 19.805,
+      "end": 27.292,
+      "duration": 7.487,
+      "text": "Di bawah naungan ranting rimba yang teduh, kebersamaan hangat langsung mencairkan rasa lelah mereka."
+    },
+    {
+      "start": 27.292,
+      "end": 38.091,
+      "duration": 10.799,
+      "text": "Kisah selasa w09: hikmah fabel rimba - keberanian sejati malam itu membuktikan bahwa berbagi tidak pernah membuat kita kekurangan."
+    },
+    {
+      "start": 38.091,
+      "end": 45.681,
+      "duration": 7.59,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai keberanian sejati dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 45.681,
+      "end": 49.638,
+      "duration": 3.956,
+      "text": "Rimba pun terlelap dalam pelukan angin malam."
+    },
+    {
+      "start": 49.638,
+      "end": 55.127,
+      "duration": 5.49,
+      "text": "Tarik napas halus, pejamkan mata, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.548,
+      "text": "Di tepi aliran sungai"
+    },
+    {
+      "start": 1.548,
+      "end": 3.616,
+      "text": "hutan yang berkilau keemasan,"
+    },
+    {
+      "start": 3.616,
+      "end": 5.471,
+      "text": "Karakter Satwa Hutan Rimba"
+    },
+    {
+      "start": 5.471,
+      "end": 8.181,
+      "text": "menyaksikan Penghuni Rimba membutuhkan"
+    },
+    {
+      "start": 8.181,
+      "end": 10.107,
+      "text": "uluran tangan saat menempuh"
+    },
+    {
+      "start": 10.107,
+      "end": 11.248,
+      "text": "hari yang berat."
+    },
+    {
+      "start": 11.248,
+      "end": 13.525,
+      "text": "Tanpa banyak bicara, Karakter"
+    },
+    {
+      "start": 13.525,
+      "end": 15.723,
+      "text": "Satwa Hutan Rimba membagikan"
+    },
+    {
+      "start": 15.723,
+      "end": 17.999,
+      "text": "bekal terbaik miliknya dengan"
+    },
+    {
+      "start": 17.999,
+      "end": 19.805,
+      "text": "sepenuh ketulusan hati."
+    },
+    {
+      "start": 19.805,
+      "end": 21.657,
+      "text": "Di bawah naungan ranting"
+    },
+    {
+      "start": 21.657,
+      "end": 23.896,
+      "text": "rimba yang teduh, kebersamaan"
+    },
+    {
+      "start": 23.896,
+      "end": 26.289,
+      "text": "hangat langsung mencairkan rasa"
+    },
+    {
+      "start": 26.289,
+      "end": 27.292,
+      "text": "lelah mereka."
+    },
+    {
+      "start": 27.292,
+      "end": 29.349,
+      "text": "Kisah selasa w09: hikmah"
+    },
+    {
+      "start": 29.349,
+      "end": 31.406,
+      "text": "fabel rimba - keberanian"
+    },
+    {
+      "start": 31.406,
+      "end": 33.806,
+      "text": "sejati malam itu membuktikan"
+    },
+    {
+      "start": 33.806,
+      "end": 36.034,
+      "text": "bahwa berbagi tidak pernah"
+    },
+    {
+      "start": 36.034,
+      "end": 38.091,
+      "text": "membuat kita kekurangan."
+    },
+    {
+      "start": 38.091,
+      "end": 40.131,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 40.131,
+      "end": 42.988,
+      "text": "Menumbuhkan nilai keberanian sejati"
+    },
+    {
+      "start": 42.988,
+      "end": 45.681,
+      "text": "dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 45.681,
+      "end": 47.839,
+      "text": "Rimba pun terlelap dalam"
+    },
+    {
+      "start": 47.839,
+      "end": 49.638,
+      "text": "pelukan angin malam."
+    },
+    {
+      "start": 49.638,
+      "end": 52.663,
+      "text": "Tarik napas halus, pejamkan"
+    },
+    {
+      "start": 52.663,
+      "end": 55.127,
+      "text": "mata, dan mimpi indah."
+    }
+  ]
+}
