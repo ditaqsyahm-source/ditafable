@@ -1,0 +1,188 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_059.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 94,
+  "duration_seconds": 49.93,
+  "duration_frames": 1198,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 13.942,
+      "duration": 13.892,
+      "text": "Ketika pepohonan raksasa meneduhkan sudut rimba yang damai, Karakter Satwa Hutan Rimba memulai langkah kecilnya melalui kisah rabu w09: hikmah fabel rimba - keberanian sejati."
+    },
+    {
+      "start": 13.942,
+      "end": 24.702,
+      "duration": 10.76,
+      "text": "Meski tantangan dari Penghuni Rimba sempat menguji kesabarannya berkali-kali, Karakter Satwa Hutan Rimba tetap tekun menata setiap bagian dengan teliti."
+    },
+    {
+      "start": 24.702,
+      "end": 31.738,
+      "duration": 7.036,
+      "text": "Satu per satu usaha sabarnya berbuah indah saat cahaya keemasan menyentuh ujung hutan."
+    },
+    {
+      "start": 31.738,
+      "end": 37.241,
+      "duration": 5.503,
+      "text": "Ketekunan yang lembut selalu mengantar langkah kecil menuju karya besar."
+    },
+    {
+      "start": 37.241,
+      "end": 44.805,
+      "duration": 7.564,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai keberanian sejati dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 44.805,
+      "end": 49.779,
+      "duration": 4.974,
+      "text": "Bintang-bintang kini berkedip lembut mengucapkan selamat malam."
+    },
+    {
+      "start": 49.779,
+      "end": 54.058,
+      "duration": 4.278,
+      "text": "Tutup matamu perlahan, tidur yang nyenyak ya."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 2.927,
+      "text": "Ketika pepohonan raksasa meneduhkan"
+    },
+    {
+      "start": 2.927,
+      "end": 4.818,
+      "text": "sudut rimba yang damai,"
+    },
+    {
+      "start": 4.818,
+      "end": 6.955,
+      "text": "Karakter Satwa Hutan Rimba"
+    },
+    {
+      "start": 6.955,
+      "end": 9.585,
+      "text": "memulai langkah kecilnya melalui"
+    },
+    {
+      "start": 9.585,
+      "end": 11.394,
+      "text": "kisah rabu w09: hikmah"
+    },
+    {
+      "start": 11.394,
+      "end": 13.367,
+      "text": "fabel rimba - keberanian"
+    },
+    {
+      "start": 13.367,
+      "end": 13.942,
+      "text": "sejati."
+    },
+    {
+      "start": 13.942,
+      "end": 16.05,
+      "text": "Meski tantangan dari Penghuni"
+    },
+    {
+      "start": 16.05,
+      "end": 18.45,
+      "text": "Rimba sempat menguji kesabarannya"
+    },
+    {
+      "start": 18.45,
+      "end": 20.921,
+      "text": "berkali-kali, Karakter Satwa Hutan"
+    },
+    {
+      "start": 20.921,
+      "end": 22.666,
+      "text": "Rimba tetap tekun menata"
+    },
+    {
+      "start": 22.666,
+      "end": 24.702,
+      "text": "setiap bagian dengan teliti."
+    },
+    {
+      "start": 24.702,
+      "end": 26.313,
+      "text": "Satu per satu usaha"
+    },
+    {
+      "start": 26.313,
+      "end": 28.601,
+      "text": "sabarnya berbuah indah saat"
+    },
+    {
+      "start": 28.601,
+      "end": 31.229,
+      "text": "cahaya keemasan menyentuh ujung"
+    },
+    {
+      "start": 31.229,
+      "end": 31.738,
+      "text": "hutan."
+    },
+    {
+      "start": 31.738,
+      "end": 33.939,
+      "text": "Ketekunan yang lembut selalu"
+    },
+    {
+      "start": 33.939,
+      "end": 36.298,
+      "text": "mengantar langkah kecil menuju"
+    },
+    {
+      "start": 36.298,
+      "end": 37.241,
+      "text": "karya besar."
+    },
+    {
+      "start": 37.241,
+      "end": 39.274,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 39.274,
+      "end": 42.121,
+      "text": "Menumbuhkan nilai keberanian sejati"
+    },
+    {
+      "start": 42.121,
+      "end": 44.805,
+      "text": "dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 44.805,
+      "end": 47.693,
+      "text": "Bintang-bintang kini berkedip lembut"
+    },
+    {
+      "start": 47.693,
+      "end": 49.779,
+      "text": "mengucapkan selamat malam."
+    },
+    {
+      "start": 49.779,
+      "end": 52.502,
+      "text": "Tutup matamu perlahan, tidur"
+    },
+    {
+      "start": 52.502,
+      "end": 54.058,
+      "text": "yang nyenyak ya."
+    }
+  ]
+}
