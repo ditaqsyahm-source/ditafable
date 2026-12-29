@@ -6160,5 +6160,109 @@
         }
       }
     }
+  },
+  {
+    "channel_id": "DITA-04",
+    "day": 60,
+    "title": "Kamis W09: Hikmah Fabel Rimba - Keberanian Sejati (Kerendahan Hati)",
+    "video_file": "output/dita_fable_day_060_compressed.mp4",
+    "video_hash": "e8e06f67044e40ed4177c0b1cf03f2e27bb07daa23944f5298c174003e906b12",
+    "timestamp": "2026-12-29T04:19:27.870675",
+    "outcomes": {
+      "youtube": {
+        "platform": "youtube",
+        "ok": true,
+        "videoId": "lvF4rucmCIk",
+        "url": "https://youtube.com/shorts/lvF4rucmCIk"
+      },
+      "zernio": {
+        "platform": "zernio",
+        "ok": true,
+        "postId": "6b3334c9a9108f4ef43560df",
+        "data": {
+          "_id": "6b3334c9a9108f4ef43560df",
+          "userId": "6ad8ac50051330d72ee5b3f5",
+          "workspaceId": "6b004e9bdb5770c0e801f201",
+          "title": "Kamis W09: Hikmah Fabel Rimba - Keberanian Sejati (Kerendahan Hati)",
+          "content": "Kamis W09: Hikmah Fabel Rimba - Keberanian Sejati (Kerendahan Hati)\n\nKisah Karakter Satwa Hutan Rimba malam ini mengajarkan: Menumbuhkan nilai keberanian sejati dalam kehidupan sehari-hari anak.\n\nPutar dongeng audio-visual tenang ini untuk menemani si kecil terlelap dengan hati damai.\n\n#DitaDongeng #FabelAnak #kerendahanhati #DongengSebelumTidur #CeritaAnak #ParentingIslami",
+          "mediaItems": [
+            {
+              "_id": "6b3334cda9108f4ef43560f0",
+              "url": "https://media.zernio.com/media/1798517957739_6488dcd20643d61b_dita_fable_day_060_compressed.mp4",
+              "type": "video"
+            }
+          ],
+          "scheduledFor": "2026-12-29T04:19:21.397Z",
+          "timezone": "UTC",
+          "status": "publishing",
+          "tags": [],
+          "hashtags": [],
+          "mentions": [],
+          "visibility": "public",
+          "crosspostingEnabled": true,
+          "metadata": {
+            "usageCounted": true
+          },
+          "publishingClaimedAt": "2026-12-29T04:19:25.146Z",
+          "recycling": {
+            "enabled": false,
+            "gapFreq": "month",
+            "recycleCount": 0,
+            "contentVariations": [],
+            "contentVariationIndex": 0
+          },
+          "createdAt": "2026-12-29T04:19:25.055Z",
+          "updatedAt": "2026-12-29T04:19:27.682Z",
+          "platforms": [
+            {
+              "_id": "6b3334cda9108f4ef43560ec",
+              "platform": "tiktok",
+              "accountId": {
+                "_id": "6ad8acf3c24aa78753a651ef",
+                "platform": "tiktok",
+                "username": "ditafable",
+                "displayName": "ditafable",
+                "profilePicture": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/02b79ac3cf1d923dc733408ef593f1fd~tplv-tiktokx-cropcenter:168:168.jpeg?dr=14577&refresh_token=7ba15e9c&x-expires=1798614000&x-signature=yAHSePWH1QR0xEvJEexXW5%2BrTqs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=my2",
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-29T04:19:21.397Z",
+              "platformSpecificData": {
+                "videoCoverImageUrl": "https://media.zernio.com/media/1798517960274_32ebb38b63d2c6ce_frame_01_day_060.jpg",
+                "tiktokUploadTimeoutAt": "2026-12-29T04:19:27.322Z",
+                "tiktokBusinessPublishId": "v_pub_url~v2.7724575249810982932"
+              },
+              "status": "uploading",
+              "publishAttempts": 1,
+              "contentHash": "0d519cd2660d3f876fbc75c729df900f"
+            },
+            {
+              "_id": "6b3334cda9108f4ef43560ed",
+              "platform": "instagram",
+              "accountId": {
+                "_id": "6ad8acd9aad76462b1a71e23",
+                "platform": "instagram",
+                "username": "ditafable",
+                "displayName": "Dita Dongeng Fabel",
+                "profilePicture": null,
+                "isActive": true,
+                "profileId": "6ad8ac50051330d72ee5b3f7"
+              },
+              "profileId": "6ad8ac50051330d72ee5b3f7",
+              "customMedia": [],
+              "scheduledFor": "2026-12-29T04:19:21.397Z",
+              "platformSpecificData": {
+                "instagramThumbnail": "https://media.zernio.com/media/1798517960274_32ebb38b63d2c6ce_frame_01_day_060.jpg"
+              },
+              "status": "processing",
+              "publishAttempts": 1,
+              "contentHash": "23201b385a66ef2b36b9b5e6f76bb298"
+            }
+          ]
+        }
+      }
+    }
   }
 ]

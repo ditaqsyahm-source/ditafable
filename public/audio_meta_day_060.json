@@ -1,0 +1,182 @@
+{
+  "channel_id": "DITA-04",
+  "channel_name": "Dita Dongeng & Fabel",
+  "channel_handle": "@ditafable",
+  "audio_path": "public/voiceover_day_060.mp3",
+  "voice": "id-ID-GadisNeural",
+  "rate": "-3%",
+  "total_words": 98,
+  "duration_seconds": 51.31,
+  "duration_frames": 1232,
+  "fps": 24,
+  "sentences": [
+    {
+      "start": 0.05,
+      "end": 10.681,
+      "duration": 10.631,
+      "text": "Di jantung hutan rimba yang harum oleh aroma kayu manis dan pinus, Karakter Satwa Hutan Rimba tersadar dari kekeliruan saat menghadapi Penghuni Rimba."
+    },
+    {
+      "start": 10.681,
+      "end": 24.908,
+      "duration": 14.227,
+      "text": "Dalam peristiwa kamis w09: hikmah fabel rimba - keberanian sejati itu, Karakter Satwa Hutan Rimba belajar mendengarkan dengan rendah hati tanpa merasa paling cepat atau paling hebat."
+    },
+    {
+      "start": 24.908,
+      "end": 33.015,
+      "duration": 8.107,
+      "text": "Penghuni Rimba menyambut permintaan maaf tersebut dengan anggukan penuh kebijaksanaan yang menenangkan suasana hutan."
+    },
+    {
+      "start": 33.015,
+      "end": 39.239,
+      "duration": 6.224,
+      "text": "Kerendahan hati menjadikan persahabatan rimba kokoh bagai akar kayu tua."
+    },
+    {
+      "start": 39.239,
+      "end": 46.867,
+      "duration": 7.628,
+      "text": "Ingatlah pesan indah ini: Menumbuhkan nilai keberanian sejati dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 46.867,
+      "end": 55.282,
+      "duration": 8.415,
+      "text": "Sekarang, tarik selimut hangatmu, pejamkan mata pelan-pelan... selamat tidur, dan mimpi indah."
+    }
+  ],
+  "timed_subtitles": [
+    {
+      "start": 0.05,
+      "end": 1.663,
+      "text": "Di jantung hutan rimba"
+    },
+    {
+      "start": 1.663,
+      "end": 3.203,
+      "text": "yang harum oleh aroma"
+    },
+    {
+      "start": 3.203,
+      "end": 4.742,
+      "text": "kayu manis dan pinus,"
+    },
+    {
+      "start": 4.742,
+      "end": 6.649,
+      "text": "Karakter Satwa Hutan Rimba"
+    },
+    {
+      "start": 6.649,
+      "end": 8.775,
+      "text": "tersadar dari kekeliruan saat"
+    },
+    {
+      "start": 8.775,
+      "end": 10.681,
+      "text": "menghadapi Penghuni Rimba."
+    },
+    {
+      "start": 10.681,
+      "end": 12.783,
+      "text": "Dalam peristiwa kamis w09:"
+    },
+    {
+      "start": 12.783,
+      "end": 14.399,
+      "text": "hikmah fabel rimba -"
+    },
+    {
+      "start": 14.399,
+      "end": 16.905,
+      "text": "keberanian sejati itu, Karakter"
+    },
+    {
+      "start": 16.905,
+      "end": 18.926,
+      "text": "Satwa Hutan Rimba belajar"
+    },
+    {
+      "start": 18.926,
+      "end": 21.432,
+      "text": "mendengarkan dengan rendah hati"
+    },
+    {
+      "start": 21.432,
+      "end": 23.453,
+      "text": "tanpa merasa paling cepat"
+    },
+    {
+      "start": 23.453,
+      "end": 24.908,
+      "text": "atau paling hebat."
+    },
+    {
+      "start": 24.908,
+      "end": 27.397,
+      "text": "Penghuni Rimba menyambut permintaan"
+    },
+    {
+      "start": 27.397,
+      "end": 29.459,
+      "text": "maaf tersebut dengan anggukan"
+    },
+    {
+      "start": 29.459,
+      "end": 32.019,
+      "text": "penuh kebijaksanaan yang menenangkan"
+    },
+    {
+      "start": 32.019,
+      "end": 33.015,
+      "text": "suasana hutan."
+    },
+    {
+      "start": 33.015,
+      "end": 36.483,
+      "text": "Kerendahan hati menjadikan persahabatan"
+    },
+    {
+      "start": 36.483,
+      "end": 38.439,
+      "text": "rimba kokoh bagai akar"
+    },
+    {
+      "start": 38.439,
+      "end": 39.239,
+      "text": "kayu tua."
+    },
+    {
+      "start": 39.239,
+      "end": 41.29,
+      "text": "Ingatlah pesan indah ini:"
+    },
+    {
+      "start": 41.29,
+      "end": 44.16,
+      "text": "Menumbuhkan nilai keberanian sejati"
+    },
+    {
+      "start": 44.16,
+      "end": 46.867,
+      "text": "dalam kehidupan sehari-hari anak."
+    },
+    {
+      "start": 46.867,
+      "end": 49.885,
+      "text": "Sekarang, tarik selimut hangatmu,"
+    },
+    {
+      "start": 49.885,
+      "end": 53.178,
+      "text": "pejamkan mata pelan-pelan... selamat"
+    },
+    {
+      "start": 53.178,
+      "end": 55.282,
+      "text": "tidur, dan mimpi indah."
+    }
+  ]
+}
